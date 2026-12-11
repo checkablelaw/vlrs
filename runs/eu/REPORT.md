@@ -13,7 +13,7 @@ The run asks of each row: on 11 December 2026 (D), had the target act ended? If 
 ## The method in short
 
 1. Read the target act's dates from the register, Cellar: in-force flag, entry into force, every stated end of validity, and the acts that repealed it. The target act stands in for the unit, so this is core 6.5 by analogy, not a core result.
-2. Read the source act as adopted, in the register's English text, and check that it names the target's number. S is the source act's first entry into force.
+2. Read the source act as adopted, in the register's English text, and check that it names the target's number. S is the source act's first entry into force, passing over 1001-01-01, a placeholder the register states beside real days.
 3. Compare. The target ended after S, on S or before S. Where the register states several ends that give different cases, or flags the target not in force with no real end, or the act as adopted doesn't name the target, the row is undetermined with one reason.
 4. Follow the carry-over. For each act the register says repealed the target, find the article that repeals it and a clause whose own words construe references to it as references to a successor. If the successor has ended too, test the act that ended it, up to six links, until the chain reaches an act in force on D.
 
@@ -25,8 +25,8 @@ The register is read straight from its SPARQL endpoint and its content negotiati
 |---|---:|---:|---:|---:|
 | Rows | 20 | 223 | 636 | 879 |
 | Ended on D (`resolved_at_other_date`) | 20 | 205 | 626 | **851** |
-| of which ended after the source took effect | 17 | 180 | 524 | 721 |
-| ended before it | 3 | 24 | 83 | 110 |
+| of which ended after the source took effect | 17 | 180 | 521 | 718 |
+| ended before it | 3 | 24 | 86 | 113 |
 | ended on the day it took effect | 0 | 1 | 19 | 20 |
 | Ended, no clause on the chain | 19 | 31 | 349 | **399** |
 | of which spent amendments by eu-law-lean | 0 | 9 | 6 | 15 |
@@ -43,6 +43,8 @@ The first full run read the same 879 rows from the same cache. Valentin's hand c
 - **The chain step read an act as ended when it was not.** The register can state a past end and an open one, 9999-12-31, for the same act, with the in-force flag set: 2015/2302, 2011/83 and 1306/2013 are like that. The chain step took the past end. Now an open end with the flag set counts as in force. 33 rows move from unread to carried, 30 of them ended rows: carried 250 to 280, unread 202 to 172, no clause 399 unchanged. On 8 more rows the chain still carries but stops one link earlier, at 1306/2013. Mechanical.
 - **A unit-kind column.** `unit_kind` says where the target's number first stands in the source as adopted: `article`, `annex`, `recital_only`, `title_or_citations`, `after_done_at` (mostly footnotes), or `unread` where the program has no number form or no English text. It changes no case.
 - **Spent amendments as their own column.** `spent_amendment` is true where eu-law-lean's status is `spentAmendment`: 49 rows, of which 15 are in the 399. Whether an amending reference that did its work still counts as a reference is a question for an annex, so the count is given both ways and the run picks neither.
+
+A fourth change came later, while the rows were written out for eu-law-lean, and it took no new request either. **S was the register's placeholder.** For 10 source acts the register states 1001-01-01 as an entry into force beside real days, and the program took the earliest day as S. That hit 45 rows; one was undetermined for another reason, so 44 changed. Now the program passes over the placeholder. 41 rows keep their case with a real S. 3 move from ended after the source to ended before it: Regulation 2026/467, in force from 27 February 2026, cites Regulations 2018/1092 and 2023/1525, which ended on 1 January 2021 and 1 July 2025; Regulation 178/2002, in force from 21 February 2002, cites Directive 89/622/EEC, which ended on 18 July 2001. No source has the placeholder alone. Mechanical, with a test in `src/`.
 
 One blind spot stays a stated limit: the run reads the source as adopted, not as it stands on D, so a reference that a later amendment removed still counts (see Limits).
 

@@ -20,6 +20,7 @@ The other programs:
 - `extract.py` rebuilds `input.csv` from eu-law-lean's generated lists and the class A cases of its report.
 - `pilot.py` and `register_pilot.py` replay the 60-row pilot in `pilot/`, through Bron (`BRON_OFFLINE=1`) and through the register.
 - `register.py` and `bron.py` are the two paced, cached clients; `register_pilot.py` holds the date rule the full run uses.
+- `test_register.py` tests how S is read: `python3 -I -B runs/eu/src/test_register.py`.
 
 ## What a check from an empty cache costs
 

@@ -78,6 +78,15 @@ def source_s(celex, forms):
     return m, adopted, p['url']
 
 
+PLACEHOLDER = '1001-01-01'
+
+
+def source_day(s_meta):
+    """S: the earliest entry into force the register states, passing over its placeholder 1001-01-01, which is no day."""
+    days = [d for d in s_meta['entry_into_force'] if d != PLACEHOLDER]
+    return min(days) if days else None
+
+
 def decide(o, t, s_meta, adopted):
     """Core 6.5 in its order, on the register's own dates. P is the target act's validity, from entry into force to end."""
     if not t['known']:
@@ -89,11 +98,12 @@ def decide(o, t, s_meta, adopted):
         if '1' in t['in_force']:
             return 'resolved', 'act_level', '', 'The register flags the act in force and states no end of validity.'
         return 'undetermined', 'end_not_stated', '', 'The register flags the act not in force but states no end of validity.'
-    if not s_meta['entry_into_force'] or adopted is False:
+    s = source_day(s_meta)
+    if s is None or adopted is False:
         why = ('the act as adopted does not name the target, so the reference came by amendment on a day this reading did not trace'
-               if adopted is False else 'the register states no entry into force for the source')
+               if adopted is False else f'the register states only its placeholder {PLACEHOLDER} as the entry into force of the source'
+               if s_meta['entry_into_force'] else 'the register states no entry into force for the source')
         return 'undetermined', 'source_date_unknown', '', f'S is unknown: {why}.'
-    s = min(s_meta['entry_into_force'])
 
     def case(e):
         ended = day_after(e) if not e.startswith('9999') else '9999-12-31'
@@ -141,7 +151,7 @@ def main():
         res, case, ended, why = decide(o, t, s_meta, adopted)
         basis, extra = 'mechanical', []
         if case == 'several_ends_stated' and o['target'] in READINGS:
-            got = read_repeal(o, t, min(s_meta['entry_into_force']))
+            got = read_repeal(o, t, source_day(s_meta))
             if got:
                 why = f'Mechanical: {why} Reading: {got[3]}'
                 res, case, ended, basis, extra = got[0], got[1], got[2], 'reading', [got[4]]

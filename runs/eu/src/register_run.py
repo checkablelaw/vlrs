@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import D, MARK, READINGS, decide, meta, unit_present  # noqa: E402
+from register_pilot import D, MARK, READINGS, decide, meta, source_day, unit_present  # noqa: E402
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
 REVIEW = 'Not reviewed. Nine rows compared with Valentin Strach\'s hand check of EU digital law; see COMPARE-HANDCHECK.md.'
@@ -197,7 +197,7 @@ def main():
             if act not in texts:
                 texts[act] = paragraphs(act)
             if any(words in p for _, p in texts[act][1]):
-                sday = min(s['entry_into_force'])
+                sday = source_day(s)
                 case = 'ended_after_source' if end > sday else 'ended_on_source_date' if end == sday else 'ended_before_source'
                 res, ended, basis = 'resolved_at_other_date', end, 'reading'
                 why = f"Mechanical: {why} Reading: {art} of {act} reads '{words}'. S is {sday}."
