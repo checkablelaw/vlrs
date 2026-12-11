@@ -6,6 +6,9 @@ ROOT = sys.argv[1]
 CACHE = sys.argv[2]
 AGENT = os.environ.get('VLRS_USER_AGENT', 'vlrs-checker (+https://vlrs.org)')
 PAUSE = 0.6
+if os.path.isdir(CACHE) and not os.path.isfile(f'{CACHE}/formalisation.json') and any(not n.startswith(('blob-', 'pub-', '.')) for n in os.listdir(CACHE)):
+    print(f"{CACHE}: neither a standard's folder nor a run's folder: a run's folder holds formalisation.json, and a cache holds only the checker's own blob- and pub- files", file=sys.stderr)
+    sys.exit(2)
 os.makedirs(CACHE, exist_ok=True)
 
 

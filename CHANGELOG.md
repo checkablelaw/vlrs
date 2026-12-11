@@ -13,6 +13,7 @@
 - The core, the annex and the README take VCRS's form for their title and status line. The core's opening paragraph on 'verified' is gone, because section 3 holds the same definition. The checker reads the version from the core's new status line. No normative change.
 - Plainer wording in the core and Annex NL: shorter sentences, active voice, and two open points that sat inside core 6.5's list now follow it. Annex NL section 4 cites section 12 for what is unsettled, where it cited section 8. No rule, number or field changed.
 - The governance and the README's 'Licence' use the same words as VCRS's: the opening sentence, 'test vectors', and CC BY 4.0 named in full. The governance and CONTRIBUTORS name Mischa Sigtermans as drafter of the core and the Dutch annex. The README opens with VLRS's banner, and `art/NOTICE.md` says who holds the names in it.
+- `checker/run` refuses a folder without `formalisation.json` that holds anything but its own cache files, with exit 2. Before, it took such a folder for its cache, checked the test vectors, fetched the publisher's files into it and passed, without checking the folder at all.
 - The README follows the form every Checkable Law README shares: What it is, What it asks, Apply it, Contents, Annexes, Check it with a table of runs, Citing, Changelog, Contributing, Part of Checkable Law, Licence.
 
 ## [0.1.0-beta.1]

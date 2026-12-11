@@ -96,6 +96,15 @@ class RunFolder(unittest.TestCase):
         self.assertEqual(code, 2)
         self.assertEqual(out, '')
 
+    def test_a_folder_without_formalisation_is_refused_not_read_as_a_cache(self):
+        os.remove(os.path.join(self.run, 'formalisation.json'))
+        before = sorted(os.listdir(self.run))
+        p = subprocess.run([os.path.join(HERE, 'run'), self.run], capture_output=True, text=True, env=OFFLINE)
+        self.assertEqual(p.returncode, 2)
+        self.assertEqual(p.stdout, '')
+        self.assertIn("neither a standard's folder nor a run's folder", p.stderr)
+        self.assertEqual(sorted(os.listdir(self.run)), before)
+
     def test_checkable_cli_prints_the_same_lines(self):
         check = os.environ.get('CHECK') or shutil.which('check')
         if not check:

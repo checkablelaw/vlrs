@@ -76,7 +76,7 @@ Both exit 0 when everything passes, 1 when a file fails and 2 when they couldn't
 - turns the fault vectors into fault rows and validates them against `fault-row.schema.json`;
 - runs negative controls that must be refused.
 
-The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. A file that names another version than the core's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read.
+The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. A file that names another version than the core's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read. A folder without `formalisation.json` that holds anything but the checker's own cache files is refused with exit 2, as `check law` refuses it.
 
 `checker/test` runs the checker's own tests. With `CHECK` set to the path of Checkable CLI's `check`, it also compares the two checkers' output on the Dutch run, line for line.
 
