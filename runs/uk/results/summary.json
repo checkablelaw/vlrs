@@ -1,0 +1,13 @@
+{
+ "rows": 11,
+ "D": "2026-12-09",
+ "K": "2026-12-11",
+ "annex": null,
+ "results": {
+  "dangling": 3,
+  "dangling / printed_only_as_enacted": 2,
+  "resolved_at_other_date / ended_after_source": 5,
+  "resolved_at_other_date / ended_on_source_date": 1
+ },
+ "review": "Not reviewed. A trial run under no annex."
+}

@@ -1,4 +1,4 @@
 VLRS checker and run validator
 Copyright 2026 The Checkable Law contributors
 
-The code in checker/ is under the Apache License 2.0, in checker/LICENSE-2.0.txt. The publisher's files in checker/cache/ are the register's data, under CC0. The standard's text, schemas and vectors are under CC BY 4.0, in LICENSE.txt. The data of runs/nl is under CC0 1.0, as runs/nl/LICENSE.md says. The results of runs/eu are under CC0 1.0 and those of runs/it under CC BY 4.0, as each run's LICENSE.md says.
+The code in checker/ is under the Apache License 2.0, in checker/LICENSE-2.0.txt. The publisher's files in checker/cache/ are the register's data, under CC0. The standard's text, schemas and vectors are under CC BY 4.0, in LICENSE.txt. The data of runs/nl is under CC0 1.0, as runs/nl/LICENSE.md says. The results of runs/eu are under CC0 1.0 and those of runs/it under CC BY 4.0, as each run's LICENSE.md says. The results of runs/uk are under CC0 1.0. Its pilot.csv quotes notes from legislation.gov.uk, Crown copyright: contains public sector information licensed under the Open Government Licence v3.0.

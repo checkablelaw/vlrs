@@ -1,0 +1,12 @@
+id,instrument,source_unit,target_unit,kind,their_reason
+uk-wll-01,anaw/2016/6,section/187A/1/e,section/172/1/d,missing,section 172(1) has only paragraphs (a) and (b); inserted by anaw 2017/1 Sch. 23 para. 66 (1.4.2018)
+uk-wll-02,anaw/2016/6,section/187A/1/e,section/172/1/e,missing,section 172(1) has only paragraphs (a) and (b); inserted by anaw 2017/1 Sch. 23 para. 66 (1.4.2018)
+uk-wll-03,asc/2025/5,schedule/1/paragraph/4/2,schedule/1/paragraph/4/b,missing,paragraph 4 has sub-paragraphs (1) and (2); (b) is a paragraph of sub-paragraph (1); wrong since enactment
+uk-wll-04,anaw/2016/6,section/193,section/159/2,missing,index entry; section 159 omitted by anaw 2017/1 Sch. 23 para. 59 (25.1.2018)
+uk-wll-05,mwa/2009/2,section/19/1/d,section/33,repealed,section 33 omitted by asc 2021/1 s. 113(h) (1.4.2021); section 19(1)(d) left in force
+uk-wll-06,mwa/2009/2,section/25/5/c,section/23/7,missing,section 23 omitted by asc 2021/1 s. 113(f) (1.4.2021); section 25(5)(c) left in force
+uk-wll-07,mwa/2011/7,section/32/3,section/30,repealed,sections 26-30 omitted by anaw 2013/1 Sch. 5 para. 29(6) (1.10.2013); section 32(3) still names section 30
+uk-wll-08,asc/2021/1,section/1/d,section/18,repealed,overview; section 18 omitted by asc 2024/5 s. 3(1) (5.11.2026)
+uk-wll-09,anaw/2018/1,section/1/2,section/3,repealed,"overview; section 3 repealed by the Act itself, s. 6(2)(a) (26.1.2019)"
+uk-wll-10,anaw/2018/1,section/1/3,section/5,repealed,"overview; section 5 repealed by the Act itself, s. 6(2)(b) (26.1.2019)"
+uk-wll-11,anaw/2013/4,section/2/3,section/2/2,repealed,section 2(2) omitted by asc 2024/4 s. 12(1)(a) (25.6.2024); subsection (3) still says 'first renamed by subsection (2)'

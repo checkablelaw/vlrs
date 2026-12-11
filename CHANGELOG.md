@@ -6,6 +6,7 @@
 - `runs/nl/`: the run on Dutch law, with the program that made it in `src/`. Its data is CC0 1.0 and its program Apache-2.0, as `runs/nl/LICENSE.md` sets out. It is not part of the standard and changes no rule.
 - `runs/eu/`: a trial run on EU law under no annex, not reviewed, laid out the way the Dutch run is. It has no `formalisation.json` and no fault rows, so neither checker reads it. Its results are CC0 1.0 and its program Apache-2.0, as `runs/eu/LICENSE.md` sets out.
 - `runs/it/`: a trial run on Italian law under no annex, not reviewed, laid out the same way, so neither checker reads it. Its results are CC BY 4.0, like its sources, and its program Apache-2.0, as `runs/it/LICENSE.md` sets out.
+- `runs/uk/`: a pilot on Welsh law, 11 rows, a trial run under no annex, not reviewed, laid out the same way, so neither checker reads it. Its results are CC0 1.0, the register's notes it quotes are under the Open Government Licence v3.0, and its program is Apache-2.0, as `runs/uk/LICENSE.md` sets out.
 - `CONTRIBUTING.md` and `SECURITY.md`, which point to the rules Checkable Law shares.
 - Links: the README to vlrs.org, Steddle, Seal and `check law`, and a 'Part of Checkable Law' section the family shares; CONTRIBUTORS and GOVERNANCE to Steddle; the run's report to Bron, with the sentence that any reader of the register's own bytes will do. `composer.json` has a `homepage` and `support`.
 
