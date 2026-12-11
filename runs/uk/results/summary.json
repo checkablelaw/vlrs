@@ -4,6 +4,10 @@
  "K": "2026-12-11",
  "annex": null,
  "results": {
+  "dangling": 5,
+  "resolved_at_other_date": 6
+ },
+ "results_by_case": {
   "dangling": 3,
   "dangling / printed_only_as_enacted": 2,
   "resolved_at_other_date / ended_after_source": 5,

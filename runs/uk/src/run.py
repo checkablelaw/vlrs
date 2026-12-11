@@ -183,13 +183,14 @@ def main():
     with open(os.path.join(HERE, 'results', 'rows.jsonl'), 'w', encoding='utf-8') as f:
         for x in out:
             f.write(json.dumps(x, ensure_ascii=False, sort_keys=True) + '\n')
-    count = {}
+    count, by_result = {}, {}
     for x in out:
         k = x['result'] + (f" / {x['case']}" if x['case'] else '')
         count[k] = count.get(k, 0) + 1
+        by_result[x['result']] = by_result.get(x['result'], 0) + 1
     with open(os.path.join(HERE, 'results', 'summary.json'), 'w', encoding='utf-8') as f:
-        json.dump({'rows': len(out), 'D': D, 'K': K, 'annex': None, 'results': dict(sorted(count.items())),
-                   'review': 'Not reviewed. A trial run under no annex.'}, f, ensure_ascii=False, indent=1)
+        json.dump({'rows': len(out), 'D': D, 'K': K, 'annex': None, 'results': dict(sorted(by_result.items())),
+                   'results_by_case': dict(sorted(count.items())), 'review': 'Not reviewed. A trial run under no annex.'}, f, ensure_ascii=False, indent=1)
         f.write('\n')
     print(json.dumps(count), L.stats)
 
