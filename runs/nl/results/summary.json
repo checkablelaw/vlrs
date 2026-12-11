@@ -107,5 +107,5 @@
     "cached": 8009
   },
   "partial": false,
-  "review": "Every tag's words read by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results read by Claude Opus 5.5 against the publisher's pages, with Grok's check of them still running."
+  "review": "Every tag's words read by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results read by both against the publisher's pages."
 }

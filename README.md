@@ -84,7 +84,7 @@ The check of a run's folder reads `formalisation.json`, every fault row, every s
 
 | Run | What it covers | Results | Read by | Check it |
 |---|---|---|---|---|
-| [`runs/nl/`](runs/nl/REPORT.md) | The 1 079 references that lean-dutch-law lists as dangling in Dutch law on 2026-12-09 | 796 resolved at another date, 137 dangling, 98 undetermined, 48 not cited | Every tag's words by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results by Claude Opus 5.5 | `checker/run runs/nl` or `check law runs/nl` |
+| [`runs/nl/`](runs/nl/REPORT.md) | The 1 079 references that lean-dutch-law lists as dangling in Dutch law on 2026-12-09 | 796 resolved at another date, 137 dangling, 98 undetermined, 48 not cited | Every tag's words by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results by both | `checker/run runs/nl` or `check law runs/nl` |
 
 A program computed every result from the register's identifiers, dates and bytes. The word checks and the result checks are reading, and the report names the models that read. Nothing in a run is proved, and a run claims no level of conformance. Its report says what it shows and what it does not.
 

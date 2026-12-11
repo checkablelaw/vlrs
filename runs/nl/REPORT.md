@@ -56,15 +56,14 @@ The two blind readers both say no on 29 rows that tag 'Annexes to the Convention
 
 ### The results
 
-`results/review.csv` holds 686 checks of sampled results against the publisher's pages. Each line gives the result the reader judged, the round it was judged in, the verdict and note, and this run's result for the same row. `same_as_final` is yes where the two results match; where they don't, the verdict judged a result this run no longer gives.
+`results/review.csv` holds 836 checks of sampled results against the publisher's pages. Each line gives the result the reader judged, the round it was judged in, the verdict and note, and this run's result for the same row. `same_as_final` is yes where the two results match; where they don't, the verdict judged a result this run no longer gives.
 
-The last round drew 25 rows from each of the six strata, 150 in all, for the two blind readers. The claude reader has judged them:
+The last round drew 25 rows from each of the six strata, 150 in all, and both blind readers judged all of them:
 
 | Reader | Rows | Right | Wrong | Unsure | Right of judged | Wilson 95% |
 |---|---:|---:|---:|---:|---:|---|
+| Grok 4.7, Grok Build CLI (a second, fresh session) | 150 | 130 | 10 | 10 | 130/140 | 0.8735 to 0.9607 |
 | Claude Opus 5.5, Claude Code 2.1.345 | 150 | 136 | 11 | 3 | 136/147 | 0.8710 to 0.9577 |
-
-The second Grok session's check of the same 150 results is still running, and its table will be added here.
 
 The claude reader's own table, quoted as it stands from its review. Precision is right over n; 'with unsure' counts an unsure row as not right, and the intervals are Wilson 95%.
 
@@ -78,6 +77,17 @@ The claude reader's own table, quoted as it stands from its review. Precision is
 | undetermined | 23 | 1 | 1 | 0.920 (0.750 to 0.978) | 0.958 (0.798 to 0.993) |
 | all 150 | 136 | 11 | 3 | 0.907 (0.849 to 0.944) | 0.925 (0.871 to 0.958) |
 
+The second Grok session's own table, quoted as it stands from its review. 'Right / all' counts an unsure row as not right; 'right / decided' leaves it out.
+
+| Stratum | Right / all | Wilson 95% | Right / decided | Wilson 95% |
+|---|---|---|---|---|
+| dangling | 14/25 (56.0%) | 37.1% to 73.3% | 14/21 (66.7%) | 45.4% to 82.8% |
+| ended_after_source | 23/25 (92.0%) | 75.0% to 97.8% | 23/23 (100%) | 85.7% to 100% |
+| ended_on_source_date | 23/25 (92.0%) | 75.0% to 97.8% | 23/25 (92.0%) | 75.0% to 97.8% |
+| ended_before_source | 21/25 (84.0%) | 65.4% to 93.6% | 21/21 (100%) | 84.5% to 100% |
+| ended_before_coverage | 25/25 (100%) | 86.7% to 100% | 25/25 (100%) | 86.7% to 100% |
+| undetermined | 24/25 (96.0%) | 80.5% to 99.3% | 24/25 (96.0%) | 80.5% to 99.3% |
+
 Grok 4.7's table from the last earlier round, as it stood. It judged 203 rows of an earlier build:
 
 | Stratum | Right | Wrong | Unsure | n | Precision | Wilson 95% |
@@ -89,12 +99,14 @@ Grok 4.7's table from the last earlier round, as it stood. It judged 203 rows of
 | ended_before_coverage | 28 | 0 | 0 | 28 | 1.000 | 0.8794 to 1.0000 |
 | undetermined | 15 | 0 | 0 | 15 | 1.000 | 0.7961 to 1.0000 |
 
-**The second model family found more wrong rows than the first.** The claude reader called 11 of 150 results wrong; Grok's last round called 2 of 203 wrong. Grok's round judged an earlier build and gave no unsure verdict, so the two tables don't measure the same thing. The claude reader's 11 have four causes:
+**The blind readers found more wrong rows than the earlier rounds.** The claude reader called 11 of 150 results wrong and the second Grok session 10; Grok's last earlier round called 2 of 203 wrong. That round judged an earlier build and gave no unsure verdict, so the tables don't measure the same thing. The two blind readers call 7 of the same rows wrong. Together they found 14 rows wrong, for six causes:
 
-- **A unit printed under another label (5 rows).** The register prints TRIPS as a treaty text 'ANNEX 1C', where the tags name bijlage 1C (`nl-ldl-1019`, `nl-ldl-1025`, `nl-ldl-1030`, `nl-ldl-1051`). And from 2019 the register prints 'Bijlage 1' of the Uitvoeringsregeling energie-investeringsaftrek 2001 as an annex without a number (`nl-ldl-0508`), the same unit by the publisher's unit identity (`stam_id`). Annex NL matches a unit by its element and number, so the run keeps these results. Whether another element or a dropped number is the same unit is a question for the annex.
-- **A future text prints the unit (3 rows).** The Jeugdwet text from 2027-01-01 prints artikelen 2.18 and 2.19 (`nl-ldl-0316`, `nl-ldl-0680`, `nl-ldl-0681`). P holds only the renditions the register holds, so the rows stay dangling and carry `printed_in_future_text`.
-- **A number printed again with a new text (2 rows).** This was a bug, and it's fixed. The run took the last day the number was printed as the end, even where the number lapsed and came back later. It now ends the cited text with the printed window that holds S. Of the 737 ended rows with a printed end, 30 have a number printed in more than one window, and 6 change: `nl-ldl-0272` to `nl-ldl-0275` (WEB 1.5.2, now ended 2015-06-18) and `nl-ldl-0307` and `nl-ldl-0313` (Wm 7.26a, now ended 2012-03-30). The reader puts the end of 7.26a on 2010-07-01, while the register prints its text until 2012-03-29; that difference stands.
-- **A source the run reported missing (1 row).** In `nl-ldl-0245` the reader found the tag's words in a heading of the circulaire, which lies outside every unit the run reads. The row is undetermined with `source_outside_units`, and its explanation says the source holds no tag for the target in any unit.
+- **A unit printed under another label (5 rows; the TRIPS rows by both readers, `nl-ldl-0508` by claude).** The register prints TRIPS as a treaty text 'ANNEX 1C', where the tags name bijlage 1C (`nl-ldl-1019`, `nl-ldl-1025`, `nl-ldl-1030`, `nl-ldl-1051`). And from 2019 the register prints 'Bijlage 1' of the Uitvoeringsregeling energie-investeringsaftrek 2001 as an annex without a number (`nl-ldl-0508`), the same unit by the publisher's unit identity (`stam_id`). Annex NL matches a unit by its element and number, so the run keeps these results. Whether another element or a dropped number is the same unit is a question for the annex.
+- **A future text prints the unit (3 rows, both readers).** The Jeugdwet text from 2027-01-01 prints artikelen 2.18 and 2.19 (`nl-ldl-0316`, `nl-ldl-0680`, `nl-ldl-0681`). P holds only the renditions the register holds, so the rows stay dangling and carry `printed_in_future_text`.
+- **A number printed again with a new text (2 rows, claude).** This was a bug, and it's fixed. The run took the last day the number was printed as the end, even where the number lapsed and came back later. It now ends the cited text with the printed window that holds S. Of the 737 ended rows with a printed end, 30 have a number printed in more than one window, and 6 change: `nl-ldl-0272` to `nl-ldl-0275` (WEB 1.5.2, now ended 2015-06-18) and `nl-ldl-0307` and `nl-ldl-0313` (Wm 7.26a, now ended 2012-03-30). The reader puts the end of 7.26a on 2010-07-01, while the register prints its text until 2012-03-29; that difference stands.
+- **A source the run reported missing (1 row, claude).** In `nl-ldl-0245` the reader found the tag's words in a heading of the circulaire, which lies outside every unit the run reads. The row is undetermined with `source_outside_units`, and its explanation says the source holds no tag for the target in any unit.
+- **An end date the register now states differently (1 row, Grok).** For `nl-ldl-0199`, Wm 10.16b, the run ends the article on 2002-05-08, the first rendition without its text. The marker the register prints on D states 2012-01-01. The row carries both, in `target_ended_on` and `marker_on_d_ended_on`.
+- **A reason or a reading the run doesn't settle (2 rows, Grok).** `nl-ldl-0473` is undetermined with `target_regulation_unread`: the publisher serves BWBW33099, but Bron refuses the identifier, and the explanation names both. In `nl-ldl-0783` the words write 5.4.3 where the tag names Sv 5:4:3. On the source's own day the register prints 5:4:3 as 5.8.3 and a new article 5.4.3 begins. Grok judged the new article and called the end wrong; the claude reader called the row right on the rule but held that the words likely cite the new article. Both readings of the words said yes, so the row keeps its result, with `tag_number_in_words` false and an explanation that the words may cite another unit.
 
 Where the readers' verdict on a row differs from this run's result, `review.csv` keeps both.
 
