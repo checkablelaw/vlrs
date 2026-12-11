@@ -1,0 +1,148 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "known-on-changes-the-document",
+    "description": "Article 1:1 of the General Administrative Law Act for conduct on 1 March 2012, as the register showed it on 1 March 2012 and on 1 July 2012. Both renditions apply from 20 January 2012. The register replaced the first by the second from 13 June 2012. The two moments resolve to two documents with two fingerprints, and the words of the article are the same: the register changed the zicht date in each identifier and the file name, nothing else.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0005537",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/manifest.xml",
+            "fingerprint": "sha256:e61f970ea654fde8cdd1c4f72bc24f7b526e5e5f3052b7984a19d175d1b954d6",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0005537",
+            "rendition": "2012-01-20_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_0/xml/BWBR0005537_2012-01-20_0.xml",
+            "fingerprint": "sha256:37e1a171d3815daa40a0100f8831fd633f7d3ee48b8eb883d9b61e96e2122a7c"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0005537",
+            "rendition": "2012-01-20_1",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_1/xml/BWBR0005537_2012-01-20_1.xml",
+            "fingerprint": "sha256:07db21bda35bcd5d281b87da427aaa03582b2bbeb507e44bbaeed5b878965d07"
+        }
+    ],
+    "expected": {
+        "citations": [
+            {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0005537",
+                "rendition": "2012-01-20_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "1:1"
+                },
+                "fingerprint": "sha256:37e1a171d3815daa40a0100f8831fd633f7d3ee48b8eb883d9b61e96e2122a7c",
+                "span": {
+                    "start": 53684,
+                    "end": 63089,
+                    "fingerprint": "sha256:c1cc27767fddea9e0d1820c1e3398c1440c609ec982ce5cb044a855e486d45c0"
+                },
+                "in_force": {
+                    "from": "2012-01-20",
+                    "until": "2012-06-12"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_0/xml/BWBR0005537_2012-01-20_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "1a01efdfb340ffdb200cc314a6cb73a858c2367db8006057b204c96162064c825d8fbd22470dbc1c76d6b6e1e7afdbbd00a7f6b499795ccd228c47dfbd7de4a5"
+                },
+                "shown": {
+                    "from": "2012-01-01",
+                    "until": "2012-06-12"
+                },
+                "as_of": "2012-03-01",
+                "as_known_on": "2012-03-01",
+                "caveats": [
+                    {
+                        "kind": "knowledge_revised",
+                        "shown_until": "2012-06-12"
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0005537",
+                "rendition": "2012-01-20_1",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "1:1"
+                },
+                "fingerprint": "sha256:07db21bda35bcd5d281b87da427aaa03582b2bbeb507e44bbaeed5b878965d07",
+                "span": {
+                    "start": 53730,
+                    "end": 63135,
+                    "fingerprint": "sha256:ce510d62d0f2b6e5dd72576113910b3bf48c657f431780df4988c6fe365c4427"
+                },
+                "in_force": {
+                    "from": "2012-01-20",
+                    "until": "2012-06-12"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_1/xml/BWBR0005537_2012-01-20_1.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "bdfc2051dae133f63c52afd6282acf714571a3ed10e6d6ff827d323ebdb293b562750fbd52a9429710100e965138d1662fce80602cbd90c716698524fc5e90c8"
+                },
+                "shown": {
+                    "from": "2012-06-13"
+                },
+                "as_of": "2012-03-01",
+                "as_known_on": "2012-07-01",
+                "caveats": [
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-20",
+                        "shown_from": "2012-06-13"
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        ],
+        "same_words": true,
+        "words": [
+            {
+                "fingerprint": "sha256:557e036f822d0203943e572035520369935941d4a76cd9aa2f31330737a06617"
+            },
+            {
+                "fingerprint": "sha256:557e036f822d0203943e572035520369935941d4a76cd9aa2f31330737a06617"
+            }
+        ]
+    },
+    "notes": [
+        "No pair of renditions with one in-force day and two shown windows was found whose words differ. The pairs compared, all from the register as served on 10 December 2026: the General Administrative Law Act on nine in-force days from 2006 to 2026, and the Income Tax Act 2001 on 1 April 2002 across all eight of its renditions for that day.",
+        "words follow Annex NL section 9."
+    ]
+}

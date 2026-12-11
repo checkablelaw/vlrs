@@ -1,0 +1,146 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "ended-before-source",
+    "description": "Article 15.37 of the Environment and Planning Act cites article 30a, paragraph 3, of the Code of Civil Procedure, by a reference the register marks in the text. The source's text applies from 1 January 2024. The register last printed article 30a in the rendition in force until 30 April 2023, so the reference names a unit the register had stopped printing before the source took its text.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001827",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001827/manifest.xml",
+            "fingerprint": "sha256:7ab1f7caab4c89d4f034fb2f1244b01e8815c7ba8ea1494e13c08fbbf30ed7ff",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001827",
+            "rendition": "2023-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001827/2023-01-01_0/xml/BWBR0001827_2023-01-01_0.xml",
+            "fingerprint": "sha256:a45e8562e7e8d02f81200ea85dddd66b5af656467500db252dd22448bbf99a0c"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001827",
+            "rendition": "2023-05-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001827/2023-05-01_0/xml/BWBR0001827_2023-05-01_0.xml",
+            "fingerprint": "sha256:04c8eab0eed70c7ff3889b83c21c58dc759ce0a1875f9f07bf50fe275c07a6af"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0037885",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0037885/manifest.xml",
+            "fingerprint": "sha256:4134400b85315bb48a3522cff5201a13f593fd459b4cce471031518a5555031c",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0037885",
+            "rendition": "2026-07-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0037885/2026-07-01_0/xml/BWBR0037885_2026-07-01_0.xml",
+            "fingerprint": "sha256:1e7cbefa5ef8309a54783735bc7f040a8a6b21f3dc58b3330bf7feb8852b95ec"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0037885",
+                "rendition": "2026-07-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "15.37"
+                },
+                "fingerprint": "sha256:1e7cbefa5ef8309a54783735bc7f040a8a6b21f3dc58b3330bf7feb8852b95ec",
+                "span": {
+                    "start": 2348249,
+                    "end": 2350406,
+                    "fingerprint": "sha256:32aad94e330b953f9eac5d53e0571447f5a3a4b79be82e12be2851d6ff787bea"
+                },
+                "in_force": {
+                    "from": "2026-07-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0037885/2026-07-01_0/xml/BWBR0037885_2026-07-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "fcdad4b00e9b5ebb9222906afc1cf3663550c8c867e32e7e53f8c0a668a1fab8581a903c81d88a920ca3a85c41ff90ca08ee54d9d178ea46428dc7f21b4f0d60"
+                },
+                "shown": {
+                    "from": "2026-07-01"
+                },
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 2348774,
+                "end": 2348970
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0001827",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "30a"
+                },
+                "paragraph": "3",
+                "identifier": "jci1.3:c:BWBR0001827&artikel=30a"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "resolved_at_other_date",
+                "case": "ended_before_source",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "source_in_force_from": "2024-01-01",
+                "coverage": {
+                    "from": "2002-01-01",
+                    "held": 123,
+                    "named": 123
+                },
+                "printed": [
+                    {
+                        "from": "2017-03-01",
+                        "until": "2023-04-30"
+                    }
+                ],
+                "target_last_rendition": "2023-01-01_0",
+                "target_ended_on": "2023-05-01",
+                "broken_by": {
+                    "acts": [
+                        "stb-2023-41",
+                        "stb-2023-95"
+                    ],
+                    "basis": "inferred"
+                },
+                "caveats": [
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2023-41",
+                            "stb-2023-95"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        }
+    }
+}

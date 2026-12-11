@@ -1,0 +1,71 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "citation-verifies",
+    "description": "Article 119a of Book 6 of the Civil Code for conduct on 1 June 2019, as the register showed it on 1 January 2020. The fingerprint is the SHA-256 of the publisher's file, the publisher's own SHA-512 matches it, and the span starts at the article's element and ends after it.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0005289",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/manifest.xml",
+            "fingerprint": "sha256:9dc476ace934b21a5f8f6d64d34da60bb050ce4f077af763f8efabb639924a49",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0005289",
+            "rendition": "2019-04-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2019-04-01_0/xml/BWBR0005289_2019-04-01_0.xml",
+            "fingerprint": "sha256:c0c5433f5c4ca92aeee2faca17d1cfdef3597d8ec7ec1036b7b03971321af8a3"
+        }
+    ],
+    "expected": {
+        "citation": {
+            "register": "bwb",
+            "jurisdiction": "nl",
+            "regulation": "BWBR0005289",
+            "rendition": "2019-04-01_0",
+            "unit": {
+                "kind": "artikel",
+                "number": "119a"
+            },
+            "fingerprint": "sha256:c0c5433f5c4ca92aeee2faca17d1cfdef3597d8ec7ec1036b7b03971321af8a3",
+            "span": {
+                "start": 349072,
+                "end": 361267,
+                "fingerprint": "sha256:431de57aef280d91267fbd297ee4745143852dc85d7ccf977df0f6bf4ec60e3b"
+            },
+            "in_force": {
+                "from": "2019-04-01",
+                "until": "2019-07-20"
+            },
+            "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2019-04-01_0/xml/BWBR0005289_2019-04-01_0.xml",
+            "publisher_hash": {
+                "algorithm": "sha512",
+                "value": "04efee338c888a31dac9318098c9e1037c8c98b03602bd35c7dd4804f83cf0f6e87b32de9687f77d8b6b07d5a5542b748abeada30641bbdb9274b88624332813"
+            },
+            "shown": {
+                "from": "2019-04-01"
+            },
+            "as_of": "2019-06-01",
+            "as_known_on": "2020-01-01",
+            "caveats": [
+                {
+                    "kind": "windows_as_stated_now",
+                    "manifest_read_on": "2026-12-10"
+                },
+                {
+                    "kind": "not_authentic",
+                    "authentic_in": [
+                        "Staatsblad",
+                        "Staatscourant",
+                        "Tractatenblad"
+                    ]
+                }
+            ],
+            "basis": "mechanical"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "code": "nl",
+    "title": "Annex NL: the Netherlands (Basiswettenbestand)",
+    "standard": "0.1.0-beta.1",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "publisher": "KOOP",
+    "read_on": "2026-12-10",
+    "repository": "https://repository.officiele-overheidspublicaties.nl/bwb",
+    "document_path": "{regulation}/{rendition}/xml/{regulation}_{rendition}.xml",
+    "manifest_path": "{regulation}/manifest.xml",
+    "identifier": "juriconnect 1.3.1",
+    "open_end": "9999-12-31",
+    "windows": {
+        "in_force": ["datum_inwerkingtreding", "einddatum"],
+        "shown": ["zichtdatum_start", "zichtdatum_eind"]
+    },
+    "withdrawn": "_deleted",
+    "publisher_hash": {
+        "element": "hashcode",
+        "algorithm": "sha512",
+        "algorithm_documented": false
+    },
+    "unit_kinds": ["artikel", "lid", "bijlage"],
+    "reference_marks": ["extref", "intref"],
+    "relation_kinds": ["grondslag_voor", "wettelijke_bevoegdheid_voor", "verwijzing_door", "wetsfamilie"],
+    "ended_marker": {
+        "attribute": "status",
+        "value": "vervallen",
+        "act": "bron",
+        "day": "inwerking"
+    },
+    "not_commenced_marker": {
+        "attribute": "status",
+        "value": "nogniet"
+    },
+    "authentic_in": ["Staatsblad", "Staatscourant", "Tractatenblad"],
+    "register_starts": "2002-01-01"
+}

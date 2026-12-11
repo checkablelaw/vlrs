@@ -1,0 +1,135 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "dangling",
+    "description": "Article 1 of the decree introducing description cards cites article 433 of the Criminal Code, by a reference the register marks in the text. None of the 126 renditions of the Criminal Code the register serves, the first in force from 1 April 2002, holds an article 433, either as text or as a marker that it ended. The source's text applies from 1 March 1934, before that coverage starts, so the result says nothing about the Criminal Code before 1 April 2002.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001854",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/manifest.xml",
+            "fingerprint": "sha256:0aea5a918e8c1378a8cd9c1ca7f26de3be36eb1074cb9e051cd6b1676ada1090",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001854",
+            "rendition": "2002-04-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2002-04-01_0/xml/BWBR0001854_2002-04-01_0.xml",
+            "fingerprint": "sha256:c3d6ebcda3d029ae9773b7ff4323b73db243d75530bccaaca311e14be1f75f36"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001854",
+            "rendition": "2026-07-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2026-07-01_0/xml/BWBR0001854_2026-07-01_0.xml",
+            "fingerprint": "sha256:bdd6982a889ef6a1ad2ba48a29e5e42050e69237b8b50f7a84f6249839f67ae5"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001862",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001862/manifest.xml",
+            "fingerprint": "sha256:915a223089537b2ed4d80fb850bd33ac8d9b7f9d829df2489d7df386e4471d92",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001862",
+            "rendition": "1999-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001862/1999-01-01_0/xml/BWBR0001862_1999-01-01_0.xml",
+            "fingerprint": "sha256:a3d6053d8cfbd17d0853d6c4e8868e22b02e260f302d307b41bf37a6e07e1996"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0001862",
+                "rendition": "1999-01-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "1"
+                },
+                "fingerprint": "sha256:a3d6053d8cfbd17d0853d6c4e8868e22b02e260f302d307b41bf37a6e07e1996",
+                "span": {
+                    "start": 4406,
+                    "end": 9116,
+                    "fingerprint": "sha256:397516da5b36f3bdf5ec09caa9a09660a1dd6b140c7dbddcbce4a3f1f3dc2e9f"
+                },
+                "in_force": {
+                    "from": "1999-01-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001862/1999-01-01_0/xml/BWBR0001862_1999-01-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "a40ef3e0ac2aece026fa7684e96e95e6efb62443753f5967e69387a1881b6076ed73553812671859e068b843f4d99da5ba2d4e792bc77b0d49e52036921528c8"
+                },
+                "shown": {
+                    "from": "1999-01-01"
+                },
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "caveats": [
+                    {
+                        "kind": "publisher_hash_differs",
+                        "algorithm": "sha512"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 6577,
+                "end": 6734
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0001854",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "433"
+                },
+                "identifier": "jci1.3:c:BWBR0001854&artikel=433"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "dangling",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "source_in_force_from": "1934-03-01",
+                "coverage": {
+                    "from": "2002-04-01",
+                    "held": 126,
+                    "named": 126
+                },
+                "printed": [],
+                "caveats": [
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2002-04-01"
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        }
+    },
+    "notes": [
+        "The register's history of the Criminal Code names no article 433 in any rendition it serves, and the first and the latest rendition hold no element for it.",
+        "A reader checked this row of the Dutch run on 10 December 2026 and judged it right: the first and the latest consolidation have no heading and no marker for article 433."
+    ]
+}

@@ -1,0 +1,35 @@
+{
+  "seed": 20261209,
+  "population": "386207 tagged references in law text, status ok, target an artikel",
+  "sound": {
+    "n": 25,
+    "expected": [
+      "resolves_on_snapshot",
+      "resolved"
+    ],
+    "passed_recheck_rule": 25,
+    "passed_core_rule": 25,
+    "outcomes": {
+      "resolves_on_snapshot": 25
+    },
+    "resolutions": {
+      "resolved": 25
+    }
+  },
+  "seeded": {
+    "n": 25,
+    "expected": [
+      "dangling_on_every_held_date",
+      "dangling"
+    ],
+    "mutation": "target artikel number + 'zq'",
+    "passed_recheck_rule": 25,
+    "passed_core_rule": 25,
+    "outcomes": {
+      "dangling_on_every_held_date": 25
+    },
+    "resolutions": {
+      "dangling": 25
+    }
+  }
+}

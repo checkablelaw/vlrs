@@ -1,0 +1,140 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "undetermined",
+    "description": "The annex to the decision setting the selection list of the National Ombudsman cites article 27 of the National Ombudsman Act, by a reference the register marks in the text. The register no longer prints article 27; it printed it from 12 March 2002, the start of its coverage of that Act, to 14 March 2005. The source's text applies from 11 December 1999, before coverage starts, so whether the target was printed on that day is unknown, and the result is undetermined rather than a resolution at another date.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0003372",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003372/manifest.xml",
+            "fingerprint": "sha256:ac09660deaae88233c25575e812a2a272d7c245dcc3391eb54c7afdf7fa85dee",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003372",
+            "rendition": "2002-03-12_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003372/2002-03-12_0/xml/BWBR0003372_2002-03-12_0.xml",
+            "fingerprint": "sha256:40417c52f17d9491f3084a39487bd3139ee2893b96649d350a76971b6d9bfee2"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003372",
+            "rendition": "2003-06-30_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003372/2003-06-30_0/xml/BWBR0003372_2003-06-30_0.xml",
+            "fingerprint": "sha256:0591de5dcf3d97698636b357dafc43bb702774ccaa0dba820b7830abc8757382"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003372",
+            "rendition": "2005-03-15_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003372/2005-03-15_0/xml/BWBR0003372_2005-03-15_0.xml",
+            "fingerprint": "sha256:527fa0aea07e85d95f0add6ed3a44bd6ed1b94bf860d21c09e9e9b4ba1819496"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0010853",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0010853/manifest.xml",
+            "fingerprint": "sha256:366224307065f5a44fd62243027bac804d1c789e84a7c0be44f9e6f7b20557c6",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0010853",
+            "rendition": "1999-12-11_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0010853/1999-12-11_0/xml/BWBR0010853_1999-12-11_0.xml",
+            "fingerprint": "sha256:ae02e1660f3fecb95a249a994476369146d8ed819fb6e42b72fe5cd89b776080"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0010853",
+                "rendition": "1999-12-11_0",
+                "unit": {
+                    "kind": "bijlage",
+                    "position": 1
+                },
+                "fingerprint": "sha256:ae02e1660f3fecb95a249a994476369146d8ed819fb6e42b72fe5cd89b776080",
+                "span": {
+                    "start": 9999,
+                    "end": 280014,
+                    "fingerprint": "sha256:fbce9486e22b8ac6f50ce4a6585d8450b2aba349dfb0084359e03865d1c4b04f"
+                },
+                "in_force": {
+                    "from": "1999-12-11"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0010853/1999-12-11_0/xml/BWBR0010853_1999-12-11_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "0d3ba2740f72081d1983f69b372ea884c3a9ee5410f7b9565a5f2cbe7f1385fe54034a8c77203445c2822e26c2b31ecbe92a76fa00dbed4ad94f5e4e761739d7"
+                },
+                "shown": {
+                    "from": "1999-12-11"
+                },
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 154523,
+                "end": 154678
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0003372",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "27"
+                },
+                "identifier": "jci1.3:c:BWBR0003372&artikel=27"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "undetermined",
+                "because": "source_before_coverage",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "source_in_force_from": "1999-12-11",
+                "coverage": {
+                    "from": "2002-03-12",
+                    "held": 17,
+                    "named": 17
+                },
+                "printed": [
+                    {
+                        "from": "2002-03-12",
+                        "until": "2005-03-14"
+                    }
+                ],
+                "caveats": [
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2002-03-12"
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        }
+    }
+}

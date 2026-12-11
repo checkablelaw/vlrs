@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0034925/2014-03-15/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0034925" inwerkingtreding="2014-03-15"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties><redactionele-correctie label-id="12577144" oud-revisie-id="30559881" nieuw-revisie-id="31519721"/><redactionele-correctie label-id="12577144" oud-revisie-id="31519721" nieuw-revisie-id="41490561"/><redactionele-correctie label-id="12579044" oud-revisie-id="30739771" nieuw-revisie-id="31524041"/><redactionele-correctie label-id="12579054" oud-revisie-id="30739781" nieuw-revisie-id="31524071"/></redactionele-correcties><wetgeving dtdversie="2.0" soort="wet" stam-id="12606703" versie-id="21285582" id="C30561821" label-id="12579084" inwerkingtredingsdatum="2014-03-15">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="12606723" versie-id="21283492" id="C30559731" label-id="12576994" inwerking="2014-03-15" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">Wet van 1 maart 2014 inzake regels over de gemeentelijke verantwoordelijkheid voor preventie, ondersteuning, hulp en zorg aan jeugdigen en ouders bij opgroei- en opvoedingsproblemen, psychische problemen en stoornissen (Jeugdwet)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="12606733" versie-id="21283502" id="C30559741" label-id="12577004" inwerking="2014-03-15" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14">Jeugdwet<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="12606743" versie-id="21283512" id="C30559751" label-id="12577014" inwerking="2014-03-15" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <wij>Wij Willem-Alexander, bij de gratie Gods, Koning der Nederlanden, Prins van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al>Allen, die deze zullen zien of horen lezen, saluut! doen te weten:</considerans.al>
+    <considerans.al>Alzo Wij in overweging genomen hebben, dat het wenselijk is de verantwoordelijkheid voor het voorkomen van, de ondersteuning, hulp en zorg bij opgroei- en opvoedingsproblemen, psychische problemen en stoornissen, de uitvoering van de kinderbeschermingsmaatregelen en de jeugdreclassering bij de gemeente te beleggen, om te komen tot betere samenwerking van hulpverleners rond gezinnen, eerdere ondersteuning bij opgroei- en opvoedingsproblemen, psychische problemen en stoornissen, hulp op maat en meer ruimte voor professionals en tot het demedicaliseren, ontzorgen en normaliseren van de jeugdsector, waarbij het uitgangspunt is dat de verantwoordelijkheid voor het gezond en veilig opgroeien van jeugdigen allereerst bij de ouders en de jeugdige zelf ligt;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Zo is het, dat Wij, de Afdeling advisering van de Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk1" stam-id="12606783" versie-id="21283552" id="C30559791" label-id="12577054" inwerking="2014-03-15" label="Hoofdstuk 1" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">1</nr>
+    <titel status="officieel">Begripsbepalingen en reikwijdte</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1" stam-id="12606753" versie-id="21283522" id="C30559761" label-id="12577024" inwerking="2014-03-15" label="Artikel 1.1" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1.1</nr>
+  </kop>
+  <al>In deze wet en de daarop berustende bepalingen wordt verstaan onder:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="ongemarkeerd">
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._1">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">accommodatie:</nadruk> bouwkundige voorziening of deel van een bouwkundige voorziening met het daarbij behorende terrein, waar jeugdhulp wordt verleend door of namens een jeugdhulpaanbieder;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._2">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">advies- en meldpunt huiselijk geweld en kindermishandeling:</nadruk> advies- en meldpunt huiselijk geweld en kindermishandeling als bedoeld in artikel 12a van de Wet maatschappelijke ondersteuning;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._3">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">begeleiding:</nadruk> activiteiten waarmee een jeugdige wordt ondersteund bij het uitvoeren van dagelijkse levensverrichtingen en het aanbrengen en behouden van structuur in en regie over het persoonlijk leven;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._4">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">burgerservicenummer:</nadruk> burgerservicenummer als bedoeld in <extref doc="jci1.3:c:BWBR0022428&amp;artikel=1" label-id="9168144" verwijzing-id="2627899" bwb-id="BWBR0022428">artikel 1 van de Wet algemene bepalingen burgerservicenummer</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._5">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">calamiteit:</nadruk> niet-beoogde of onverwachte gebeurtenis, die betrekking heeft op de kwaliteit van de jeugdhulp en die tot een ernstig schadelijk gevolg voor of de dood van een jeugdige of een ouder heeft geleid;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._6">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">college:</nadruk> college van burgemeester en wethouders;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._7">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">dossier:</nadruk> geheel van schriftelijk of elektronisch vastgelegde gegevens met betrekking tot de verlening van jeugdhulp aan een jeugdige of ouder of de uitvoering van een kinderbeschermingsmaatregel of jeugdreclassering;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._8">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">familiegroepsplan:</nadruk> hulpverleningsplan of plan van aanpak opgesteld door de ouders, samen met bloedverwanten, aanverwanten of anderen die tot de sociale omgeving van de jeugdige behoren;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._9">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">gecertificeerde instelling:</nadruk> rechtspersoon die in het bezit is van een certificaat of voorlopig certificaat als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577254" verwijzing-id="2627694" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4">artikel 3.4</intref> en die een kinderbeschermingsmaatregel of jeugdreclassering uitvoert;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._10">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">gekwalificeerde gedragswetenschapper:</nadruk> gedragswetenschapper behorende tot een bij regeling van Onze Ministers aangewezen categorie;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._11">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">gesloten accommodatie:</nadruk> bouwkundige voorziening of deel van een bouwkundige voorziening met het daarbij behorende terrein, waar gesloten jeugdhulp wordt verleend;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._12">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">gesloten jeugdhulp:</nadruk> opname, verblijf en jeugdhulp in een gesloten accommodatie op basis van een machtiging als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=6&amp;paragraaf=6.1&amp;artikel=6.1.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577644" verwijzing-id="2627900" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk6/Paragraaf6.1/Artikel6.1.2">artikel 6.1.2</intref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._13">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">geweld bij de verlening van jeugdhulp of de uitvoering van een kinderbeschermingsmaatregel of jeugdreclassering:</nadruk> lichamelijk, geestelijk of seksueel geweld jegens een jeugdige of een ouder, of bedreiging daarmee, door iemand die werkzaam is voor de jeugdhulpaanbieder of een gecertificeerde instelling, of door iemand die werkzaam is voor een rechtspersoon die in opdracht van de aanbieder of gecertificeerde instelling jeugdhulp verleent of door een andere jeugdige of ouder met wie de jeugdige of ouder gedurende het etmaal of een dagdeel bij de aanbieder verblijft;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._14">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">huiselijk geweld:</nadruk> huiselijk geweld als bedoeld in <extref doc="jci1.3:c:BWBR0020031&amp;artikel=1" label-id="8525674" verwijzing-id="2627901" bwb-id="BWBR0020031">artikel 1 van de Wet maatschappelijke ondersteuning</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._15">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">hulpverleningsplan:</nadruk> plan betreffende de verlening van jeugdhulp als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=4&amp;paragraaf=4.1&amp;artikel=4.1.3&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577314" verwijzing-id="2627902" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk4/Paragraaf4.1/Artikel4.1.3">artikel 4.1.3</intref> en <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=6&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577994" verwijzing-id="2627903" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk6">hoofdstuk 6</intref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._16">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">inspectie:</nadruk> inspectie jeugdzorg, bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=9&amp;artikel=9.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578764" verwijzing-id="2627904" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk9/Artikel9.1">artikel 9.1</intref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._17">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdarts:</nadruk> arts die als jeugdarts KNMG is ingeschreven in het door het College Geneeskundig Specialismen van de Koninklijke Nederlandsche Maatschappij ter bevordering van de Geneeskunst ingestelde profielregister jeugdgezondheidszorg;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._18">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdgezondheidszorg:</nadruk> jeugdgezondheidszorg als bedoeld in <extref doc="jci1.3:c:BWBR0024705&amp;artikel=1" label-id="9743544" verwijzing-id="2627905" bwb-id="BWBR0024705">artikel 1 van de Wet publieke gezondheid</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._19">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdhulp:</nadruk>
+      </al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._19/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>ondersteuning van en hulp en zorg, niet zijnde preventie, aan jeugdigen en hun ouders bij het verminderen, stabiliseren, behandelen en opheffen van of omgaan met de gevolgen van psychische problemen en stoornissen, psychosociale problemen, gedragsproblemen of een verstandelijke beperking van de jeugdige, opvoedingsproblemen van de ouders of adoptiegerelateerde problemen;</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;artikel=1.1&amp;o=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=1"/></jcis></meta-data></li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._19/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>het bevorderen van de deelname aan het maatschappelijk verkeer en van het zelfstandig functioneren van jeugdigen met een somatische, verstandelijke, lichamelijke of zintuiglijke beperking, een chronisch psychisch probleem of een psychosociaal probleem en die de leeftijd van achttien jaar nog niet hebben bereikt, en</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;artikel=1.1&amp;o=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=2"/></jcis></meta-data></li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._19/Onderdeel3">
+          <li.nr>3°.</li.nr>
+          <al>het ondersteunen bij of het overnemen van activiteiten op het gebied van de persoonlijke verzorging gericht op het opheffen van een tekort aan zelfredzaamheid bij jeugdigen met een verstandelijke, lichamelijke of zintuiglijke beperking of een somatische of psychiatrische aandoening of beperking, die de leeftijd van achttien jaar nog niet hebben bereikt,</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;artikel=1.1&amp;o=3&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=3"/></jcis></meta-data></li>
+      </lijst>
+      <al> met dien verstande dat de leeftijdgrens van achttien jaar niet geldt voor jeugdhulp in het kader van jeugdstrafrecht;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._20">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdhulpaanbieder:</nadruk>
+      </al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._20/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>natuurlijke persoon die, het verband van natuurlijke personen dat of de rechtspersoon die bedrijfsmatig jeugdhulp doet verlenen onder verantwoordelijkheid van het college;</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._20/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>solistisch werkende jeugdhulpverlener onder verantwoordelijkheid van het college;</al>
+        </li>
+      </lijst>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._21">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdhulpverlener:</nadruk> natuurlijke persoon die beroepsmatig jeugdhulp verleent;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._22">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdige:</nadruk> persoon die:</al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._22/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>de leeftijd van achttien jaar nog niet heeft bereikt,</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._22/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>de leeftijd van achttien jaar heeft bereikt en ten aanzien van wie op grond van <extref doc="jci1.3:c:BWBR0001854&amp;artikel=77c" label-id="2964214" verwijzing-id="2627906" bwb-id="BWBR0001854">artikel 77c van het Wetboek van Strafrecht</extref> recht is gedaan overeenkomstig de <extref doc="jci1.3:c:BWBR0001854&amp;artikel=77aa" label-id="2964254,2964264,2964274,2964284,2964294,2964304,2964314,2964324,2964334,2964344,2964354,2964364,2964374,2964384,2964394,2964404,2964414,2964424,2964434,2964444,2964454,2964464,2964474,2964484,2964494,2964504,2964514,2964524,2964534,2964544,9328924,9328934,9328954,11097794,11479094,11479104,11479184,11479194,12423054,12423064" verwijzing-id="2627907" bwb-id="BWBR0001854">artikelen 77g tot en met 77gg van het Wetboek van Strafrecht</extref>, of</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._22/Onderdeel3">
+          <li.nr>3°.</li.nr>
+          <al>de leeftijd van achttien jaar doch niet de leeftijd van drieëntwintig jaar heeft bereikt, en voor wie de voortzetting van jeugdhulp als bedoeld in onderdeel 1°, die was aangevangen, of voor wie het college vóór het bereiken van de leeftijd van achttien jaar heeft bepaald dat een voorziening op het gebied van jeugdhulp noodzakelijk is of voor wie, na beëindiging van jeugdhulp die was aangevangen vóór het bereiken van de leeftijd van achttien jaar, binnen een termijn van een half jaar hervatting van de jeugdhulp noodzakelijk is;</al>
+        </li>
+      </lijst>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._23">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">jeugdreclassering:</nadruk> reclasseringswerkzaamheden, genoemd in <extref doc="jci1.3:c:BWBR0001854&amp;artikel=77hh" label-id="2964554" verwijzing-id="2627908" bwb-id="BWBR0001854">artikel 77hh, eerste lid, van het Wetboek van Strafrecht</extref>, begeleiding, genoemd in artikel 77hh, tweede lid, van dat wetboek en het begeleiding van en toezicht houden op jeugdigen die deel nemen aan een scholings- en trainingsprogramma als bedoeld in <extref doc="jci1.3:c:BWBR0011756&amp;artikel=3" label-id="1380104" verwijzing-id="2627909" bwb-id="BWBR0011756">artikel 3 van de Beginselenwet justitiële jeugdinrichtingen</extref>, het geven van de aanwijzingen, bedoeld in <extref doc="jci1.3:c:BWBR0011756&amp;artikel=12" label-id="1380234" verwijzing-id="2627910" bwb-id="BWBR0011756">artikel 12, vijfde lid, van die wet</extref>, of de overige taken die bij of krachtens de wet aan de gecertificeerde instellingen zijn opgedragen;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._24">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">kinderbeschermingsmaatregel:</nadruk> voogdij en de voorlopige voogdij op grond van <extref doc="jci1.3:c:BWBR0002656" label-id="2761264" verwijzing-id="2627911" bwb-id="BWBR0002656">Boek 1 van het Burgerlijk Wetboek</extref>, de ondertoezichtstelling, bedoeld in <extref doc="jci1.3:c:BWBR0002656&amp;artikel=254" label-id="2757554" verwijzing-id="2627912" bwb-id="BWBR0002656">artikel 254, eerste lid, Boek 1 van het Burgerlijk Wetboek</extref> en de voorlopige ondertoezichtstelling, bedoeld in <extref doc="jci1.3:c:BWBR0002656&amp;artikel=255" label-id="2757564" verwijzing-id="2627913" bwb-id="BWBR0002656">artikel 255 Boek 1 van het Burgerlijk Wetboek</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._25">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">kindermishandeling:</nadruk> elke vorm van voor een minderjarige bedreigende of gewelddadige interactie van fysieke, psychische of seksuele aard, die de ouders of andere personen ten opzichte van wie de minderjarige in een relatie van afhankelijkheid of van onvrijheid staat, actief of passief opdringen, waardoor ernstige schade wordt berokkend of dreigt te worden berokkend aan de minderjarige in de vorm van fysiek of psychisch letsel;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._26">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">maatschappelijke ondersteuning:</nadruk> maatschappelijke ondersteuning als bedoeld in <extref doc="jci1.3:c:BWBR0020031&amp;artikel=1" label-id="8525674" verwijzing-id="2627914" bwb-id="BWBR0020031">artikel 1 van de Wet maatschappelijke ondersteuning</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._27">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">machtiging gesloten jeugdhulp:</nadruk> de machtiging, bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=6&amp;paragraaf=6.1&amp;artikel=6.1.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577644" verwijzing-id="2627915" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk6/Paragraaf6.1/Artikel6.1.2">artikel 6.1.2</intref>.</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._28">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">medisch specialist:</nadruk> geneeskundig specialist die als specialist is ingeschreven in een door het College Geneeskundig Specialismen van de Koninklijke Nederlandsche Maatschappij ter bevordering van de Geneeskunst ingestelde register als bedoeld in <extref doc="jci1.3:c:BWBR0006251&amp;artikel=14" label-id="2029374" verwijzing-id="2627916" bwb-id="BWBR0006251">artikel 14 van de Wet op de beroepen in de individuele gezondheidszorg</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._29">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">Onze Ministers:</nadruk> Onze Minister van Volksgezondheid, Welzijn en Sport en Onze Minister van Veiligheid en Justitie tezamen;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._30">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">opgroei- en opvoedingsproblemen, psychische problemen en stoornissen:</nadruk>
+      </al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._30/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>psychische problemen en stoornissen, psychosociale problemen, gedragsproblemen of een verstandelijke beperking van de jeugdige, opvoedingsproblemen van de ouders of adoptiegerelateerde problemen;</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._30/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>beperkingen in de zelfredzaamheid en maatschappelijke participatie in verband met een somatische, verstandelijke, lichamelijke of zintuiglijke beperking, een chronisch psychisch probleem of een psychosociaal probleem bij een jeugdige die de leeftijd van achttien jaar nog niet heeft bereikt, en</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._30/Onderdeel3">
+          <li.nr>3°.</li.nr>
+          <al>een tekort aan zelfredzaamheid in verband met een verstandelijke, lichamelijke of zintuiglijke beperking of een somatische of psychiatrische aandoening of beperking bij een jeugdige die de leeftijd van achttien jaar nog niet heeft bereikt;</al>
+        </li>
+      </lijst>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._31">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">ouder:</nadruk> gezaghebbende ouder, adoptiefouder, stiefouder of een ander die een jeugdige als behorend tot zijn gezin verzorgt en opvoedt, niet zijnde een pleegouder;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._32">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">persoonsgegevens, verwerking, bestand, onderscheidenlijk verantwoordelijke:</nadruk> hetgeen daaronder wordt verstaan in de <extref doc="jci1.3:c:BWBR0011468" label-id="1367854" verwijzing-id="2627917" bwb-id="BWBR0011468">Wet bescherming persoonsgegevens</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._33">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">plan van aanpak:</nadruk> plan betreffende de uitvoering van een kinderbeschermingsmaatregel of jeugdreclassering als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=4&amp;paragraaf=4.1&amp;artikel=4.1.3&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577314" verwijzing-id="2627918" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk4/Paragraaf4.1/Artikel4.1.3">artikel 4.1.3</intref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._34">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">pleegouder:</nadruk> persoon die een jeugdige die niet zijn kind of stiefkind is, als behorende tot zijn gezin verzorgt en daartoe een pleegcontract als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=5&amp;artikel=5.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577594" verwijzing-id="2627919" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk5/Artikel5.2">artikel 5.2, eerste lid</intref>, heeft gesloten met een pleegzorgaanbieder;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._35">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">pleegoudervoogd:</nadruk> pleegouder die tevens belast is met voogdij als bedoeld in <extref doc="jci1.3:c:BWBR0002656" label-id="2761264" verwijzing-id="2627689" bwb-id="BWBR0002656">boek 1 Burgerlijk Wetboek</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._36">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">pleegzorgaanbieder:</nadruk> jeugdhulpaanbieder die pleegzorg biedt;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._37">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">preventie:</nadruk> op preventie gerichte ondersteuning van jeugdigen met of jeugdigen met een risico op psychische problemen en stoornissen, psychosociale problemen, gedragsproblemen of een verstandelijke beperking of van de ouders met of met een risico op opvoedingsproblemen;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._38">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">strafrechtelijke beslissing:</nadruk> beslissing van de officier van justitie of de strafrechter met toepassing van <extref doc="jci1.3:c:BWBR0001854&amp;titeldeel=VIII_A" label-id="2964594" verwijzing-id="2627898" bwb-id="BWBR0001854">titel VIII A van het Eerste Boek van het Wetboek van Strafrecht</extref> of een beslissing als bedoeld in <extref doc="jci1.3:c:BWBR0001903&amp;artikel=493" label-id="3008224" verwijzing-id="2627923" bwb-id="BWBR0001903">artikel 493 van het Wetboek van Strafvordering</extref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._39">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">vertrouwenspersoon:</nadruk> persoon die jeugdigen, ouders of pleegouders op hun verzoek ondersteunt in aangelegenheden die samenhangen met de wettelijke taken en verantwoordelijkheden van het college, de jeugdhulpaanbieder, de gecertificeerde instelling en het advies- en meldpunt huiselijk geweld en kindermishandeling;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._40">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">verwijsindex:</nadruk> verwijsindex risicojongeren als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=7&amp;paragraaf=7.1&amp;sub-paragraaf=7.1.2&amp;artikel=7.1.2.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578034" verwijzing-id="2627920" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk7/Paragraaf7.1/Sub-paragraaf7.1.2/Artikel7.1.2.1">artikel 7.1.2.1</intref>;</al>
+    </li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._41">
+      <li.nr>–</li.nr>
+      <al>
+        <nadruk type="cur">woonplaats:</nadruk>
+      </al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._41/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>woonplaats als bedoeld in <extref doc="jci1.3:c:BWBR0002656&amp;artikel=12" label-id="2750984" verwijzing-id="2627921" bwb-id="BWBR0002656">artikel 12 van Boek 1 van het Burgerlijk Wetboek</extref>;</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._41/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>ingeval de voogdij over de jeugdige berust bij een instelling als bedoeld in <extref doc="jci1.3:c:BWBR0002656&amp;artikel=302" label-id="2758694" verwijzing-id="2627922" bwb-id="BWBR0002656">artikel 302 van Boek 1 van het Burgerlijk Wetboek</extref>: de plaats van het werkelijke verblijf van de jeugdige;</al>
+        </li>
+        <li bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1/Onderdeel._41/Onderdeel3">
+          <li.nr>3°.</li.nr>
+          <al>ingeval de woonplaats, bedoeld onder 1° en 2°, onbekend is dan wel buiten Nederland is: de plaats van het werkelijke verblijf van de jeugdige op het moment van de hulpvraag.</al>
+        </li>
+      </lijst>
+    </li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=1.1&amp;g=2014-03-15" onderdeel="artikel=1.1" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=1.1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;artikel=1.1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=1.1" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=1.1"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.2" stam-id="12606763" versie-id="21894192" id="C31577051" label-id="12577034" inwerking="2015-01-01" label="Artikel 1.2" bron="Stb.2014-494" effect="wijziging" ondertekening_bron="2014-12-03" publicatie_bron="2014-12-12" publicatie_iwt="2014-12-18" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">1.2</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.3" stam-id="12606773" versie-id="21823892" id="C31519511" label-id="12577044" inwerking="2015-01-01" label="Artikel 1.3" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">1.3</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=1&amp;g=2014-03-15" onderdeel="hoofdstuk=1" korte-verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="hoofdstuk=1" korte-verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=1"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk2" stam-id="12606943" versie-id="21283712" id="C30559951" label-id="12577214" inwerking="2014-03-15" label="Hoofdstuk 2" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">2</nr>
+    <titel status="officieel">Gemeente</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.1" stam-id="12606793" versie-id="21823912" id="C31519561" label-id="12577064" inwerking="2015-01-01" label="Artikel 2.1" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.1</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2" stam-id="12606803" versie-id="21283572" id="C30559811" label-id="12577074" inwerking="2014-03-15" label="Artikel 2.2" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid1" label-id="12577074L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De gemeenteraad stelt telkens periodiek een plan vast dat richting geeft aan de door de gemeenteraad en het college te nemen beslissingen betreffende preventie en jeugdhulp, de uitvoering van kinderbeschermingsmaatregelen en jeugdreclassering.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2" label-id="12577074L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het plan bevat de hoofdzaken van het door de gemeente te voeren beleid betreffende preventie, jeugdhulp, de uitvoering van de kinderbeschermingsmaatregelen en jeugdreclassering en geeft daarbij in ieder geval aan:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>wat de gemeentelijke visie en doelstellingen zijn van dit beleid;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>hoe dit beleid zal worden uitgevoerd in samenhang met de verantwoordelijkheid van het college inzake het advies- en meldpunt huiselijk geweld en kindermishandeling en welke acties in de door het plan bestreken periode zullen worden ondernomen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>welke resultaten de gemeente in de door het plan bestreken periode wenst te behalen, hoe gemeten zal worden of deze resultaten zijn behaald en welke outcomecriteria gehanteerd worden ten aanzien van jeugdhulpaanbieders en gecertificeerde instellingen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>hoe het college uitvoering zal geven aan <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.7&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577124" verwijzing-id="2627934" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.7">artikel 2.7, tweede lid</intref>, en hoe wordt gewaarborgd dat de jeugdhulpaanbieder voldoet aan de eisen inzake de verantwoordelijkheidstoedeling, gesteld bij of krachtens <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=4&amp;paragraaf=4.1&amp;artikel=4.1.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577294" verwijzing-id="2627935" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk4/Paragraaf4.1/Artikel4.1.1">artikel 4.1.1, tweede lid</intref>, juncto <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=4&amp;paragraaf=4.1&amp;artikel=4.1.5&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577334" verwijzing-id="2627936" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk4/Paragraaf4.1/Artikel4.1.5">4.1.5, eerste lid</intref>, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid2/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>op welke wijze de gemeenteraad en het college zich hebben vergewist van de behoeften van kleine doelgroepen.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;o=e&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=e"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2/Lid3" label-id="12577074L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Het plan wordt, voor zover het de afstemming van en effectieve samenwerking met het onderwijs betreft, niet vastgesteld dan nadat over een concept van het plan op overeenstemming gericht overleg heeft plaatsgevonden met het samenwerkingsverband, bedoeld in <extref doc="jci1.3:c:BWBR0003420&amp;artikel=18a" label-id="11864824" verwijzing-id="2627937" bwb-id="BWBR0003420">artikel 18a van de Wet op het primair onderwijs</extref> en het samenwerkingsverband, bedoeld in <extref doc="jci1.3:c:BWBR0002399&amp;artikel=17a" label-id="2998744" verwijzing-id="2627938" bwb-id="BWBR0002399">artikel 17a van de Wet op het voortgezet onderwijs</extref>. Het overleg met deze samenwerkingsverbanden vindt plaats overeenkomstig een procedure, vastgesteld door het samenwerkingsverband en het college van de gemeente of gemeenten. De procedure bevat een voorziening voor het beslechten van geschillen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;lid=3&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=2.2&amp;g=2014-03-15" onderdeel="artikel=2.2" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=2.2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=2.2" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=2.2"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.3" stam-id="12606813" versie-id="21283582" id="C41490481" label-id="12577084" inwerking="2015-01-01" label="Artikel 2.3" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.3</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.4" stam-id="12606823" versie-id="21823942" id="C32205221" label-id="12577094" inwerking="2015-01-01" label="Artikel 2.4" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.4</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.5" stam-id="12606833" versie-id="21283602" id="C31563241" label-id="12577104" inwerking="2015-01-01" label="Artikel 2.5" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.5</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.6" stam-id="12606843" versie-id="21823962" id="C33854301" label-id="12577114" inwerking="2015-01-01" label="Artikel 2.6" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.6</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.7" stam-id="12606853" versie-id="21283622" id="C33854311" label-id="12577124" inwerking="2015-01-01" label="Artikel 2.7" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.7</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.8" stam-id="12606863" versie-id="21584832" id="C33854321" label-id="12577134" inwerking="2015-01-01" label="Artikel 2.8" bron="Stb.2014-270" effect="wijziging" ondertekening_bron="2014-07-02" publicatie_bron="2014-07-15" publicatie_iwt="2014-07-15" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.8</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9" stam-id="12606873" versie-id="21283642" id="C41490561" label-id="12577144" inwerking="2014-03-15" label="Artikel 2.9" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.9</nr>
+  </kop>
+  <al>De gemeenteraad stelt bij verordening en met inachtneming van het bepaalde bij of krachtens deze wet in ieder geval regels:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>over de door het college te verlenen individuele voorzieningen en overige voorzieningen, met betrekking tot de voorwaarden voor toekenning en de wijze van beoordeling van, en de afwegingsfactoren bij een individuele voorziening;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>over de wijze waarop de toegang tot en de toekenning van een individuele voorziening wordt afgestemd met andere voorzieningen op het gebied van zorg, onderwijs, maatschappelijke ondersteuning, werk en inkomen;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9/Onderdeelc">
+      <li.nr>c.</li.nr>
+      <al>de wijze waarop de hoogte van een persoonsgebonden budget als bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=8&amp;paragraaf=8.1&amp;artikel=8.1.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578554" verwijzing-id="2627956" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk8/Paragraaf8.1/Artikel8.1.1">artikel 8.1.1</intref> wordt vastgesteld, en</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9/Onderdeeld">
+      <li.nr>d.</li.nr>
+      <al>voor de bestrijding van het ten onrechte ontvangen van een individuele voorziening of een persoonsgebonden budget, alsmede van misbruik of oneigenlijk gebruik van de wet.</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=2.9&amp;g=2014-03-15" onderdeel="artikel=2.9" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=2.9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=2.9" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=2.9"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.10" stam-id="12606883" versie-id="21556512" id="C31519731" label-id="12577154" inwerking="2015-01-01" label="Artikel 2.10" bron="Stb.2014-280" effect="wijziging" ondertekening_bron="2014-07-09" publicatie_bron="2014-07-18" publicatie_iwt="2014-07-18" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.10</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.11" stam-id="12606893" versie-id="21283662" id="C31519871" label-id="12577164" inwerking="2015-01-01" label="Artikel 2.11" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.11</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.12" stam-id="12606903" versie-id="21283672" id="C35841721" label-id="12577174" inwerking="2015-01-01" label="Artikel 2.12" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.12</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.13" stam-id="12606913" versie-id="21283682" id="C41490591" label-id="12577184" inwerking="2015-01-01" label="Artikel 2.13" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.13</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.14" stam-id="12606923" versie-id="21283692" id="C41490601" label-id="12577194" inwerking="2015-01-01" label="Artikel 2.14" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.14</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.15" stam-id="12606933" versie-id="21283702" id="C30559941" label-id="12577204" inwerking="2014-03-15" label="Artikel 2.15" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2.15</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.15/Lid1" label-id="12577204L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Ministers kunnen, indien zij met betrekking tot de rechtmatige uitvoering van deze wet ernstige tekortkomingen vaststellen, aan het college, nadat het college gedurende acht weken in de gelegenheid is gesteld zijn zienswijze naar voren te brengen, een aanwijzing geven. Zij treden daarbij niet in de besluitvorming inzake individuele gevallen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.15&amp;lid=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.15/Lid2" label-id="12577204L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In de aanwijzing wordt een termijn opgenomen waarbinnen het college de uitvoering in overeenstemming heeft gebracht met de aanwijzing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.15&amp;lid=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=2.15&amp;g=2014-03-15" onderdeel="artikel=2.15" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=2.15"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.15&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=2.15" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=2.15"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=2&amp;g=2014-03-15" onderdeel="hoofdstuk=2" korte-verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="hoofdstuk=2" korte-verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=2"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk3" stam-id="12607013" versie-id="21283782" id="C30560021" label-id="12577284" inwerking="2014-03-15" label="Hoofdstuk 3" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">3</nr>
+    <titel status="officieel">Gecertificeerde instellingen</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.1" stam-id="12606953" versie-id="21823982" id="C31519981" label-id="12577224" inwerking="2015-01-01" label="Artikel 3.1" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">3.1</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.2" stam-id="12606963" versie-id="21283732" id="C41490621" label-id="12577234" inwerking="2015-01-01" label="Artikel 3.2" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">3.2</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.3" stam-id="12606973" versie-id="21283742" id="C41490641" label-id="12577244" inwerking="2015-01-01" label="Artikel 3.3" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">3.3</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4" stam-id="12606983" versie-id="21283752" id="C30559991" label-id="12577254" inwerking="2014-03-15" label="Artikel 3.4" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3.4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid1" label-id="12577254L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Minister van Veiligheid en Justitie wijst de certificerende instelling aan.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid2" label-id="12577254L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De certificerende instelling, bedoeld in het eerste lid, beslist op aanvraag over de afgifte van een certificaat en een voorlopig certificaat en is bevoegd een afgegeven certificaat in te trekken of te schorsen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid3" label-id="12577254L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Een certificaat of een voorlopig certificaat wordt afgegeven als de aanvrager voldoet aan de in deze wet gestelde voorschriften.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=3&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid4" label-id="12577254L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Onze Minister van Veiligheid en Justitie stelt een normenkader vast, waaraan de aanvrager moet voldoen om een certificaat te verkrijgen. Daarin worden in ieder geval eisen opgenomen omtrent:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid4/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de deskundigheid van de medewerker van de gecertificeerde instelling;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=4&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid4/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de gehanteerde methodieken en interventies;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=4&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid4/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>de organisatie en haar processen, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=4&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid4/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>de samenwerking met andere organisaties.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=4&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=4&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid5" label-id="12577254L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>Een certificaat wordt afgegeven voor een periode van vijf jaar en een voorlopig certificaat wordt afgegeven voor een periode van twee jaar.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=5&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid6" label-id="12577254L6">
+    <lidnr status="officieel">6</lidnr>
+    <al>Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid6/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de eisen waaraan de certificerende instelling, bedoeld in het eerste lid, moet voldoen en het toezicht door Onze Minister van Veiligheid op deze instelling;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=6&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid6/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de wijze waarop de aanvraag voor een certificaat of een voorlopig certificaat wordt gedaan en de gegevens die de aanvrager daarbij verstrekt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=6&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid6/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>de gronden waarop en de gevallen waarin een certificaat wordt geschorst of ingetrokken, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=6&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4/Lid6/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>de vergoeding van de kosten die zijn verschuldigd in verband met de afgifte van een certificaat of voorlopig certificaat.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=6&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;lid=6&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=6"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=3.4&amp;g=2014-03-15" onderdeel="artikel=3.4" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=3.4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=3.4" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=3.4"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.5" stam-id="12606993" versie-id="21824002" id="C41490661" label-id="12577264" inwerking="2015-01-01" label="Artikel 3.5" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">3.5</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=3&amp;g=2014-03-15" onderdeel="hoofdstuk=3" korte-verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="hoofdstuk=3" korte-verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=3"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk4" stam-id="12607303" versie-id="21284072" id="C31342191" label-id="12577574" inwerking="2015-01-01" label="Hoofdstuk 4" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">4</nr>
+    <titel status="officieel">Eisen aan jeugdhulpaanbieders en gecertificeerde instellingen</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk5" stam-id="12607353" versie-id="21284122" id="C31342201" label-id="12577624" inwerking="2015-01-01" label="Hoofdstuk 5" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">5</nr>
+    <titel status="officieel">Pleegzorg</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk6" stam-id="12607723" versie-id="21284492" id="C31342211" label-id="12577994" inwerking="2015-01-01" label="Hoofdstuk 6" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">6</nr>
+    <titel status="officieel">Gesloten jeugdhulp bij ernstige opgroei- en opvoedingsproblemen</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk7" stam-id="12608273" versie-id="21285042" id="C31342221" label-id="12578544" inwerking="2015-01-01" label="Hoofdstuk 7" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">7</nr>
+    <titel status="officieel">Gegevensverwerking, privacy en toestemming</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk8" stam-id="12608483" versie-id="21851392" id="C31364621" label-id="12578754" inwerking="2015-01-01" label="Hoofdstuk 8" bron="Stb.2014-442" effect="structuurwijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">8</nr>
+    <titel status="officieel">Financiën en verantwoording</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk9" stam-id="12608553" versie-id="21285322" id="C31342241" label-id="12578824" inwerking="2015-01-01" label="Hoofdstuk 9" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">9</nr>
+    <titel status="officieel">Toezicht en handhaving</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk10" stam-id="12608613" versie-id="21285382" id="C30561621" label-id="12578884" inwerking="2014-03-15" label="Hoofdstuk 10" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">10</nr>
+    <titel status="officieel">Overgangsrecht</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.1" stam-id="12608563" versie-id="21830332" id="C31580711" label-id="12578834" inwerking="2015-01-01" label="Artikel 10.1" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">10.1</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.2" stam-id="12608573" versie-id="21830542" id="C31580721" label-id="12578844" inwerking="2015-01-01" label="Artikel 10.2" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">10.2</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.3" stam-id="12608583" versie-id="21285352" id="C31575921" label-id="12578854" inwerking="2014-11-22" label="Artikel 10.3" bron="Stb.2014-442" effect="nieuwe-regeling" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">10.3</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4" stam-id="12608593" versie-id="21285362" id="C30561601" label-id="12578864" inwerking="2014-03-15" label="Artikel 10.4" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10.4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid1" label-id="12578864L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het college is bevoegd tot het verwerken van persoonsgegevens, waaronder bijzondere persoonsgegevens, ten behoeve van:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de uitvoering van <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12579014" verwijzing-id="2628094" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4">artikel 12.4, aanhef en eerste lid, onderdelen a en b</intref>;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=1&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de uitvoering van de <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578834,12578844,12578854,12819124" verwijzing-id="2628095" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.1">artikelen 10.1 tot en met 10.3</intref>, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=1&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>het treffen van voorzieningen op het gebied van jeugdhulp en de uitvoering van kinderbeschermingsmaatregelen en jeugdreclassering voor jeugdigen of ouders in het eerste kalenderjaar na het kalenderjaar waarin de <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578834" verwijzing-id="2628096" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.1">artikelen 10.1</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578844" verwijzing-id="2628097" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.2">10.2</intref> en <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.3&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578854" verwijzing-id="2628098" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.3">10.3</intref> in werking zijn getreden, in aansluiting op de verstrekking van voorzieningen door het college op grond van de artikelen 10.1, 10.2 en 10.3.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=1&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid2" label-id="12578864L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Met betrekking tot een jeugdige of zijn ouders die ten gevolge van de inwerkingtreding van deze wet vanaf enig tijdstip niet langer aanspraak hebben op persoonlijke verzorging, verpleging, behandeling, verblijf, kortdurend verblijf, vervoer en voortgezet verblijf op grond van de <extref doc="jci1.3:c:BWBR0002614" label-id="2867704" verwijzing-id="2628099" bwb-id="BWBR0002614">Algemene Wet Bijzondere Ziektekosten</extref>, jeugdzorg op grond van de <extref doc="jci1.3:c:BWBR0016880" label-id="5925204" verwijzing-id="2628100" bwb-id="BWBR0016880">Wet op de jeugdzorg</extref> of geestelijke gezondheidszorg op grond van <extref doc="jci1.3:c:BWBR0018450" label-id="7147974" verwijzing-id="2628101" bwb-id="BWBR0018450">Zorgverzekeringswet</extref>, verstrekken jeugdhulpaanbieders, alsmede daartoe bij ministeriële regeling door Onze Ministers aangewezen personen en organisaties, persoonsgegevens, waaronder bijzondere persoonsgegevens, aan het college van de gemeente waar de betreffende jeugdige zijn woonplaats heeft.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3" label-id="12578864L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De te verstrekken gegevens betreffen ten hoogste:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>identificerende gegevens, waaronder het burgerservicenummer, van de jeugdige;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>gegevens betreffende de woonplaats en, indien noodzakelijk, identificerende gegevens, waaronder het burgerservicenummer, van de ouders of andere wettelijke vertegenwoordigers ten behoeve van het vaststellen van de woonplaats;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>gegevens betreffende de jeugdhulpaanbieder die de jeugdhulp ten tijde van de gegevensverstrekking verleent, alsmede gegevens betreffende de jeugdhulpaanbieder die de jeugdhulp zal verlenen op 1 januari van het kalenderjaar waarop de <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578834" verwijzing-id="2628102" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.1">artikelen 10.1</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578844" verwijzing-id="2628103" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.2">10.2</intref> en <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.3&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578854" verwijzing-id="2628104" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.3">10.3</intref> in werking treden;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>gegevens, waaronder bijzondere persoonsgegevens, betreffende de ten tijde van de gegevensverstrekking verleende of geïndiceerde jeugdhulp, uitvoering van de kinderbeschermingsmaatregel of jeugdreclassering, voor zover deze verstrekking noodzakelijk is voor het treffen van aansluitende voorzieningen op het gebied van jeugdhulp, de uitvoering van kinderbeschermingsmaatregelen of jeugdreclassering, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid3/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>gegevens betreffende de leveringsvorm van de jeugdhulp.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;o=e&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=e"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=3&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid4" label-id="12578864L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Het ontvangende college zendt de gegevens door aan een ander college, indien het van mening is dat het andere college dient te worden aangemerkt als het college van de gemeente waarbinnen de jeugdige zijn woonplaats heeft. Zo nodig treedt het ontvangende college daartoe in overleg met andere colleges teneinde de gemeente waarbinnen de jeugdige zijn woonplaats heeft vast te stellen. Het ontvangende college bericht de verstrekker, bedoeld in het tweede lid, indien sprake is van doorzending.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=4&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid5" label-id="12578864L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>Jeugdhulpaanbieders informeren de jeugdige of zijn ouders voorafgaande aan de verstrekking van de gegevens, tenzij dit onmogelijk blijkt of een onevenredige inspanning vergt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=5&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid6" label-id="12578864L6">
+    <lidnr status="officieel">6</lidnr>
+    <al>De gegevens, bedoeld in het tweede lid tot en met vierde lid, worden uiterlijk 31 januari van het eerste kalenderjaar na het kalenderjaar waarop de <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578834" verwijzing-id="2628105" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.1">artikelen 10.1</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578844" verwijzing-id="2628106" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.2">10.2</intref> en <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.3&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578854" verwijzing-id="2628107" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.3">10.3</intref> in werking treden door het college vernietigd, tenzij de gegevens noodzakelijk zijn voor de uitvoering van een aansluitende voorziening op het gebied van jeugdhulp of de uitvoering van een kinderbeschermingsmaatregel of jeugdreclassering als bedoeld in het eerste lid, onderdeel c dan wel ter voldoening aan een wettelijk voorschrift bewaard dienen te blijven.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=6&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=6"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4/Lid7" label-id="12578864L7">
+    <lidnr status="officieel">7</lidnr>
+    <al>Bij ministeriële regeling worden nadere regels gesteld omtrent de inhoud van de gegevens, bedoeld in het tweede en derde lid, de categorieën van jeugdhulpaanbieders en overige door Onze Ministers aangewezen personen en organisaties, bedoeld in het tweede lid, die de gegevens verstrekken, de wijze en het tijdstip van het verstrekken van de gegevens, bedoeld in het tweede en derde lid, en het bericht als bedoeld in het vierde lid. Daarbij kan bepaald worden dat de gegevens of het bericht verstrekt worden aan en verwerkt worden door Onze Ministers of een door hen aan te wijzen tijdelijke voorziening.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;lid=7&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=7"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=10.4&amp;g=2014-03-15" onderdeel="artikel=10.4" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=10.4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=10.4" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=10.4"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.5" stam-id="12608603" versie-id="21285372" id="C35842281" label-id="12578874" inwerking="2015-01-01" label="Artikel 10.5" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">10.5</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=10&amp;g=2014-03-15" onderdeel="hoofdstuk=10" korte-verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="hoofdstuk=10" korte-verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=10"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk11" stam-id="12608703" versie-id="21285472" id="C31342181" label-id="12578974" inwerking="2015-01-01" label="Hoofdstuk 11" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">11</nr>
+    <titel status="officieel">Wijziging van andere wetten</titel>
+  </kop><structuurtekst><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></structuurtekst></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/Hoofdstuk12" stam-id="12608793" versie-id="21285562" id="C30561801" label-id="12579064" inwerking="2014-03-15" label="Hoofdstuk 12" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr status="officieel">12</nr>
+    <titel status="officieel">Slotbepalingen</titel>
+  </kop><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.1" stam-id="12608713" versie-id="21285482" id="C31524021" label-id="12578984" inwerking="2015-01-01" label="Artikel 12.1" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.1</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.2" stam-id="12608723" versie-id="21285492" id="C41491551" label-id="12578994" inwerking="2015-01-01" label="Artikel 12.2" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.2</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.3" stam-id="12608733" versie-id="21830722" id="C31580901" label-id="12579004" inwerking="2015-01-01" label="Artikel 12.3" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.3</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4" stam-id="12608743" versie-id="21285512" id="C30561751" label-id="12579014" inwerking="2014-03-15" label="Artikel 12.4" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid1" label-id="12579014L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het college en de gemeenteraad bereiden zich tijdig en adequaat voor op hetgeen waarvoor zij verantwoordelijk zijn vanaf het moment dat de bepalingen van deze wet in werking treden, en waarborgen daarbij in het bijzonder:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de continuïteit van de verlening van jeugdhulp, de uitvoering van kinderbeschermingsmaatregelen en jeugdreclassering;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=1&amp;o=a&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de infrastructuur die noodzakelijk is om jeugdigen en ouders de continuïteit, bedoeld in onderdeel a, te kunnen bieden;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=1&amp;o=b&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>een beperking van de frictiekosten, en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=1&amp;o=c&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>het functioneren van advies- en meldpunten voor huiselijk geweld en kindermishandeling.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=1&amp;o=d&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=1&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4/Lid2" label-id="12579014L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De gemeenteraad stelt het beleidsplan, bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577074" verwijzing-id="2628117" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2">artikel 2.2</intref>, en de verordening, bedoeld in <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577144" verwijzing-id="2628118" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9">artikel 2.9</intref>, vast voor 1 november van het kalenderjaar waarin dit artikel in werking treedt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;lid=2&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=12.4&amp;g=2014-03-15" onderdeel="artikel=12.4" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=12.4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=12.4" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=12.4"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.5" stam-id="12608753" versie-id="21851462" id="C35842361" label-id="12579024" inwerking="2015-01-01" label="Artikel 12.5" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.5</nr>
+  </kop><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.6" stam-id="12608763" versie-id="21830762" id="C31344411" label-id="12579034" inwerking="2015-01-01" label="Artikel 12.6" bron="Stb.2014-442" effect="wijziging" ondertekening_bron="2014-11-05" publicatie_bron="2014-11-21" publicatie_iwt="2014-11-21" status="nogniet"><kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.6</nr>
+  </kop><al><redactie type="vervanging">Wijzigt de Wijzigingswet Burgerlijk Wetboek Boek 1, enz. (herziening maatregelen kinderbescherming), kamerstuk 32015.</redactie></al><al><redactie type="vervanging">Dit onderdeel is nog niet inwerking getreden</redactie></al></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.7" stam-id="12608773" versie-id="21285542" id="C31524041" label-id="12579044" inwerking="2014-03-15" label="Artikel 12.7" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.7</nr>
+  </kop>
+  <al>De <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=1&amp;artikel=1.1&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577024" verwijzing-id="2628123" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk1/Artikel1.1">artikelen 1.1</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.2&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577074" verwijzing-id="2628124" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.2">2.2</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.9&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577144" verwijzing-id="2628125" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.9">2.9</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=2&amp;artikel=2.15&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577204" verwijzing-id="2628126" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk2/Artikel2.15">2.15</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=3&amp;artikel=3.4&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12577254" verwijzing-id="2628127" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk3/Artikel3.4">3.4</intref>, <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=10&amp;artikel=10.4&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12578864" verwijzing-id="2628128" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk10/Artikel10.4">10.4</intref>, en <intref doc="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.4&amp;z=2014-03-15&amp;g=2014-03-15" label-id="12579014" verwijzing-id="2628129" bwb-id="BWBR0034925" bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.4">12.4</intref> treden in werking op de dag na de datum van uitgifte van het Staatsblad waarin zij wordt geplaatst. De overige artikelen van deze wet treden in werking op een bij koninklijk besluit te bepalen tijdstip, dat voor de verschillende artikelen of onderdelen daarvan verschillend kan worden vastgesteld.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=12.7&amp;g=2014-03-15" onderdeel="artikel=12.7" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=12.7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.7&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=12.7" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=12.7"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/Hoofdstuk12/Artikel12.8" stam-id="12608783" versie-id="21285552" id="C31524071" label-id="12579054" inwerking="2014-03-15" label="Artikel 12.8" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">12.8</nr>
+  </kop>
+  <al>Deze wet wordt aangehaald als: Jeugdwet.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;artikel=12.8&amp;g=2014-03-15" onderdeel="artikel=12.8" korte-verwijzing="1.0:c:BWBR0034925&amp;artikel=12.8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;artikel=12.8&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="artikel=12.8" korte-verwijzing="jci1.3:c:BWBR0034925&amp;artikel=12.8"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=12&amp;g=2014-03-15" onderdeel="hoofdstuk=12" korte-verwijzing="1.0:c:BWBR0034925&amp;hoofdstuk=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="hoofdstuk=12" korte-verwijzing="jci1.3:c:BWBR0034925&amp;hoofdstuk=12"/></jcis></meta-data></hoofdstuk>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="12608803" versie-id="21285572" id="C30561811" label-id="12579074" inwerking="2014-03-15" bron="Stb.2014-105" effect="nieuwe-regeling" ondertekening_bron="2014-03-01" publicatie_bron="2014-03-14" publicatie_iwt="2014-03-14" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat deze in het Staatsblad zal worden geplaatst en dat alle ministeries, autoriteiten, colleges en ambtenaren die zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden.</al>
+  </slotformulering>
+  <gegeven>
+    <label>Gegeven te </label>
+    <dagtekening>
+      <plaats>Wassenaar</plaats>
+      <datum isodatum="2014-03-01">1 maart 2014</datum>
+    </dagtekening>
+    <koning>Willem-Alexander</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Staatssecretaris van Volksgezondheid, Welzijn en Sport, </functie>
+    <naam>
+      <voornaam>M.J. van</voornaam>
+      <achternaam>Rijn</achternaam>
+    </naam>
+  </ondertekening>
+  <ondertekening>
+    <functie>De Staatssecretaris van Veiligheid en Justitie, </functie>
+    <naam>
+      <voornaam>F.</voornaam>
+      <achternaam>Teeven</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="2014-03-14">de <nadruk type="cur">veertiende</nadruk> maart 2014</datum>
+    <ondertekening>
+      <functie>De Minister van Veiligheid en Justitie, </functie>
+      <naam>
+        <voornaam>I.W.</voornaam>
+        <achternaam>Opstelten</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-105"><publicatiejaar>2014</publicatiejaar><publicatienr>105</publicatienr><uitgiftedatum isodatum="2014-03-14">14-03-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-03-01">01-03-2014</ondertekeningsdatum><dossierref dossier="33684">33684</dossierref></publicatie><inwerkingtreding.datum isodatum="2014-03-15">15-03-2014</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0034925&amp;g=2014-03-15" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0034925"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0034925&amp;z=2014-03-15&amp;g=2014-03-15" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0034925"/></jcis></meta-data></wetgeving></toestand>

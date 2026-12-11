@@ -1,0 +1,35 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+/.zed/
+*.swp
+
+# Dependencies and caches
+/checker/.venv/
+__pycache__/
+*.pyc
+/vendor/
+/composer.lock
+
+# Env and auth
+.env
+.env.*
+auth.json
+
+# Agents
+/.agents/
+/.ai/
+/.amp/
+/.claude/
+/.codex/
+/.cursor/
+/.gemini/
+/.junie/
+/.windsurf/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+/boost.json
+/.mcp.json

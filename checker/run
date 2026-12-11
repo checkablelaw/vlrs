@@ -1,0 +1,13 @@
+#!/bin/bash
+# usage: checker/run [cache-folder]   checks the standard's folder: schemas, vectors, controls
+#        checker/run <run-folder>     checks a run's folder, one that holds formalisation.json, offline
+# Exit: 0 when everything passes, 1 when a file fails, 2 when the checker could not run.
+set -uo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+root="$(cd "$here/.." && pwd)"
+venv="${VLRS_VENV:-$here/.venv}"
+if [ ! -x "$venv/bin/python" ]; then
+  python3 -m venv "$venv" && "$venv/bin/pip" -q install 'jsonschema>=4.23' || { rm -rf "$venv"; echo "checker/run: could not install jsonschema into $venv" >&2; exit 2; }
+fi
+[ "${1:-}" = --install ] && exit 0
+exec "$venv/bin/python" -I "$here/check.py" "$root" "${1:-$here/cache}"

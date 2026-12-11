@@ -1,0 +1,154 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "ended-on-source-date",
+    "description": "Article 3.1 of the Act supplementing the Environment and Planning Act on noise cites article 11.31, paragraph 1, of the Environmental Management Act, by a reference the register marks in the text. The source's text applies from 1 January 2024. The register last printed article 11.31 in the rendition in force until 31 December 2023, and from 1 January 2024 keeps it as a marker: repealed from that day by Staatsblad 2020, 83, the act that also made the source. The target stopped being printed on the very day the source took its text.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-11",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0003245",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/manifest.xml",
+            "fingerprint": "sha256:8ba02a7ed057172e413c0cbf5d180502f9fa8574e75705df49d7a106e57df87d",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2012-03-30_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2012-03-30_0/xml/BWBR0003245_2012-03-30_0.xml",
+            "fingerprint": "sha256:4fa4de3940e0a98304c9cb798bb8635c563fb2976abec72ee7c4834d84a4675f"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2012-07-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2012-07-01_0/xml/BWBR0003245_2012-07-01_0.xml",
+            "fingerprint": "sha256:4b9e7da106852f3d547c2e9e8efea1d8dfb1fefdb9b24de9a0c3da6bd4bb5102"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2023-12-06_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2023-12-06_0/xml/BWBR0003245_2023-12-06_0.xml",
+            "fingerprint": "sha256:051ac6970450253e9cb1b7c9c2af4ae6e42312fe677b03c6a3c241603e2cb2b4"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2024-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2024-01-01_0/xml/BWBR0003245_2024-01-01_0.xml",
+            "fingerprint": "sha256:f9a4c3420910ac97458d46396ea4d9b201c6f5e74c685e9df9ec97692c168a74"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0043247",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0043247/manifest.xml",
+            "fingerprint": "sha256:b12a86b16cd6a2bede86d9b2453397a0e481227996f0035e0d5c2fb21cb2ae3b",
+            "retrieved": "2026-12-11"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0043247",
+            "rendition": "2026-07-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0043247/2026-07-01_0/xml/BWBR0043247_2026-07-01_0.xml",
+            "fingerprint": "sha256:035e8873b9c961144251bb0dceda5a82a3a4b934c36bd2887745dd3ae6eb0343"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0043247",
+                "rendition": "2026-07-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "3.1"
+                },
+                "fingerprint": "sha256:035e8873b9c961144251bb0dceda5a82a3a4b934c36bd2887745dd3ae6eb0343",
+                "span": {
+                    "start": 22914,
+                    "end": 29605,
+                    "fingerprint": "sha256:5fd4a8458950541393ab64ca7d58b2d9297abd7d9eab1156f0b115b2bba4d6d8"
+                },
+                "in_force": {
+                    "from": "2026-07-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0043247/2026-07-01_0/xml/BWBR0043247_2026-07-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "2de2c6aa94cedfa261531a44154a7f7301ca6d2c6cab0566f603af33249307397d253d4c5798a4c12320ab34928d88e461e6ad988d44df3e06e3b1552672f0a2"
+                },
+                "shown": {
+                    "from": "2026-07-01"
+                },
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 24121,
+                "end": 24298
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0003245",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "11.31"
+                },
+                "paragraph": "1",
+                "identifier": "jci1.3:c:BWBR0003245&artikel=11.31"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "resolved_at_other_date",
+                "case": "ended_on_source_date",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "source_in_force_from": "2024-01-01",
+                "coverage": {
+                    "from": "2002-04-01",
+                    "held": 207,
+                    "named": 207
+                },
+                "printed": [
+                    {
+                        "from": "2012-07-01",
+                        "until": "2023-12-31"
+                    }
+                ],
+                "target_last_rendition": "2023-12-06_0",
+                "target_ended_on": "2024-01-01",
+                "broken_by": {
+                    "acts": [
+                        "stb-2020-83"
+                    ],
+                    "basis": "stated"
+                },
+                "basis": "mechanical"
+            }
+        }
+    },
+    "notes": [
+        "The marker is the article element in the 2024-01-01_0 document with status=\"vervallen\", inwerking=\"2024-01-01\" and bron=\"Stb.2020-83\", read from the publisher's bytes (Annex NL section 7). The source article carries bron=\"Stb.2020-83\" too.",
+        "Review 2 of the Dutch run read this row on 11 December 2026: the end is the same day as the source, so it is not before it."
+    ]
+}

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0007000/1996-03-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0007000" inwerkingtreding="1996-03-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="wet" xml:lang="nl" stam-id="528233" versie-id="776492" id="C776491" label-id="513104" inwerkingtredingsdatum="1996-03-01">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="528343" versie-id="776292" id="C776291" label-id="512904" inwerking="1996-03-01" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">Wet van 2 november 1994, houdende wijziging van de Wet milieubeheer en de Wet verontreiniging oppervlaktewateren (afvalwater)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="528353" versie-id="776302" id="C776301" label-id="512914" inwerking="1996-03-01" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30">Wijzigingswet Wet milieubeheer (afvalwater)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="528373" versie-id="776322" id="C18660821" label-id="512934" inwerking="1996-03-01" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <wij>Wij Beatrix, bij de gratie Gods, Koningin der Nederlanden, Prinses van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al>Allen, die deze zullen zien of horen lezen, saluut! doen te weten:</considerans.al>
+    <considerans.al>Alzo Wij in overweging genomen hebben, dat het noodzakelijk is ter implementatie van enkele bepalingen van <extref doc="31991L0271" label="richtlijn" reeks="Celex">richtlijn nr. 91/271/EEG</extref> van de Raad van de Europese Gemeenschappen van 21 mei 1991 inzake de behandeling van stedelijk afvalwater (<nadruk type="cur">PbEG</nadruk> L 135) regels te stellen over het brengen van afvalwater in de riolering en daartoe de <extref doc="jci1.3:c:BWBR0003245" verwijzing-id="154717" bwb-id="BWBR0003245" label-id="2998394">Wet milieubeheer</extref> alsmede de <extref doc="jci1.3:c:BWBR0002682" verwijzing-id="154719" bwb-id="BWBR0002682" label-id="394494">Wet verontreiniging oppervlaktewateren</extref> te wijzigen;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Zo is het, dat Wij, de Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/ArtikelI" code="a-i" stam-id="528393" versie-id="776342" id="C776341" label-id="512954" inwerking="1996-03-01" label="Artikel I" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>I</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=I&amp;g=1996-03-01" onderdeel="artikel=I" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=I"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=I&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=I" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=I"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelII" code="a-ii" stam-id="528413" versie-id="776362" id="C776361" label-id="512974" inwerking="1996-03-01" label="Artikel II" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>II</nr>
+  </kop>
+  <al>Onze Minister van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer stelt voor de eerste keer uiterlijk op 30 juni 1995 een rapport vast over de situatie met betrekking tot de inzameling en het transport van afvalwater en de afvoer van slib, als bedoeld in <extref doc="jci1.3:c:BWBR0003245&amp;artikel=10.16c" verwijzing-id="154722" bwb-id="BWBR0003245" label-id="2995834">artikel 10.16<nadruk type="cur">c</nadruk> van de Wet milieubeheer</extref>.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=II&amp;g=1996-03-01" onderdeel="artikel=II" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=II"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=II&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=II" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=II"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelIII" code="a-iii" stam-id="528433" versie-id="776382" id="C776381" label-id="512994" inwerking="1996-03-01" label="Artikel III" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>III</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=III&amp;g=1996-03-01" onderdeel="artikel=III" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=III"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=III&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=III" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=III"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelIV" code="a-iv" stam-id="528453" versie-id="776402" id="C5195601" label-id="513014" inwerking="1996-03-01" label="Artikel IV" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>IV</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/ArtikelIV/Lid1" label-id="513014L1">
+    <lidnr>1</lidnr>
+    <al>Indien voor het tijdstip waarop <intref verwijzing-id="1625135" doc="jci1.3:c:BWBR0007000&amp;artikel=III&amp;z=1996-03-01&amp;g=1996-03-01" bwb-id="BWBR0007000" label-id="512994" bwb-ng-variabel-deel="/ArtikelIII">artikel III</intref> van deze wet in werking treedt, dan wel na dat tijdstip met toepassing van het tweede lid van dit artikel, met betrekking tot een inrichting als aangewezen krachtens <extref doc="jci1.3:c:BWBR0003245&amp;artikel=1.1" verwijzing-id="154724" bwb-id="BWBR0003245" label-id="2993264">artikel 1.1, derde lid, van de Wet milieubeheer</extref>, een vergunning of ontheffing geldt krachtens een gemeentelijke verordening die regels stelt voor het brengen van afvalwater in de gemeentelijke riolering, dan wel bij of krachtens een zodanige verordening gestelde voorschriften en beperkingen van toepassing zijn, wordt de voor die inrichting krachtens de <extref doc="jci1.3:c:BWBR0003245" verwijzing-id="154726" bwb-id="BWBR0003245" label-id="2998394">Wet milieubeheer</extref> geldende vergunning - behoudens eerdere intrekking - tot 1 maart 2003 geacht toe te staan hetgeen die vergunning of ontheffing toestond, onderscheidenlijk bij of krachtens die gemeentelijke verordening was toegestaan. De krachtens de <extref doc="jci1.3:c:BWBR0003245" verwijzing-id="154728" bwb-id="BWBR0003245" label-id="2998394">Wet milieubeheer</extref> verleende vergunning wordt geacht mede te zijn verleend onder de beperkingen waaronder de betrokken vergunning of ontheffing krachtens de gemeentelijke verordening was verleend, onderscheidenlijk onder de krachtens die verordening geldende beperkingen; voorschriften die aan de betrokken vergunning of ontheffing waren verbonden, onderscheidenlijk krachtens die gemeentelijke verordening geldende voorschriften, worden geacht mede aan de krachtens de <extref doc="jci1.3:c:BWBR0003245" verwijzing-id="154731" bwb-id="BWBR0003245" label-id="2998394">Wet milieubeheer</extref> verleende verguning te zijn verbonden.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=IV&amp;lid=1&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/ArtikelIV/Lid2" label-id="513014L2">
+    <lidnr>2</lidnr>
+    <al> Indien de aanvraag om een vergunning of ontheffing krachtens een gemeentelijke verordening als bedoeld in het eerste lid, is ingediend voor het tijdstip van inwerkingtreding van <intref verwijzing-id="1625136" doc="jci1.3:c:BWBR0007000&amp;artikel=III&amp;z=1996-03-01&amp;g=1996-03-01" bwb-id="BWBR0007000" label-id="512994" bwb-ng-variabel-deel="/ArtikelIII">artikel III</intref> van deze wet, blijft het voor dat tijdstip ten aanzien van zodanige beschikkingen geldende recht van toepassing tot het tijdstip waarop de beschikking onherroepelijk is geworden.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=IV&amp;lid=2&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=IV&amp;g=1996-03-01" onderdeel="artikel=IV" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=IV"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=IV&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=IV" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=IV"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelV" code="a-v" stam-id="528473" versie-id="776422" id="C776421" label-id="513034" inwerking="1996-03-01" label="Artikel V" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>V</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=V&amp;g=1996-03-01" onderdeel="artikel=V" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=V"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=V&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=V" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=V"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelVI" code="a-vi" stam-id="528493" versie-id="776442" id="C776441" label-id="513054" inwerking="1996-03-01" label="Artikel VI" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>VI</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie><juncto><publicatie soort="Stb" urlidentifier="stb-1995-227"><publicatiejaar>1995</publicatiejaar><publicatienr>227</publicatienr><uitgiftedatum isodatum="1995-05-04">04-05-1995</uitgiftedatum><ondertekeningsdatum isodatum="1995-04-12">12-04-1995</ondertekeningsdatum><dossierref dossier="23855">23855</dossierref></publicatie></juncto></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=VI&amp;g=1996-03-01" onderdeel="artikel=VI" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=VI"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=VI&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=VI" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=VI"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/ArtikelVII" code="a-vii" stam-id="528513" versie-id="776462" id="C776461" label-id="513074" inwerking="1996-03-01" label="Artikel VII" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>VII</nr>
+  </kop>
+  <al>Deze wet treedt in werking op een bij koninklijk besluit te bepalen tijdstip.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;artikel=VII&amp;g=1996-03-01" onderdeel="artikel=VII" korte-verwijzing="1.0:c:BWBR0007000&amp;artikel=VII"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;artikel=VII&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="artikel=VII" korte-verwijzing="jci1.3:c:BWBR0007000&amp;artikel=VII"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="528533" versie-id="776482" id="C776481" label-id="513094" inwerking="1996-03-01" bron="Stb.1994-798" effect="nieuwe-regeling" ondertekening_bron="1994-11-02" publicatie_iwt="1996-01-30" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat deze in het <nadruk type="cur">Staatsblad</nadruk> zal worden geplaatst en dat alle ministeries, autoriteiten, colleges en ambtenaren wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Gegeven te 's-Gravenhage</plaats>
+      <datum isodatum="">2 november 1994</datum>
+    </dagtekening>
+    <koning>Beatrix</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer,</functie>
+    <naam>
+      <achternaam>Margaretha de Boer</achternaam>
+    </naam>
+  </ondertekening>
+  <ondertekening>
+    <functie>De Minister van Verkeer en Waterstaat,</functie>
+    <naam>
+      <achternaam>A. Jorritsma-Lebbink</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="">de tweeëntwintigste november 1994</datum>
+    <ondertekening>
+      <functie>De Minister van Justitie,</functie>
+      <naam>
+        <achternaam>W. Sorgdrager</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1994</publicatiejaar><publicatienr>798</publicatienr><ondertekeningsdatum isodatum="1994-11-02">02-11-1994</ondertekeningsdatum><dossierref dossier="23603">23603</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-1996-47"><publicatiejaar>1996</publicatiejaar><publicatienr>47</publicatienr><uitgiftedatum isodatum="1996-01-30">30-01-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-01-19">19-01-1996</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1996-03-01">01-03-1996</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0007000&amp;g=1996-03-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0007000"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0007000&amp;z=1996-03-01&amp;g=1996-03-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0007000"/></jcis></meta-data></wetgeving></toestand>

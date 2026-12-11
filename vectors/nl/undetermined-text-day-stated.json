@@ -1,0 +1,143 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "undetermined-text-day-stated",
+    "description": "Article II of the act amending the Environmental Management Act on waste water cites article 10.16c of the Environmental Management Act, by a reference the register marks in the text. The source's text applies from 1 March 1996. The register's coverage of the target starts on 1 April 2002, and its first rendition prints article 10.16c with an in-force day of 1 March 1996 stated on the article itself. The result stays undetermined: the printed days come from held renditions only, and the stated day is reported beside them as target_text_in_force_from.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0003245",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/manifest.xml",
+            "fingerprint": "sha256:8ba02a7ed057172e413c0cbf5d180502f9fa8574e75705df49d7a106e57df87d",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2002-04-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2002-04-01_0/xml/BWBR0003245_2002-04-01_0.xml",
+            "fingerprint": "sha256:9eec7840b46a9285a5a28e4946c9b0724a264ae9be8a253d9a952db571c647ec"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0003245",
+            "rendition": "2002-05-08_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003245/2002-05-08_0/xml/BWBR0003245_2002-05-08_0.xml",
+            "fingerprint": "sha256:d1a6846d1c8795df50078e20fe3d47dbb5106886bd1fd7b05b5382f41936ecaa"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0007000",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007000/manifest.xml",
+            "fingerprint": "sha256:a7de5cb6f5e08cd1a3307b91e56d3c66455ca187b5c176825967ae099f9036b4",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0007000",
+            "rendition": "1996-03-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007000/1996-03-01_0/xml/BWBR0007000_1996-03-01_0.xml",
+            "fingerprint": "sha256:b7e677a10a825d46c1f7669e2a8577a816e78ad04fe23f74b6721772c38d916b"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0007000",
+                "rendition": "1996-03-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "II"
+                },
+                "fingerprint": "sha256:b7e677a10a825d46c1f7669e2a8577a816e78ad04fe23f74b6721772c38d916b",
+                "span": {
+                    "start": 6657,
+                    "end": 8588,
+                    "fingerprint": "sha256:51e726537d319cfc2f4db3870f6611626d647b9b34551242609697b09a3f9551"
+                },
+                "in_force": {
+                    "from": "1996-03-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007000/1996-03-01_0/xml/BWBR0007000_1996-03-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "28aa6e0a1fbc9cf396b86658095f96738d6c647024864cd72e61da23de50164f5030d57c2ca523feb2eed564ff5ab0abaaafd4e5ab17d1a698739522c7455f85"
+                },
+                "shown": {
+                    "from": "1996-03-01"
+                },
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "caveats": [
+                    {
+                        "kind": "publisher_hash_differs",
+                        "algorithm": "sha512"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 7269,
+                "end": 7461
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0003245",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "10.16c"
+                },
+                "identifier": "jci1.3:c:BWBR0003245&artikel=10.16c"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "undetermined",
+                "because": "source_before_coverage",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "source_in_force_from": "1996-03-01",
+                "coverage": {
+                    "from": "2002-04-01",
+                    "held": 207,
+                    "named": 207
+                },
+                "printed": [
+                    {
+                        "from": "2002-04-01",
+                        "until": "2002-05-07"
+                    }
+                ],
+                "target_text_in_force_from": "1996-03-01",
+                "caveats": [
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2002-04-01"
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        }
+    },
+    "notes": [
+        "The stated day is the inwerking attribute of the article element in the 2002-04-01_0 document, read from the publisher's bytes (Annex NL section 7).",
+        "From 2002-05-08_0 the register prints the same unit, by its stam-id, as article 10.35, so the number 10.16c is printed in one rendition only.",
+        "Whether a stated day before coverage should count towards the printed days is an open question for reviewers (core 6.5)."
+    ]
+}

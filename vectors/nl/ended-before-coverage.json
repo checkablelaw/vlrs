@@ -1,0 +1,134 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "ended-before-coverage",
+    "description": "Article 19 of the Extraordinary Justice Decree cites article 120, paragraph 1, of the Code of Criminal Procedure, by a reference the register marks in the text. No rendition of the Code the register serves prints article 120. From the first, in force from 8 March 2002, to the one in force until 30 September 2022, the register keeps it as a marker: repealed from 1 January 1996 by Staatsblad 1995, 254. The register thus states that the unit existed and ended, so the result is a resolution at another date and not dangling.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001903",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001903/manifest.xml",
+            "fingerprint": "sha256:66033a1f9dbe49c27badec04b43aabfbdd677d9c2dc24baea81235d84a345e32",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001903",
+            "rendition": "2002-03-08_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001903/2002-03-08_0/xml/BWBR0001903_2002-03-08_0.xml",
+            "fingerprint": "sha256:eb75d5e925f49b54bc2be2a0c1670baad14c05ec69ba4e0606919196334c5e8c"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001903",
+            "rendition": "2022-10-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001903/2022-10-01_0/xml/BWBR0001903_2022-10-01_0.xml",
+            "fingerprint": "sha256:a0c975dc60e0cbefe3b2d32c26a3da91801d6ff757706cfc80508b5411064aee"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0002008",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002008/manifest.xml",
+            "fingerprint": "sha256:fbe95a285beb36fe900603d7e368ba7e47f7a1002610a4c35c90aa6b9d2c8bcb",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0002008",
+            "rendition": "2020-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002008/2020-01-01_0/xml/BWBR0002008_2020-01-01_0.xml",
+            "fingerprint": "sha256:b2a53cc5aea38ea81a108e17c89cc1c7771a2b1e146981ca912c0761336f34bc"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0002008",
+                "rendition": "2020-01-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "19"
+                },
+                "fingerprint": "sha256:b2a53cc5aea38ea81a108e17c89cc1c7771a2b1e146981ca912c0761336f34bc",
+                "span": {
+                    "start": 51505,
+                    "end": 53341,
+                    "fingerprint": "sha256:c5624de3dcf499bf41e4cfdc81c9280590fc33913921c6a444017adf7e2e4fa8"
+                },
+                "in_force": {
+                    "from": "2020-01-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002008/2020-01-01_0/xml/BWBR0002008_2020-01-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "d6ad6cd753dde3a8a0a78844965dfe0007109283d04dc1ac6df06bbf253738f00bdd0309ab0c3c28263d95397467264cb958bd58585da98a62616a36390179d8"
+                },
+                "shown": {
+                    "from": "2020-01-01"
+                },
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 51879,
+                "end": 52060
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0001903",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "120"
+                },
+                "identifier": "jci1.3:c:BWBR0001903&artikel=120"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "resolved_at_other_date",
+                "case": "ended_before_coverage",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-10",
+                "source_in_force_from": "1944-09-04",
+                "coverage": {
+                    "from": "2002-03-08",
+                    "held": 135,
+                    "named": 135
+                },
+                "printed": [],
+                "target_marker_rendition": "2002-03-08_0",
+                "target_ended_on": "1996-01-01",
+                "broken_by": {
+                    "acts": [
+                        "stb-1995-254"
+                    ],
+                    "basis": "stated"
+                },
+                "basis": "mechanical"
+            }
+        }
+    },
+    "notes": [
+        "The marker is the article element in the 2002-03-08_0 document with status=\"vervallen\", inwerking=\"1996-01-01\" and bron=\"Stb.1995-254\", read from the publisher's bytes (Annex NL section 7). From 2022-10-01_0 the element is gone.",
+        "A reader checked this row of the Dutch run on 10 December 2026 and found the marker; the run had called it dangling under the earlier rule."
+    ]
+}

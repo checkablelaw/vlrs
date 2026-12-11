@@ -1,0 +1,6 @@
+#!/bin/bash
+# usage: checker/test   runs the checker's own tests; CHECK=<path to check> also compares with Checkable CLI
+set -euo pipefail
+here="$(cd "$(dirname "$0")" && pwd)"
+"$here/run" --install
+exec "${VLRS_VENV:-$here/.venv}/bin/python" -I "$here/test_run.py"

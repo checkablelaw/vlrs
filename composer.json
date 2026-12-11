@@ -1,0 +1,11 @@
+{
+    "name": "checkablelaw/vlrs",
+    "description": "Verified Legal Reference Standard (VLRS): dated, checkable references in law. The text, the annexes, the schemas and the test vectors.",
+    "license": "CC-BY-4.0 AND Apache-2.0 AND CC0-1.0",
+    "homepage": "https://vlrs.org",
+    "support": {
+        "issues": "https://github.com/checkablelaw/vlrs/issues",
+        "source": "https://github.com/checkablelaw/vlrs",
+        "docs": "https://vlrs.org"
+    }
+}

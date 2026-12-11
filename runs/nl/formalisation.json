@@ -1,0 +1,574 @@
+{
+  "jurisdiction": "NL",
+  "scope": [
+    "constitution",
+    "statutes",
+    "regulations",
+    "treaties"
+  ],
+  "as_of": "2026-12-09",
+  "as_known_on": "2026-12-09",
+  "sources": [
+    {
+      "name": "lean-dutch-law, list of dangling references",
+      "url": "https://github.com/degrootruben/lean-dutch-law",
+      "commit": "dd815581d799ddf934276f546d05bf74c836448b",
+      "file": "results/dangling-refs.csv.gz",
+      "sha256": "4172c18830db9d67f860779098ec29eca4749ad1827ce393e14cf89078433ec7",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "name": "Basiswettenbestand, read through the Bron API",
+      "register": "bwb",
+      "url": "https://bron.steddle.com/api/v1",
+      "retrieved": "2026-12-10 to 2026-12-10",
+      "note": "Each answer is kept under work/cache/bron/ with its URL and fetch time; each row names the SHA-256 of the source document it cites (source_fingerprint). The register's manifests are not pinned by digest: Bron answers their contents, not their bytes."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (register lookups)",
+  "results": "results/",
+  "licence": {
+    "code": "MIT",
+    "data": "CC0-1.0"
+  },
+  "coverage": [
+    {
+      "regulation": "BWBR0001827",
+      "from": "2002-01-01",
+      "held": 123,
+      "named": 123
+    },
+    {
+      "regulation": "BWBR0001854",
+      "from": "2002-04-01",
+      "held": 126,
+      "named": 126
+    },
+    {
+      "regulation": "BWBR0001903",
+      "from": "2002-03-08",
+      "held": 135,
+      "named": 135
+    },
+    {
+      "regulation": "BWBR0001947",
+      "from": "2002-03-07",
+      "held": 56,
+      "named": 56
+    },
+    {
+      "regulation": "BWBR0002221",
+      "from": "2002-01-01",
+      "held": 172,
+      "named": 172
+    },
+    {
+      "regulation": "BWBR0002367",
+      "from": "2002-04-01",
+      "held": 33,
+      "named": 33
+    },
+    {
+      "regulation": "BWBR0002402",
+      "from": "2002-03-01",
+      "held": 34,
+      "named": 34
+    },
+    {
+      "regulation": "BWBR0002469",
+      "from": "2002-01-01",
+      "held": 27,
+      "named": 27
+    },
+    {
+      "regulation": "BWBR0002489",
+      "from": "2002-01-01",
+      "held": 128,
+      "named": 128
+    },
+    {
+      "regulation": "BWBR0002524",
+      "from": "2002-04-01",
+      "held": 166,
+      "named": 166
+    },
+    {
+      "regulation": "BWBR0002656",
+      "from": "2002-01-01",
+      "held": 66,
+      "named": 66
+    },
+    {
+      "regulation": "BWBR0002761",
+      "from": "2002-01-01",
+      "held": 18,
+      "named": 18
+    },
+    {
+      "regulation": "BWBR0003045",
+      "from": "2002-04-23",
+      "held": 103,
+      "named": 103
+    },
+    {
+      "regulation": "BWBR0003245",
+      "from": "2002-04-01",
+      "held": 207,
+      "named": 207
+    },
+    {
+      "regulation": "BWBR0003372",
+      "from": "2002-03-12",
+      "held": 17,
+      "named": 17
+    },
+    {
+      "regulation": "BWBR0003420",
+      "from": "2002-03-20",
+      "held": 168,
+      "named": 168
+    },
+    {
+      "regulation": "BWBR0003549",
+      "from": "2002-03-20",
+      "held": 132,
+      "named": 132
+    },
+    {
+      "regulation": "BWBR0003833",
+      "from": "2000-07-28",
+      "held": 41,
+      "named": 41
+    },
+    {
+      "regulation": "BWBR0004045",
+      "from": "2002-04-01",
+      "held": 178,
+      "named": 178
+    },
+    {
+      "regulation": "BWBR0004054",
+      "from": "2002-01-01",
+      "held": 44,
+      "named": 44
+    },
+    {
+      "regulation": "BWBR0004287",
+      "from": "1995-05-17",
+      "held": 8,
+      "named": 8
+    },
+    {
+      "regulation": "BWBR0004627",
+      "from": "2002-03-07",
+      "held": 55,
+      "named": 56
+    },
+    {
+      "regulation": "BWBR0004770",
+      "from": "2002-01-01",
+      "held": 236,
+      "named": 236
+    },
+    {
+      "regulation": "BWBR0005212",
+      "from": "2001-12-01",
+      "held": 17,
+      "named": 17
+    },
+    {
+      "regulation": "BWBR0005537",
+      "from": "2002-04-01",
+      "held": 243,
+      "named": 243
+    },
+    {
+      "regulation": "BWBR0005555",
+      "from": "2001-10-01",
+      "held": 117,
+      "named": 117
+    },
+    {
+      "regulation": "BWBR0005682",
+      "from": "2002-01-01",
+      "held": 290,
+      "named": 290
+    },
+    {
+      "regulation": "BWBR0006040",
+      "from": "2002-01-01",
+      "held": 184,
+      "named": 184
+    },
+    {
+      "regulation": "BWBR0006152",
+      "from": "2002-01-01",
+      "held": 141,
+      "named": 141
+    },
+    {
+      "regulation": "BWBR0006517",
+      "from": "2002-01-01",
+      "held": 457,
+      "named": 457
+    },
+    {
+      "regulation": "BWBR0006530",
+      "from": "2002-01-01",
+      "held": 237,
+      "named": 237
+    },
+    {
+      "regulation": "BWBR0007168",
+      "from": "2002-01-01",
+      "held": 162,
+      "named": 162
+    },
+    {
+      "regulation": "BWBR0007625",
+      "from": "2001-12-22",
+      "held": 182,
+      "named": 182
+    },
+    {
+      "regulation": "BWBR0007657",
+      "from": "2002-01-01",
+      "held": 23,
+      "named": 23
+    },
+    {
+      "regulation": "BWBR0008074",
+      "from": "2001-10-01",
+      "held": 133,
+      "named": 133
+    },
+    {
+      "regulation": "BWBR0008587",
+      "from": "2003-01-01",
+      "held": 161,
+      "named": 161
+    },
+    {
+      "regulation": "BWBR0008657",
+      "from": "2002-01-01",
+      "held": 110,
+      "named": 110
+    },
+    {
+      "regulation": "BWBR0008691",
+      "from": "2002-02-15",
+      "held": 28,
+      "named": 29
+    },
+    {
+      "regulation": "BWBR0008858",
+      "from": "1997-10-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBR0009405",
+      "from": "1998-03-21",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBR0009408",
+      "from": "1999-12-01",
+      "held": 34,
+      "named": 34
+    },
+    {
+      "regulation": "BWBR0009798",
+      "from": "1998-07-29",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBR0009899",
+      "from": "2003-02-20",
+      "held": 105,
+      "named": 105
+    },
+    {
+      "regulation": "BWBR0009950",
+      "from": "2002-01-01",
+      "held": 95,
+      "named": 95
+    },
+    {
+      "regulation": "BWBR0010346",
+      "from": "2002-04-01",
+      "held": 32,
+      "named": 32
+    },
+    {
+      "regulation": "BWBR0011470",
+      "from": "2002-01-01",
+      "held": 50,
+      "named": 50
+    },
+    {
+      "regulation": "BWBR0012054",
+      "from": "2003-01-01",
+      "held": 34,
+      "named": 34
+    },
+    {
+      "regulation": "BWBR0012810",
+      "from": "2002-01-01",
+      "held": 63,
+      "named": 63
+    },
+    {
+      "regulation": "BWBR0013060",
+      "from": "2002-04-01",
+      "held": 89,
+      "named": 89
+    },
+    {
+      "regulation": "BWBR0013972",
+      "from": "2004-07-12",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "BWBR0014329",
+      "from": "2003-02-20",
+      "held": 10,
+      "named": 10
+    },
+    {
+      "regulation": "BWBR0014682",
+      "from": "2004-07-01",
+      "held": 17,
+      "named": 17
+    },
+    {
+      "regulation": "BWBR0015007",
+      "from": "2004-12-31",
+      "held": 49,
+      "named": 49
+    },
+    {
+      "regulation": "BWBR0017017",
+      "from": "2004-10-30",
+      "held": 122,
+      "named": 122
+    },
+    {
+      "regulation": "BWBR0017237",
+      "from": "2004-10-01",
+      "held": 23,
+      "named": 23
+    },
+    {
+      "regulation": "BWBR0018451",
+      "from": "2006-01-01",
+      "held": 34,
+      "named": 34
+    },
+    {
+      "regulation": "BWBR0018715",
+      "from": "2006-01-01",
+      "held": 627,
+      "named": 852
+    },
+    {
+      "regulation": "BWBR0018831",
+      "from": "2006-01-01",
+      "held": 75,
+      "named": 75
+    },
+    {
+      "regulation": "BWBR0019366",
+      "from": "2006-01-01",
+      "held": 32,
+      "named": 32
+    },
+    {
+      "regulation": "BWBR0019756",
+      "from": "2006-05-10",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "BWBR0020368",
+      "from": "2007-01-01",
+      "held": 222,
+      "named": 222
+    },
+    {
+      "regulation": "BWBR0020420",
+      "from": "2007-01-01",
+      "held": 79,
+      "named": 79
+    },
+    {
+      "regulation": "BWBR0024705",
+      "from": "2008-12-01",
+      "held": 46,
+      "named": 46
+    },
+    {
+      "regulation": "BWBR0025798",
+      "from": "2009-05-01",
+      "held": 74,
+      "named": 74
+    },
+    {
+      "regulation": "BWBR0028395",
+      "from": "2010-10-10",
+      "held": 36,
+      "named": 36
+    },
+    {
+      "regulation": "BWBR0029283",
+      "from": "2011-01-01",
+      "held": 25,
+      "named": 25
+    },
+    {
+      "regulation": "BWBR0030215",
+      "from": "2011-07-01",
+      "held": 35,
+      "named": 35
+    },
+    {
+      "regulation": "BWBR0030280",
+      "from": "2011-01-01",
+      "held": 43,
+      "named": 43
+    },
+    {
+      "regulation": "BWBR0030613",
+      "from": "2011-11-01",
+      "held": 30,
+      "named": 30
+    },
+    {
+      "regulation": "BWBR0031218",
+      "from": "2012-07-01",
+      "held": 9,
+      "named": 9
+    },
+    {
+      "regulation": "BWBR0034925",
+      "from": "2014-03-15",
+      "held": 74,
+      "named": 74
+    },
+    {
+      "regulation": "BWBR0035474",
+      "from": "2012-10-01",
+      "held": 950,
+      "named": 953
+    },
+    {
+      "regulation": "BWBR0037533",
+      "from": "2015-11-04",
+      "held": 72,
+      "named": 72
+    },
+    {
+      "regulation": "BWBR0039177",
+      "from": "2017-08-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBR0039787",
+      "from": "1996-05-01",
+      "held": 156,
+      "named": 156
+    },
+    {
+      "regulation": "BWBR0041313",
+      "from": "2024-01-01",
+      "held": 12,
+      "named": 12
+    },
+    {
+      "regulation": "BWBR0041583",
+      "from": "2019-01-01",
+      "held": 10,
+      "named": 10
+    },
+    {
+      "regulation": "BWBR0043015",
+      "from": "2020-01-01",
+      "held": 37,
+      "named": 37
+    },
+    {
+      "regulation": "BWBR0044212",
+      "from": "2022-08-01",
+      "held": 14,
+      "named": 14
+    },
+    {
+      "regulation": "BWBV0001000",
+      "from": "1998-11-01",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "BWBV0001159",
+      "from": "1996-10-25",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "BWBV0001160",
+      "from": "1995-01-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "BWBV0002009",
+      "from": "1993-07-06",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBV0003172",
+      "from": "1996-07-28",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBV0004117",
+      "from": "1986-12-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "BWBV0004802",
+      "from": "1999-11-12",
+      "held": 6,
+      "named": 7
+    },
+    {
+      "regulation": "BWBV0005096",
+      "from": "2000-03-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "BWBV0005569",
+      "from": "1955-02-03",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "BWBV0005584",
+      "from": "1955-02-03",
+      "held": 1,
+      "named": 1
+    }
+  ],
+  "register_starts": "2002-01-01"
+}

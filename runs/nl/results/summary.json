@@ -1,0 +1,111 @@
+{
+  "standard": "0.1.0-beta.1",
+  "resolutions": {
+    "dangling": 137,
+    "resolved_at_other_date": 796,
+    "undetermined": 98
+  },
+  "not_cited": 48,
+  "resolution_cases": {
+    "ended_after_source": 499,
+    "ended_before_source": 168,
+    "ended_on_source_date": 68,
+    "ended_before_coverage": 61
+  },
+  "undetermined_because": {
+    "source_before_coverage": 91,
+    "source_outside_units": 5,
+    "target_regulation_unread": 2
+  },
+  "broken_by_basis": {
+    "inferred": 505,
+    "stated": 283
+  },
+  "rule_agrees": {
+    "(none)": 48,
+    "false": 45,
+    "true": 986
+  },
+  "caveats": {
+    "publisher_hash_differs": 686,
+    "retroactive": 4066,
+    "not_authentic": 1079,
+    "windows_as_stated_now": 1079,
+    "source_before_coverage": 106,
+    "act_inferred": 505,
+    "not_commenced": 121,
+    "withdrawn_passed_over": 84,
+    "printed_in_future_text": 15,
+    "several_renditions": 1,
+    "source_date_from_rendition": 18
+  },
+  "as_of": "2026-12-09",
+  "as_known_on": "2026-12-09",
+  "source": {
+    "lean_dutch_law_commit": "dd815581d799ddf934276f546d05bf74c836448b",
+    "list": "results/dangling-refs.csv.gz, ctx=law, status=dangling"
+  },
+  "rows": 1079,
+  "rows_expected": 1079,
+  "by_outcome_recheck_rule": {
+    "dangling_on_every_held_date": 137,
+    "ended_before_coverage": 61,
+    "not_cited": 48,
+    "removed_before_source": 236,
+    "resolved_at_other_date": 544,
+    "undetermined": 53
+  },
+  "faults": 933,
+  "by_family": {
+    "reference": 933
+  },
+  "by_kind": {
+    "danglingRef": 137,
+    "refToInactive": 796
+  },
+  "by_basis": {
+    "mechanical": 933
+  },
+  "by_resolution_and_class": {
+    "|external": 48,
+    "dangling|external": 106,
+    "dangling|internal": 31,
+    "resolved_at_other_date|external": 796,
+    "undetermined|external": 98
+  },
+  "source_predates_coverage": {
+    "true": 72,
+    "false": 860,
+    "(unknown)": 1
+  },
+  "rows_with_bron_caveats": 929,
+  "target_marker_only": {
+    "resolved_at_other_date": 61,
+    "": 2
+  },
+  "known_on_gap_at_end_of_P": {
+    "ended_after_source": 17,
+    "ended_before_source": 6,
+    "": 1
+  },
+  "source_in_known_on_gap": 0,
+  "tag_number_not_in_words": {
+    "total": 95,
+    "resolved_at_other_date": 35,
+    "not_cited": 37,
+    "dangling": 23
+  },
+  "dangling_by_tag_number_in_words": {
+    "true": 114,
+    "false": 23
+  },
+  "marker_on_d_differs": {
+    "ended_on_source_date": 2
+  },
+  "bron_requests": {
+    "fetched": 0,
+    "cached": 8009
+  },
+  "partial": false,
+  "review": "Every tag's words read by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results read by Claude Opus 5.5 against the publisher's pages, with Grok's check of them still running."
+}

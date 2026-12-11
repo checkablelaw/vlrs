@@ -1,0 +1,411 @@
+import copy, datetime, glob, hashlib, html, json, os, re, sys, time, urllib.request
+from jsonschema import Draft202012Validator, ValidationError, validators
+from referencing import Registry, Resource
+
+ROOT = sys.argv[1]
+CACHE = sys.argv[2]
+AGENT = os.environ.get('VLRS_USER_AGENT', 'vlrs-checker (+https://vlrs.org)')
+PAUSE = 0.6
+os.makedirs(CACHE, exist_ok=True)
+
+
+def fetch(url, path):
+    time.sleep(PAUSE)
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': AGENT}), timeout=120) as r:
+        body = r.read()
+    with open(path, 'wb') as f:
+        f.write(body)
+    print(f'got  {url}')
+schemas = {}
+for f in glob.glob(f'{ROOT}/schema/*.schema.json'):
+    s = json.load(open(f))
+    Draft202012Validator.check_schema(s)
+    schemas[os.path.basename(f)] = s
+reg = Registry().with_resources([(s['$id'], Resource.from_contents(s)) for s in schemas.values()])
+
+
+def whole_value(validator, pattern, instance, schema):
+    # JSON Schema reads a pattern as ECMA-262, where $ matches only at the end; Python's $ also matches before a final line feed.
+    if validator.is_type(instance, 'string') and not re.search(re.sub(r'(?<!\\)\$', r'\\Z', pattern), instance):
+        yield ValidationError(f'{instance!r} does not match {pattern!r}')
+
+
+# Registered for the dialect, or a $ref into another schema that names $schema falls back to the stock validator.
+Validator = validators.validates(Draft202012Validator.META_SCHEMA['$id'])(validators.extend(Draft202012Validator, {'pattern': whole_value}))
+V = {k: Validator(s, registry=reg) for k, s in schemas.items()}
+fails = 0
+
+
+def errs(name, doc):
+    return [f'{"/".join(map(str, e.absolute_path))}: {e.message[:120]}' for e in V[name].iter_errors(doc)]
+
+
+VERSION = re.search(r'^VLRS (\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+?)?),', open(f'{ROOT}/core.md').read().split('\n', 3)[2]).group(1)
+
+
+def other_version(standard):
+    return [] if standard == VERSION else [f'names {standard}, not {VERSION}']
+
+
+def before(a, b):
+    return a < b
+
+
+def holds(windows, d):
+    return any(w['from'] <= d <= w.get('until', '9999-12-31') for w in windows)
+
+
+NOT_FROM_DATES = {'target_regulation_unknown', 'target_not_in_register', 'target_regulation_unread', 'unit_ambiguous', 'source_outside_units', 'renditions_unread'}
+
+
+def replay(r):
+    D, C, P, S, because = r['as_of'], r.get('coverage', {}).get('from'), r.get('printed', []), r.get('source_in_force_from'), r.get('because')
+    if holds(P, D):
+        return 'resolved', None
+    if because in NOT_FROM_DATES and (because != 'source_outside_units' or P):
+        return 'undetermined', because
+    if P and S and S < C:
+        return 'undetermined', 'source_before_coverage'
+    if P and D < C:
+        return 'undetermined', 'date_before_coverage'
+    if not P:
+        return ('resolved_at_other_date', 'ended_before_coverage') if 'target_marker_rendition' in r else ('dangling', None)
+    if S is None:
+        return 'invalid', 'source_in_force_from_missing'
+    if holds(P, S):
+        return 'resolved_at_other_date', 'ended_after_source'
+    if all(w.get('until', '9999-12-31') < S for w in P):
+        return 'resolved_at_other_date', 'ended_on_source_date' if ended_on(P) == S else 'ended_before_source'
+    return 'resolved_at_other_date', 'printed_after_source'
+
+
+def ended_on(P):
+    return (datetime.date.fromisoformat(max(w['until'] for w in P)) + datetime.timedelta(days=1)).isoformat()
+
+
+def number_in_words(words, number):
+    n = number.lower()
+    return any(n in (t.lower(), t.lower().removesuffix('.')) for t in re.findall(r'[0-9A-Za-z.:]+', words))
+
+
+def sha256(b):
+    return 'sha256:' + hashlib.sha256(b).hexdigest()
+
+
+def document(fingerprint):
+    p = f'{CACHE}/blob-{fingerprint.removeprefix("sha256:")}'
+    if not os.path.exists(p):
+        fetch(DOCUMENTS[fingerprint], p + '.part')
+        if sha256(open(p + '.part', 'rb').read()) != fingerprint:
+            os.remove(p + '.part')
+            sys.exit(f'FAIL the publisher served other bytes than {fingerprint} at {DOCUMENTS[fingerprint]}')
+        os.rename(p + '.part', p)
+    return open(p, 'rb').read()
+
+
+def spans(c):
+    b = document(c['fingerprint'])
+    assert sha256(b) == c['fingerprint']
+    assert 'fingerprint' not in c['span'] or sha256(b[c['span']['start']:c['span']['end']]) == c['span']['fingerprint']
+    return b
+
+
+def row(v):
+    ref = v['expected']['reference']; r = ref['resolution']; s = ref['source']
+    out = {'id': v['name'], 'family': 'reference', 'kind': 'danglingRef' if r['result'] == 'dangling' else 'refToInactive',
+           'basis': r['basis'], 'citation': f'{s["regulation"]} {s["unit"]["kind"]} {s["unit"].get("number", s["unit"].get("position"))}',
+           'official_url': s['publisher_url'], 'words': '', 'target_citation': f'{ref["target"]["regulation"]} artikel {ref["target"]["unit"]["number"]}',
+           'explanation': v['description'], 'lean_decl': '', 'as_of': r['as_of'], 'as_known_on': r['as_known_on'],
+           'register': s['register'], 'jurisdiction': s['jurisdiction'], 'source_regulation': s['regulation'], 'source_rendition': s['rendition'],
+           'source_unit': out_unit(s['unit']), 'source_fingerprint': s['fingerprint'], 'source_span_start': s['span']['start'], 'source_span_end': s['span']['end'],
+           'reference_span_start': ref['reference_span']['start'], 'reference_span_end': ref['reference_span']['end'],
+           'target_regulation': ref['target']['regulation'], 'target_unit': out_unit(ref['target']['unit']),
+           'coverage_from': r['coverage']['from'], 'resolution': r['result'], 'asserted': ref['asserted'], 'standard': v['standard']}
+    for k in ('source_in_force_from', 'target_last_rendition', 'target_ended_on', 'target_marker_rendition'):
+        if k in r: out[k] = r[k]
+    if 'case' in r: out['resolution_case'] = r['case']
+    if 'held' in r: out['held_from'] = r['held']['from']; out['held_until'] = r['held'].get('until', r['as_of'])
+    if 'broken_by' in r: out['broken_by'] = r['broken_by']['acts']; out['broken_by_basis'] = r['broken_by']['basis']
+    if 'caveats' in r: out['caveats'] = r['caveats']
+    return out
+
+
+def out_unit(u):
+    return f'{u["kind"]} {u.get("number", u.get("position"))}'
+
+
+def report(label, problems):
+    global fails
+    if problems:
+        fails += 1
+        print(f'FAIL {label}'); [print('   ', p) for p in problems]
+    else:
+        print(f'ok   {label}')
+
+
+RUN_FILES = {'results/faults.jsonl': 'fault-row.schema.json', 'controls/seeded.jsonl': 'fault-row.schema.json', 'results/references.jsonl': 'reference.schema.json'}
+
+
+class Refused(Exception):
+    pass
+
+
+def unique(pairs):
+    if len({k for k, _ in pairs}) < len(pairs):
+        raise Refused('duplicate_name')
+    return dict(pairs)
+
+
+def finite(text, kind):
+    try:
+        value = kind(text)
+        if float(value) in (float('inf'), float('-inf')):
+            raise Refused('not_finite')
+    except OverflowError:
+        raise Refused('not_finite')
+    return value
+
+
+def no_lone_surrogate(v):
+    items = v.items() if isinstance(v, dict) else enumerate(v) if isinstance(v, list) else ()
+    for k, x in items:
+        for s in (k, x):
+            if isinstance(s, str) and any(0xD800 <= ord(c) <= 0xDFFF for c in s):
+                raise Refused('lone_surrogate')
+        no_lone_surrogate(x)
+
+
+def i_json(text):
+    """Parses as Seal does: refuses a duplicate name, a lone surrogate, a number past the largest double, NaN and Infinity."""
+    def constant(name):
+        raise Refused('not_json')
+    try:
+        v = json.loads(text, object_pairs_hook=unique, parse_float=lambda s: finite(s, float), parse_int=lambda s: finite(s, int), parse_constant=constant)
+    except ValueError:
+        raise Refused('not_json')
+    if isinstance(v, str) and any(0xD800 <= ord(c) <= 0xDFFF for c in v):
+        raise Refused('lone_surrogate')
+    no_lone_surrogate(v)
+    return v
+
+
+def check_run(folder):
+    """A run's folder, offline: the same lines in the same order as `check law <folder>` in Checkable CLI."""
+    try:
+        with open(f'{folder}/formalisation.json', 'rb') as f:
+            form = i_json(f.read().decode('utf-8'))
+    except (OSError, UnicodeDecodeError, Refused) as e:
+        sys.exit(f'{folder}/formalisation.json is not JSON: {e}')
+    print("checking a run's folder")
+    rows, checks = 0, 0
+
+    def line(label, problems):
+        nonlocal checks
+        checks += 1
+        report(label, problems)
+
+    line('formalisation.json against formalisation.schema.json', errs('formalisation.schema.json', form))
+    if isinstance(form, dict) and isinstance(form.get('conformance'), dict) and 'standard' in form['conformance']:
+        line(f'formalisation.json names the version checked, {VERSION}', other_version(form['conformance']['standard']))
+    for name, schema in RUN_FILES.items():
+        try:
+            with open(f'{folder}/{name}', 'rb') as f:
+                text = f.read().decode('utf-8')
+        except FileNotFoundError:
+            line(name, ['missing'])
+            continue
+        except UnicodeDecodeError:
+            line(name, ['is not UTF-8'])
+            continue
+        for i, raw in enumerate(text.split('\n')):
+            if not raw.strip():
+                continue
+            rows += 1
+            label = f'{name} line {i + 1}'
+            try:
+                row = i_json(raw)
+            except Refused as e:
+                line(label, [f'is not JSON: {e}'])
+                continue
+            if schema == 'reference.schema.json' and isinstance(row, dict):
+                row.pop('id', None)
+            line(f'{label} against {schema}', errs(schema, row))
+            if schema == 'fault-row.schema.json' and isinstance(row, dict) and 'standard' in row:
+                line(f'{label} names the version checked, {VERSION}', other_version(row['standard']))
+    for here, dirs, files in sorted(os.walk(folder)):
+        dirs.sort()
+        for f in sorted(files):
+            name = os.path.relpath(os.path.join(here, f), folder)
+            if name.endswith('.jsonl') and name not in RUN_FILES:
+                line(name, ['holds rows the checker does not read'])
+    print(f'{rows} row(s), {checks} check(s), {fails} failure(s)')
+    sys.exit(1 if fails else 0)
+
+
+if os.path.isfile(f'{CACHE}/formalisation.json'):
+    fails = 0
+    try:
+        check_run(CACHE)
+    except SystemExit as e:
+        if isinstance(e.code, str):
+            print(e.code, file=sys.stderr)
+            sys.exit(2)
+        raise
+
+
+vectors = sorted(glob.glob(f'{ROOT}/vectors/*/*.json'))
+DOCUMENTS = {s['fingerprint']: s['url'] for f in vectors for s in json.load(open(f))['sources'] if s['role'] == 'document'}
+skips = 0
+rows = []
+for f in vectors:
+    v = json.load(open(f)); name = os.path.relpath(f, ROOT)
+    report(f'{name} against vector.schema.json', errs('vector.schema.json', v))
+    report(f'{name} names the version checked, {VERSION}', other_version(v['standard']))
+    e = v['expected']
+    cites = ([e['citation']] if 'citation' in e else []) + e.get('citations', [])
+    if 'reference' in e:
+        ref = e['reference']; cites.append(ref['source'])
+        b = spans(ref['source'])
+        rs = ref['reference_span']; tag = b[rs['start']:rs['end']]
+        ok = tag.startswith(b'<extref') and ref['target']['regulation'].encode() in tag and ('fingerprint' not in rs or sha256(tag) == rs['fingerprint'])
+        got = replay(ref['resolution'])
+        want = (ref['resolution']['result'], ref['resolution'].get('case') or ref['resolution'].get('because'))
+        report(f'{name} replay 6.5 -> {got[0]} {got[1] or ""}'.rstrip(), [] if got == want and ok else [f'want {want}, tag ok {ok}'])
+        if want[1] in ('ended_after_source', 'ended_on_source_date', 'ended_before_source'):
+            report(f'{name} target_ended_on is the day after P ends', [] if ref['resolution']['target_ended_on'] == ended_on(ref['resolution']['printed']) else [ended_on(ref['resolution']['printed'])])
+        if 'tag_check' in ref:
+            words = html.unescape(re.sub(r'<[^>]+>', '', tag.decode()))
+            report(f'{name} tag_check recomputed from the tag\'s words {words!r}', [] if number_in_words(words, ref['target']['unit']['number']) is ref['tag_check']['number_in_words'] else ['differs'])
+        if 'target_citation' in ref['resolution']: cites.append(ref['resolution']['target_citation'])
+        if ref['resolution']['result'] in ('dangling', 'resolved_at_other_date'): rows.append(row(v))
+    for c in cites: spans(c)
+    for s in v['sources']:
+        if s['role'] == 'document':
+            if sha256(document(s['fingerprint'])) != s['fingerprint']:
+                report(f'{name} source {s["url"]}', ['fingerprint differs'])
+            continue
+        p = f'{CACHE}/pub-{s["regulation"]}_manifest.xml'
+        if not os.path.exists(p):
+            fetch(s['url'], p)
+        if sha256(open(p, 'rb').read()) != s['fingerprint']:
+            skips += 1
+            print(f'skip {name} manifest {s["regulation"]}: the publisher now serves another manifest than the one read on {s["retrieved"]}')
+    report(f'{name} {len(cites)} citation(s): fingerprint and span re-hashed from the publisher bytes', [])
+
+for r in rows:
+    report(f'fault row {r["id"]} against fault-row.schema.json', errs('fault-row.schema.json', r))
+    report(f'fault row {r["id"]} names the version checked, {VERSION}', other_version(r['standard']))
+form = {'jurisdiction': 'NL', 'scope': ['statutes', 'regulations'], 'as_of': '2026-12-10', 'as_known_on': '2026-12-10',
+        'conformance': {'standard': '0.1.0-beta.1', 'level': 3, 'register': 'bwb', 'checked_on': '2026-12-10', 'checked_by': 'example'},
+        'sources': [{'url': 'https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/manifest.xml', 'retrieved': '2026-12-10', 'sha256': 'sha256:' + '0' * 64, 'register': 'bwb',
+                     'manifest': {'regulation': 'BWBR0001854', 'fingerprint': 'sha256:' + '0' * 64, 'retrieved': '2026-12-10'}}],
+        'coverage': [{'regulation': 'BWBR0001854', 'from': '2002-04-01', 'held': 126, 'named': 126}], 'register_starts': '2002-05-01'}
+report('example formalisation.json against formalisation.schema.json', errs('formalisation.schema.json', form))
+report(f'example formalisation.json names the version checked, {VERSION}', other_version(form['conformance']['standard']))
+
+print('negative controls, each must be refused:')
+v0 = json.load(open(f'{ROOT}/vectors/nl/ended-before-source.json'))
+controls = []
+c = copy.deepcopy(v0); c['expected']['reference']['resolution']['result'] = 'dangling'; controls.append(('dangling with printed days', c))
+c = copy.deepcopy(v0); del c['expected']['reference']['resolution']['case']; controls.append(('other date without case', c))
+c = copy.deepcopy(v0); c['expected']['reference']['resolution']['caveats'] = [{'kind': 'truncated', 'window': 5}]; controls.append(('inferred act without act_inferred', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['basis'] = 'proved'; controls.append(('basis proved', c))
+d = v0['expected']['reference']['source']['fingerprint']
+c = copy.deepcopy(v0); c['expected']['reference']['source']['fingerprint'] = d.removeprefix('sha256:'); controls.append(('bare hex fingerprint', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['fingerprint'] = 'sha256:' + d.removeprefix('sha256:').upper(); controls.append(('uppercase fingerprint', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['fingerprint'] = d.upper(); controls.append(('uppercase prefix and fingerprint', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['digest'] = c['expected']['reference']['source'].pop('fingerprint'); controls.append(('the old member name digest', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['caveats'].append({'kind': 'made_up'}); controls.append(('caveat outside the closed list', c))
+c = copy.deepcopy(v0); del c['expected']['reference']['source']['as_known_on']; controls.append(('as_of without as_known_on', c))
+for label, doc in controls:
+    e = errs('vector.schema.json', doc)
+    report(f'  refused: {label}', [] if e else ['accepted'])
+u = json.load(open(f'{ROOT}/vectors/nl/undetermined.json'))
+c = copy.deepcopy(u); c['expected']['reference']['resolution']['because'] = 'source_unread'; controls.append(('because outside the closed list', c))
+c = copy.deepcopy(u); del c['expected']['reference']['source']; controls.append(('no source with because source_before_coverage', c))
+c = copy.deepcopy(u); del c['expected']['reference']['resolution']['coverage']; controls.append(('no coverage with because source_before_coverage', c))
+c = copy.deepcopy(u); c['expected']['reference']['resolution']['because'] = 'source_outside_units'; controls.append(('source citation with because source_outside_units', c))
+c = copy.deepcopy(u); c['expected']['reference']['resolution']['target_text_in_force_from'] = '1999-1-1'; controls.append(('target_text_in_force_from not a date', c))
+for label, doc in controls[-5:]:
+    report(f'  refused: {label}', [] if errs('vector.schema.json', doc) else ['accepted'])
+m = json.load(open(f'{ROOT}/vectors/nl/ended-before-coverage.json'))
+more = []
+c = copy.deepcopy(m); c['expected']['reference']['resolution']['printed'] = [{'from': '2002-03-08', 'until': '2022-09-30'}]; more.append(('ended_before_coverage with printed days', c))
+c = copy.deepcopy(m); del c['expected']['reference']['resolution']['target_marker_rendition']; more.append(('ended_before_coverage without the marker rendition', c))
+c = copy.deepcopy(m); c['expected']['reference']['resolution']['broken_by']['basis'] = 'inferred'
+c['expected']['reference']['resolution']['caveats'] = [{'kind': 'act_inferred', 'acts': ['stb-1995-254']}]; more.append(('ended_before_coverage with an inferred act', c))
+c = copy.deepcopy(m); r = c['expected']['reference']['resolution']; r['result'] = 'dangling'; del r['case'], r['target_ended_on'], r['broken_by']; more.append(('dangling with a marker rendition', c))
+c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'on': '2026-12-10'}; more.append(('words that do not cite the target, with a resolution', c))
+c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': True, 'basis': 'mechanical', 'by': 'example', 'on': '2026-12-10'}; more.append(('words_check with basis mechanical', c))
+for label, doc in more:
+    report(f'  refused: {label}', [] if errs('vector.schema.json', doc) else ['accepted'])
+print('positive controls, each must be accepted:')
+report(f'  accepted: fingerprint written sha256: and lowercase hex, {d[:15]}...', errs('vector.schema.json', v0))
+c = copy.deepcopy(m['expected']['reference']); del c['resolution']
+c['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'on': '2026-12-10', 'note': 'The words cite another article.'}
+report('  accepted: reference whose words do not cite the target, with no resolution', errs('reference.schema.json', c))
+c = copy.deepcopy(u); del c['expected']['reference']['source']; del c['expected']['reference']['resolution']['source_in_force_from']
+c['expected']['reference']['resolution']['because'] = 'source_outside_units'; c['expected']['reference']['resolution']['caveats'] = [{'kind': 'not_authentic', 'authentic_in': ['Staatsblad']}]
+report('  accepted: no source with because source_outside_units', errs('vector.schema.json', c))
+c = copy.deepcopy(u); del c['expected']['reference']['resolution']['coverage']; c['expected']['reference']['resolution']['because'] = 'target_regulation_unread'; c['expected']['reference']['resolution']['printed'] = []
+c['expected']['reference']['resolution']['caveats'] = [{'kind': 'not_authentic', 'authentic_in': ['Staatsblad']}]
+report('  accepted: no coverage with because target_regulation_unread', errs('vector.schema.json', c))
+print('fault-row controls and replay:')
+r = copy.deepcopy(rows[0]); r['kind'] = 'wrongReference'
+report('  refused: fault row dangling with kind wrongReference', [] if errs('fault-row.schema.json', r) else ['accepted'])
+r = copy.deepcopy(rows[0]); r['undetermined_because'] = 'source_unread'
+report('  refused: fault row with undetermined_because outside the closed list', [] if errs('fault-row.schema.json', r) else ['accepted'])
+r = next(x for x in rows if x.get('resolution_case') == 'ended_before_coverage').copy(); del r['target_marker_rendition']
+report('  refused: fault row ended_before_coverage without the marker rendition', [] if errs('fault-row.schema.json', r) else ['accepted'])
+r = copy.deepcopy(m['expected']['reference']['resolution']); del r['target_marker_rendition']
+report('  replay gives dangling when the marker is removed', [] if replay(r) == ('dangling', None) else [str(replay(r))])
+r = copy.deepcopy(v0['expected']['reference']['resolution']); r['printed'] = [{'from': '2017-03-01', 'until': '2025-01-01'}]
+report('  replay differs when P is changed to hold S', [] if replay(r) != ('resolved_at_other_date', 'ended_before_source') else ['same'])
+ok = json.load(open(f'{ROOT}/vectors/nl/resolved.json'))['expected']['reference']['resolution']
+for b in ('renditions_unread', 'source_outside_units'):
+    r = copy.deepcopy(ok); r['because'] = b
+    report(f'  replay gives resolved when P holds D, whatever because {b} says', [] if replay(r) == ('resolved', None) else [str(replay(r))])
+r = copy.deepcopy(v0['expected']['reference']['resolution']); del r['source_in_force_from']
+report('  replay refuses a resolution that needs S and has none', [] if replay(r) == ('invalid', 'source_in_force_from_missing') else [str(replay(r))])
+r = copy.deepcopy(u['expected']['reference']['resolution']); r['as_of'] = '2000-01-01'
+report('  replay gives source_before_coverage when S and D are both before C', [] if replay(r) == ('undetermined', 'source_before_coverage') else [str(replay(r))])
+print('the source day as a boundary (6.5):')
+r = copy.deepcopy(v0['expected']['reference']['resolution']); r['printed'] = [{'from': '2017-03-01', 'until': '2023-12-31'}]
+report('  replay gives ended_on_source_date when P ends the day before S', [] if replay(r) == ('resolved_at_other_date', 'ended_on_source_date') else [str(replay(r))])
+r['printed'] = [{'from': '2017-03-01', 'until': '2023-12-30'}]
+report('  replay gives ended_before_source when P ends two days before S', [] if replay(r) == ('resolved_at_other_date', 'ended_before_source') else [str(replay(r))])
+r['printed'] = [{'from': '2017-03-01', 'until': '2024-01-01'}]
+report('  replay gives ended_after_source when P ends on S', [] if replay(r) == ('resolved_at_other_date', 'ended_after_source') else [str(replay(r))])
+c = copy.deepcopy(v0); r = c['expected']['reference']['resolution']; r['case'] = 'ended_on_source_date'; del r['target_ended_on']
+report('  refused: ended_on_source_date without target_ended_on', [] if errs('vector.schema.json', c) else ['accepted'])
+c = copy.deepcopy(v0); c['expected']['reference']['resolution']['caveats'].append({'kind': 'printed_in_future_text', 'from': '2027-01-01'})
+report('  refused: printed_in_future_text without its url', [] if errs('vector.schema.json', c) else ['accepted'])
+print('the tag check (6.2):')
+for words, number, want in (('art. 22b Sr', '22', False), ('artikel 30a, derde lid', '30a', True), ('Part XV, section 2, of the Convention', '2', True),
+                            ('TRIPs-overeenkomst', '1C', False), ('artikelen 107b.', '107B', True), ('Part II thereof', 'II', True), ('artikel 7:11', '11', False)):
+    report(f'  {number!r} in {words!r} is {want}', [] if number_in_words(words, number) is want else [str(number_in_words(words, number))])
+c = copy.deepcopy(v0); c['expected']['reference']['tag_check'] = {'number_in_words': True, 'basis': 'reading', 'on': '2026-12-11'}
+report('  refused: tag_check with basis reading', [] if errs('vector.schema.json', c) else ['accepted'])
+c = copy.deepcopy(v0); c['expected']['reference']['tag_check'] = {'number_in_words': 'true', 'basis': 'mechanical', 'on': '2026-12-11'}
+report('  refused: tag_check with a string for a boolean', [] if errs('vector.schema.json', c) else ['accepted'])
+c = copy.deepcopy(v0); c['expected']['reference']['tag_check'] = {'number_in_words': False, 'basis': 'mechanical', 'on': '2026-12-11'}
+report('  accepted: tag_check false beside a resolution', errs('vector.schema.json', c))
+r = copy.deepcopy(rows[0]); r['tag_number_in_words'] = 'false'
+report('  refused: fault row with tag_number_in_words as a string', [] if errs('fault-row.schema.json', r) else ['accepted'])
+print('a value with a trailing line feed, each must be refused:')
+c = copy.deepcopy(v0); c['expected']['reference']['source']['fingerprint'] += '\n'; trailing = [('fingerprint', c)]
+c = copy.deepcopy(v0); c['expected']['reference']['resolution']['as_of'] += '\n'; trailing.append(('date', c))
+c = copy.deepcopy(v0); c['expected']['reference']['source']['jurisdiction'] += '\n'; trailing.append(('jurisdiction code', c))
+for label, doc in trailing:
+    report(f'  refused: {label} ending in a line feed', [] if errs('vector.schema.json', doc) else ['accepted'])
+c = copy.deepcopy(u); del c['expected']['reference']['resolution']['source_in_force_from']
+report('  refused: source_before_coverage without S', [] if errs('vector.schema.json', c) else ['accepted'])
+print(f'another version than {VERSION}: the schemas accept it, the version line fails it:')
+f = copy.deepcopy(form); f['conformance']['standard'] = '0.1.0-alpha.1'
+r = copy.deepcopy(rows[0]); r['standard'] = '0.1.0-alpha.1'
+c = copy.deepcopy(v0); c['standard'] = '0.1.0-alpha.1'
+for label, name, doc, standard in (('formalisation.json', 'formalisation.schema.json', f, f['conformance']['standard']), ('fault row', 'fault-row.schema.json', r, r['standard']),
+                                   ('vector', 'vector.schema.json', c, c['standard'])):
+    report(f'  {label} naming 0.1.0-alpha.1: passes its schema, fails the version line', errs(name, doc) + ([] if other_version(standard) else ['version line passed']))
+print(f'{len(vectors)} vectors, {len(rows)} fault rows, {fails} failure(s), {skips} manifest(s) not checkable')
+sys.exit(1 if fails else 0)

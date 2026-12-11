@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0003372/2005-03-15/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2015-2/xsd/toestand_2015-2.xsd" bwb-id="BWBR0003372" inwerkingtreding="2005-03-15"><bwb-inputbestand>BWBR0003372_2003-06-30_0</bwb-inputbestand><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="wet" xml:lang="nl" stam-id="898593" versie-id="11639802" id="C15777691" label-id="871814" inwerkingtredingsdatum="2005-03-15">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="898613" versie-id="1314022" id="C1314021" label-id="871404" inwerking="1981-06-10" status="goed">Wet van 4 februari 1981, houdende instelling van het ambt van Nationale ombudsman en wijziging van een aantal wetten </intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="898623" versie-id="1314032" id="C1314031" label-id="871414" inwerking="1981-06-10">Wet Nationale ombudsman </citeertitel>
+  <wet-besluit>
+    <wettekst>
+      <hoofdstuk bwb-ng-variabel-deel="/HoofdstukI" stam-id="898773" versie-id="11640302" id="C15777701" label-id="871574" inwerking="2005-03-15" label="Hoofdstuk I" bron="Stb.2005-71" effect="vernummering" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr>I</nr>
+    <titel status="officieel">Begripsbepalingen en toepassingsbereik</titel>
+  </kop><artikel bwb-ng-variabel-deel="/HoofdstukI/Artikel1" code="a-1" stam-id="898633" versie-id="1315102" id="C16486081" label-id="871424" inwerking="1998-06-30" label="Artikel 1" bron="Stb.1998-356" effect="wijziging" ondertekening_bron="1998-06-18" publicatie_bron="1998-06-25" publicatie_iwt="1998-06-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1</nr>
+  </kop>
+  <al>Deze wet verstaat onder: </al>
+  <lijst>
+    <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>ombudsman: de Nationale ombudsman, bedoeld in <intref verwijzing-id="276631" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871454" bwb-ng-variabel-deel="/HoofdstukII/Artikel2">artikel 2</intref>; </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>ambtenaar: een ambtenaar, een gewezen ambtenaar, een persoon met wie door een bestuursorgaan een arbeidsovereenkomst is gesloten naar burgerlijk recht, ook na beëindiging van de arbeidsovereenkomst, een dienstplichtig militair, ook na het einde van de dienstplicht, alsmede andere personen werkzaam onder de verantwoordelijkheid van het bestuursorgaan, ook na het beëindigen van de werkzaamheden. </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1998-356"><publicatiejaar>1998</publicatiejaar><publicatienr>356</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum><dossierref dossier="25456">25456</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1998-357"><publicatiejaar>1998</publicatiejaar><publicatienr>357</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-06-30">30-06-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=1&amp;g=2005-03-15" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=1"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukI/Artikel1a" code="a-1a" stam-id="898643" versie-id="1316582" id="C16486351" label-id="871434" inwerking="2003-06-30" label="Artikel 1a" bron="Stb.1998-356" effect="wijziging" ondertekening_bron="1998-06-18" publicatie_bron="1998-06-25" publicatie_iwt="1998-06-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1" label-id="871434L1">
+    <lidnr>1</lidnr>
+    <al>Deze wet is van toepassing op de gedragingen van de volgende bestuursorganen: </al>
+    <lijst>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>Onze Ministers; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>bestuursorganen van provincies, gemeenten, waterschappen en gemeenschappelijke regelingen, die overeenkomstig <intref verwijzing-id="276634" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="872414" bwb-ng-variabel-deel="/HoofdstukI/Artikel1b">artikel 1b</intref> zijn aangewezen; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>bestuursorganen aan welke bij of krachtens wettelijk voorschrift een taak met betrekking tot de politie is opgedragen, voor zover het de uitoefening van die taak betreft; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;o=c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>bestuursorganen van provincies, gemeenten, waterschappen en gemeenschappelijke regelingen voor zover het de gedragingen van voor hen werkzame buitengewoon opsporingsambtenaren betreft; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;o=d&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>andere bestuursorganen, voor zover niet bij algemene maatregel van bestuur uitgezonderd. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;o=e&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=e"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid2" label-id="871434L2">
+    <lidnr>2</lidnr>
+    <al>
+      <redactie type="vervanging">Vervallen.</redactie>
+    </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid3" label-id="871434L3">
+    <lidnr>3</lidnr>
+    <al>In afwijking van het eerste lid is deze wet niet van toepassing op gedragingen van de Commissie gelijke behandeling, bedoeld in de <extref verwijzing-id="276632" doc="jci1.3:c:BWBR0006502" bwb-id="BWBR0006502" label-id="1164724">Algemene wet gelijke behandeling</extref> . </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1a/Lid4" label-id="871434L4">
+    <lidnr>4</lidnr>
+    <al>Een gedraging van een ambtenaar, verricht in de uitoefening van zijn functie, wordt aangemerkt als een gedraging van het bestuursorgaan onder wiens verantwoordelijkheid hij werkzaam is. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1998-356"><publicatiejaar>1998</publicatiejaar><publicatienr>356</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum><dossierref dossier="25456">25456</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1998-356"><publicatiejaar>1998</publicatiejaar><publicatienr>356</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum><dossierref dossier="25456">25456</dossierref></publicatie><inwerkingtreding.datum isodatum="2003-06-30">30-06-2003</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=1a&amp;g=2005-03-15" onderdeel="artikel=1a" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=1a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=1a" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=1a"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukI/Artikel1b" code="d1-1b" stam-id="899623" versie-id="1315122" id="C16486551" label-id="872414" inwerking="1998-06-30" label="Artikel 1b" bron="Stb.1998-356" effect="nieuw" ondertekening_bron="1998-06-18" publicatie_bron="1998-06-25" publicatie_iwt="1998-06-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1b</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1b/Lid1" label-id="872414L1">
+    <lidnr>1</lidnr>
+    <al>Bij ministerieel besluit worden de bestuursorganen van provincies, gemeenten, waterschappen en gemeenschappelijke regelingen aangewezen, waarop deze wet van toepassing is. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1b/Lid2" label-id="872414L2">
+    <lidnr>2</lidnr>
+    <al>Een aanwijzing als bedoeld in het eerste lid geschiedt door Onze Minister van Binnenlandse Zaken op verzoek van het bestuur van de desbetreffende provincie, gemeente, gemeenschappelijke regeling of het desbetreffende waterschap. Op verzoek van of namens de provincies onderscheidenlijk de waterschappen geschiedt de aanwijzing van de provincies onderscheidenlijk de waterschappen gezamenlijk. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1b/Lid3" label-id="872414L3">
+    <lidnr>3</lidnr>
+    <al>Het verzoek om aanwijzing wordt voor 1 juli van het jaar voorafgaand aan het jaar waarin de aanwijzing in moet gaan bij Onze Minister van Binnenlandse Zaken ingediend. Onze Minister van Binnenlandse Zaken bevestigt onverwijld de ontvangst van het verzoek. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1b/Lid4" label-id="872414L4">
+    <lidnr>4</lidnr>
+    <al>De aanwijzing van de daarvoor in aanmerking komende bestuursorganen geschiedt telkens met ingang van 1 januari van het desbetreffende jaar. Onze Minister van Binnenlandse Zaken kan in afwijking van de eerste volzin de aanwijzing van bestuursorganen op een ander tijdstip doen ingaan, indien omstandigheden van dringende aard daartoe nopen. Het aanwijzingsbesluit wordt in de Staatscourant bekendgemaakt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1b/Lid5" label-id="872414L5">
+    <lidnr>5</lidnr>
+    <al>De aanwijzing geschiedt voor een periode van vier jaar. Deze periode wordt telkens met twee jaar verlengd, tenzij het bestuur van de desbetreffende provincie, gemeente, gemeenschappelijke regeling of het desbetreffende waterschap voor 1 januari van het jaar voorafgaand aan het jaar waarin de verlenging plaats zal vinden aan Onze Minister van Binnenlandse Zaken heeft verzocht de aanwijzing te beëindigen. Onze Minister van Binnenlandse Zaken bevestigt onverwijld de ontvangst van het verzoek. Van de beëindiging van de aanwijzing wordt door Onze Minister van Binnenlandse Zaken mededeling gedaan in de Staatscourant. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;lid=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-1998-356"><publicatiejaar>1998</publicatiejaar><publicatienr>356</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum><dossierref dossier="25456">25456</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-1998-357"><publicatiejaar>1998</publicatiejaar><publicatienr>357</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-06-30">30-06-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=1b&amp;g=2005-03-15" onderdeel="artikel=1b" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=1b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=1b" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=1b"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukI/Artikel1c" code="d1-1c" stam-id="899633" versie-id="1315132" id="C16486591" label-id="872424" inwerking="1998-06-30" label="Artikel 1c" bron="Stb.1998-356" effect="nieuw" ondertekening_bron="1998-06-18" publicatie_bron="1998-06-25" publicatie_iwt="1998-06-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1c</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1c/Lid1" label-id="872424L1">
+    <lidnr>1</lidnr>
+    <al>De rechtspersoon waartoe het ingevolge <intref verwijzing-id="276638" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1b&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="872414" bwb-ng-variabel-deel="/HoofdstukI/Artikel1b">artikel 1b</intref> aangewezen bestuursorgaan behoort, is een door Onze Minister van Binnenlandse Zaken vast te stellen vergoeding verschuldigd ter dekking van de kosten die zijn verbonden aan het beschikbaarstellen van de klachtvoorziening bij de Nationale ombudsman aan het desbetreffende bestuursorgaan. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukI/Artikel1c/Lid2" label-id="872424L2">
+    <lidnr>2</lidnr>
+    <al>Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld omtrent: </al>
+    <lijst>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1c/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de berekening van de te betalen vergoeding; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;lid=2&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1c/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de wijze van betaling van de verschuldigde vergoeding; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;lid=2&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukI/Artikel1c/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>het tijdstip waarop de verschuldigde vergoeding dient te zijn voldaan. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;lid=2&amp;o=c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-1998-356"><publicatiejaar>1998</publicatiejaar><publicatienr>356</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum><dossierref dossier="25456">25456</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-1998-357"><publicatiejaar>1998</publicatiejaar><publicatienr>357</publicatienr><uitgiftedatum isodatum="1998-06-25">25-06-1998</uitgiftedatum><ondertekeningsdatum isodatum="1998-06-18">18-06-1998</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-06-30">30-06-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=1c&amp;g=2005-03-15" onderdeel="artikel=1c" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=1c"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=1c" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=1c"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=I&amp;g=2005-03-15" onderdeel="hoofdstuk=I" korte-verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=I"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="hoofdstuk=I" korte-verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=I"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/HoofdstukII" stam-id="898983" versie-id="11640312" id="C15777711" label-id="871754" inwerking="2005-03-15" label="Hoofdstuk II" bron="Stb.2005-71" effect="vernummering" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr>II</nr>
+    <titel status="officieel"> De Nationale Ombudsman </titel>
+  </kop><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel2" code="a-2" stam-id="898663" versie-id="1314072" id="C16486601" label-id="871454" inwerking="1992-11-20" label="Artikel 2" bron="Stb.1992-594" effect="wijziging" ondertekening_bron="1992-10-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel2/Lid1" label-id="871454L1">
+    <lidnr>1</lidnr>
+    <al>Er is een Nationale ombudsman. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel2/Lid2" label-id="871454L2">
+    <lidnr>2</lidnr>
+    <al> De ombudsman wordt benoemd door de Tweede Kamer der Staten-Generaal. Bij de benoeming slaat de Tweede Kamer zodanig acht op een aanbeveling, daartoe in gezamenlijk overleg opgemaakt door de vice-president van de Raad van State, de president van de Hoge Raad der Nederlanden en de president van de Algemene Rekenkamer en bevattende de namen van ten minste drie personen, als zij zal dienstig oordelen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel2/Lid3" label-id="871454L3">
+    <lidnr>3</lidnr>
+    <al> De benoeming geschiedt voor de duur van zes jaren. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel2/Lid4" label-id="871454L4">
+    <lidnr>4</lidnr>
+    <al> Indien de Tweede Kamer voornemens is de ombudsman opnieuw te benoemen, kan zij bepalen dat het tweede lid, tweede volzin, buiten toepassing blijft. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel2/Lid5" label-id="871454L5">
+    <lidnr>5</lidnr>
+    <al> Indien blijkt dat de Tweede Kamer niet tijdig tot de benoeming van een nieuwe ombudsman zal kunnen komen, voorziet de Tweede Kamer zo spoedig mogelijk in de waarneming van het ambt van ombudsman. <intref verwijzing-id="276640" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871554" bwb-ng-variabel-deel="/HoofdstukII/Artikel10">Artikel 10, vijfde tot en met zevende lid</intref>, is van overeenkomstige toepassing. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;lid=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier=""><publicatiejaar>1992</publicatiejaar><publicatienr>594</publicatienr><ondertekeningsdatum isodatum="1992-10-29">29-10-1992</ondertekeningsdatum><dossierref dossier="21995">21995</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier=""><publicatiejaar>1992</publicatiejaar><publicatienr>594</publicatienr><ondertekeningsdatum isodatum="1992-10-29">29-10-1992</ondertekeningsdatum><dossierref dossier="21995">21995</dossierref></publicatie><inwerkingtreding.datum isodatum="1992-11-20">20-11-1992</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=2&amp;g=2005-03-15" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=2"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel3" code="a-3" stam-id="898673" versie-id="11640622" id="C16486611" label-id="871464" inwerking="2005-03-15" label="Artikel 3" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>3</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid1" label-id="871464L1">
+    <lidnr>1</lidnr>
+    <al>De Tweede Kamer ontslaat de ombudsman met ingang van de eerstvolgende maand na die waarin hij de vijfenzestigjarige leeftijd bereikt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2" label-id="871464L2">
+    <lidnr>2</lidnr>
+    <al> De Tweede Kamer ontslaat de ombudsman voorts: </al>
+    <lijst>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>op zijn verzoek; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>wanneer hij uit hoofde van ziekten of gebreken blijvend ongeschikt is zijn functie te vervullen; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>bij de aanvaarding van een ambt of betrekking bij deze wet onverenigbaar verklaard met het ambt van ombudsman; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>bij het verlies van het Nederlanderschap; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=d&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>wanneer hij bij onherroepelijk geworden rechterlijke uitspraak wegens misdrijf is veroordeeld, dan wel hem bij zulk een uitspraak een maatregel is opgelegd die vrijheidsbeneming tot gevolg heeft; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=e&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>wanneer hij ingevolge onherroepelijk geworden rechterlijke uitspraak onder curatele is gesteld, in staat van faillissement is verklaard, ten aanzien van hem de schuldsaneringsregeling natuurlijke personen van toepassing is verklaard, hij surseance van betaling heeft verkregen of wegens schulden is gegijzeld; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=f&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=f"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel3/Lid2/Onderdeelg">
+        <li.nr>g.</li.nr>
+        <al>wanneer hij naar het oordeel van de Tweede Kamer door handelen of nalaten ernstig nadeel toebrengt aan het in hem te stellen vertrouwen. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;o=g&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=g"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=3&amp;g=2005-03-15" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=3"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel4" code="a-4" stam-id="898683" versie-id="11640632" id="C16486621" label-id="871474" inwerking="2005-03-15" label="Artikel 4" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid1" label-id="871474L1">
+    <lidnr>1</lidnr>
+    <al>De Tweede Kamer stelt de ombudsman op non-activiteit ingeval: </al>
+    <lijst>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>hij zich in voorlopige hechtenis bevindt; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=1&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>hij bij een nog niet onherroepelijk geworden rechterlijke uitspraak wegens misdrijf is veroordeeld, dan wel hem bij zulk een uitspraak een maatregel is opgelegd die vrijheidsbeneming tot gevolg heeft; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=1&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>hij onder curatele is gesteld, in staat van faillissement is verklaard, ten aanzien van hem de schuldsaneringsregeling natuurlijke personen van toepassing is verklaard, hij surseance van betaling heeft verkregen of wegens schulden is gegijzeld ingevolge een nog niet onherroepelijk geworden rechterlijke uitspraak. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=1&amp;o=c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid2" label-id="871474L2">
+    <lidnr>2</lidnr>
+    <al> De Tweede Kamer kan de ombudsman op non-activiteit stellen, indien tegen hem een gerechtelijk vooronderzoek ter zake van misdrijf wordt ingesteld of indien er een ander ernstig vermoeden is voor het bestaan van feiten of omstandigheden die tot ontslag, anders dan op gronden vermeld in <intref verwijzing-id="276641" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871464" bwb-ng-variabel-deel="/HoofdstukII/Artikel3">artikel 3, tweede lid onder <nadruk type="cur">b,</nadruk></intref> zouden kunnen leiden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid3" label-id="871474L3">
+    <lidnr>3</lidnr>
+    <al> In het geval, bedoeld in het tweede lid, eindigt de non-activiteit na drie maanden. De Tweede Kamer kan de maatregel echter telkens voor ten hoogste drie maanden verlengen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid4" label-id="871474L4">
+    <lidnr>4</lidnr>
+    <al> De Tweede Kamer beëindigt de non-activiteit zodra de grond voor de maatregel is vervallen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid5" label-id="871474L5">
+    <lidnr>5</lidnr>
+    <al> De Tweede Kamer kan bij de beslissing waarbij de ombudsman op non-activiteit wordt gesteld, bepalen dat tijdens de duur van de non-activiteit geen salaris of slechts een gedeelte van het salaris zal worden genoten, in het laatste geval onder aanwijzing van het gedeelte dat zal worden genoten. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel4/Lid6" label-id="871474L6">
+    <lidnr>6</lidnr>
+    <al> Indien de non-activiteit anders dan door ontslag is geëindigd, kan de Tweede Kamer beslissen, dat het niet genoten salaris alsnog geheel of gedeeltelijk zal worden uitbetaald, in het laatste geval onder aanwijzing van het gedeelte dat zal worden uitbetaald. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;lid=6&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=6"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=4&amp;g=2005-03-15" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=4"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel5" code="a-5" stam-id="898703" versie-id="11640642" id="C16486631" label-id="871494" inwerking="2005-03-15" label="Artikel 5" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>5</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid1" label-id="871494L1">
+    <lidnr>1</lidnr>
+    <al>De ombudsman kan niet bekleden: </al>
+    <lijst>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>het lidmaatschap van publiekrechtelijke colleges waarvoor de keuze geschiedt bij krachtens wettelijk voorschrift uitgeschreven verkiezingen; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=1&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>een openbare betrekking waaraan een vaste beloning of toelage is verbonden; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=1&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>het lidmaatschap van vaste colleges van advies en bijstand aan de Regering; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=1&amp;o=c&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>het beroep of ambt van advocaat, procureur of notaris. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=1&amp;o=d&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid2" label-id="871494L2">
+    <lidnr>2</lidnr>
+    <al> De ombudsman vervult geen betrekkingen waarvan de uitoefening ongewenst is met het oog op een goede vervulling van zijn ambt of op de handhaving van zijn onpartijdigheid en onafhankelijkheid of van het vertrouwen daarin. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel5/Lid3" label-id="871494L3">
+    <lidnr>3</lidnr>
+    <al>De betrekkingen die de ombudsman buiten zijn ambt vervult, worden door hem openbaar gemaakt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=5&amp;g=2005-03-15" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=5"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel6" code="a-6" stam-id="898713" versie-id="11640662" id="C16486641" label-id="871504" inwerking="2005-03-15" label="Artikel 6" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>6</nr>
+  </kop>
+  <al>De bepalingen van de <extref verwijzing-id="276644" doc="jci1.3:c:BWBR0002691" bwb-id="BWBR0002691" label-id="2508094">Algemene pensioenwet politieke ambtsdragers</extref> zijn van overeenkomstige toepassing op de ombudsman, met dien verstande dat deze wordt gelijkgesteld met een lid van de Tweede Kamer der Staten-Generaal.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=6&amp;g=2005-03-15" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=6&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=6"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel7" code="a-7" stam-id="898723" versie-id="1314142" id="C16486651" label-id="871524" inwerking="1981-06-10" label="Artikel 7" bron="Stb.1981-35" effect="nieuwe-regeling" ondertekening_bron="1981-02-04" publicatie_bron="1981-02-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>7</nr>
+  </kop>
+  <al>Wij regelen bij algemene maatregel van bestuur de aanspraken in geval van ziekte, alsmede de overige rechten en verplichtingen van de ombudsman die deel uitmaken van zijn rechtspositie, voor zover niet bij de wet geregeld. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>35</publicatienr><uitgiftedatum isodatum="1981-02-24">24-02-1981</uitgiftedatum><ondertekeningsdatum isodatum="1981-02-04">04-02-1981</ondertekeningsdatum><dossierref dossier="14178">14178</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>326</publicatienr><ondertekeningsdatum isodatum="1981-05-15">15-05-1981</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1981-06-10">10-06-1981</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=7&amp;g=2005-03-15" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=7&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=7"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel8" code="a-8" stam-id="898733" versie-id="1314152" id="C16486661" label-id="871534" inwerking="1981-06-10" label="Artikel 8" bron="Stb.1981-35" effect="nieuwe-regeling" ondertekening_bron="1981-02-04" publicatie_bron="1981-02-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>8</nr>
+  </kop>
+  <al>Alvorens zijn ambt te aanvaarden legt de ombudsman in de handen van de Voorzitter der Tweede Kamer af: </al>
+  <lijst>
+    <li bwb-ng-variabel-deel="/HoofdstukII/Artikel8/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>de eed of verklaring en belofte dat hij tot het verkrijgen van zijn benoeming rechtstreeks noch middellijk, onder welke naam of onder welk voorwendsel ook, aan iemand iets heeft gegeven of beloofd, alsmede dat hij om iets in zijn ambt te doen of te laten rechtstreeks noch middellijk van iemand enig geschenk of enige belofte heeft aangenomen of zal aannemen; </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=8&amp;o=a&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/HoofdstukII/Artikel8/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>de eed of belofte van trouw aan de <extref verwijzing-id="276649" doc="jci1.3:c:BWBR0001840" bwb-id="BWBR0001840" label-id="2942374">Grondwet</extref>. </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=8&amp;o=b&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="o=b"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>35</publicatienr><uitgiftedatum isodatum="1981-02-24">24-02-1981</uitgiftedatum><ondertekeningsdatum isodatum="1981-02-04">04-02-1981</ondertekeningsdatum><dossierref dossier="14178">14178</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>326</publicatienr><ondertekeningsdatum isodatum="1981-05-15">15-05-1981</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1981-06-10">10-06-1981</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=8&amp;g=2005-03-15" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=8&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=8"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel9" code="a-9" stam-id="898743" versie-id="11640672" id="C22899151" label-id="871544" inwerking="2005-03-15" label="Artikel 9" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">9</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid1" label-id="871544L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De Tweede Kamer benoemt op verzoek van de ombudsman zo nodig een of meer personen tot substituut-ombudsman. De ombudsman maakt daartoe een aanbeveling op, die de namen van ten minste drie personen bevat. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid2" label-id="871544L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De benoeming van een substituut-ombudsman geschiedt voor de duur van de ambtstermijn van de ombudsman op wiens verzoek hij is benoemd, vermeerderd met een jaar.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid3" label-id="871544L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Indien de Tweede Kamer voornemens is een substituut-ombudsman opnieuw te benoemen, kan zij bepalen dat het eerste lid, tweede volzin, buiten toepassing blijft. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid4" label-id="871544L4">
+    <lidnr status="officieel">4</lidnr>
+    <al> De<intref verwijzing-id="276651" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871464,871474,871494,871504,871524,871534" bwb-ng-variabel-deel="/HoofdstukII/Artikel3"> artikelen 3 tot en met 8</intref>, <intref verwijzing-id="1935643" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=15&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871614" bwb-ng-variabel-deel="/HoofdstukIII/Artikel15">15</intref>, en de <extref verwijzing-id="1935638" doc="jci1.3:c:BWBR0005537&amp;artikel=9:21" bwb-id="BWBR0005537" label-id="6767174">artikelen 9:21</extref> en <extref verwijzing-id="1935639" doc="jci1.3:c:BWBR0005537&amp;artikel=9:30" bwb-id="BWBR0005537" label-id="6767284,6767294,6767304,6767314,6767324">9:30 tot en met 9:34 van de Algemene wet bestuursrecht</extref>, zijn van overeenkomstig toepassing op een substituut-ombudsman. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid5" label-id="871544L5">
+    <lidnr status="officieel">5</lidnr>
+    <al> De ombudsman regelt de werkzaamheden van een substituut-ombudsman. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel9/Lid6" label-id="871544L6">
+    <lidnr status="officieel">6</lidnr>
+    <al> De ombudsman kan bepalen dat de bevoegdheden, bedoeld in de <intref verwijzing-id="1935644" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=16&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871624" bwb-ng-variabel-deel="/HoofdstukIII/Artikel16">artikelen 16, derde lid</intref>, en de <extref verwijzing-id="1935640" doc="jci1.3:c:BWBR0005537&amp;artikel=9:27" bwb-id="BWBR0005537" label-id="6767244">artikelen 9:27</extref>, <extref verwijzing-id="1935641" doc="jci1.3:c:BWBR0005537&amp;artikel=9:35" bwb-id="BWBR0005537" label-id="6767334">9:35</extref> en <extref verwijzing-id="1935642" doc="jci1.3:c:BWBR0005537&amp;artikel=9:36" bwb-id="BWBR0005537" label-id="6767344">9:36 van de Algemene wet bestuursrecht</extref>, tevens worden uitgeoefend door een substituut-ombudsman. De ombudsman kan voor de uitoefening van die bevoegdheden richtlijnen vaststellen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;lid=6&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=6"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=9&amp;g=2005-03-15" onderdeel="artikel=9" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=9" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=9"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel10" code="a-10" stam-id="898753" versie-id="11640702" id="C16486681" label-id="871554" inwerking="2005-03-15" label="Artikel 10" bron="Stb.2005-71" effect="wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>10</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid1" label-id="871554L1">
+    <lidnr>1</lidnr>
+    <al>De ombudsman regelt zijn vervanging door een substituut-ombudsman, voor het geval dat hij tijdelijk niet in staat is zijn ambt te vervullen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid2" label-id="871554L2">
+    <lidnr>2</lidnr>
+    <al> Indien geen substituut-ombudsman aanwezig of beschikbaar is, voorziet de Tweede Kamer zo spoedig mogelijk in de vervanging van de ombudsman. In dat geval eindigt de vervanging wanneer de ombudsman weer in staat is zijn ambt te vervullen of, indien de ombudsman op non-activiteit is gesteld, op het tijdstip dat de non-activiteit eindigt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid3" label-id="871554L3">
+    <lidnr>3</lidnr>
+    <al>Indien de ombudsman overlijdt of ingevolge <intref verwijzing-id="1935648" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871464" bwb-ng-variabel-deel="/HoofdstukII/Artikel3">artikel 3</intref> wordt ontslagen, voorziet de Tweede Kamer zo spoedig mogelijk in de waarneming van het ambt van ombudsman door een substituut-ombudsman.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid4" label-id="871554L4">
+    <lidnr>4</lidnr>
+    <al> Indien geen substituut-ombudsman aanwezig of beschikbaar is, voorziet de Tweede Kamer zo spoedig mogelijk in de waarneming van het ambt van ombudsman. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=4&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid5" label-id="871554L5">
+    <lidnr>5</lidnr>
+    <al> De waarneming eindigt van rechtswege op het tijdstip waarop een nieuwe ombudsman in functie is getreden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=5&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid6" label-id="871554L6">
+    <lidnr>6</lidnr>
+    <al> Op degene die krachtens het tweede of het vierde lid de ombudsman vervangt of het ambt van ombudsman waarneemt, zijn de<intref verwijzing-id="276668" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=2&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871454" bwb-ng-variabel-deel="/HoofdstukII/Artikel2"> artikelen 2, tweede lid, tweede volzin, derde en vierde lid</intref>, <intref verwijzing-id="276669" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=3&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871464" bwb-ng-variabel-deel="/HoofdstukII/Artikel3">3, eerste lid</intref>, <intref verwijzing-id="276672" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=6&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871504" bwb-ng-variabel-deel="/HoofdstukII/Artikel6">6</intref> en <intref verwijzing-id="276673" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=9&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871544" bwb-ng-variabel-deel="/HoofdstukII/Artikel9">9</intref> van deze wet niet van toepassing. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=6&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=6"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel10/Lid7" label-id="871554L7">
+    <lidnr>7</lidnr>
+    <al> Indien de in het zesde lid bedoelde vervanger respectievelijk waarnemer een betrekking of lidmaatschap als bedoeld in <intref verwijzing-id="276675" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=5&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871494" bwb-ng-variabel-deel="/HoofdstukII/Artikel5">artikel 5, eerste lid, onderdelen <nadruk type="cur">b</nadruk> en <nadruk type="cur">c</nadruk></intref>, bekleedt of gaat bekleden, is hij voor de duur van de vervanging respectievelijk de waarneming in die betrekking of dat lidmaatschap van rechtswege op non-activiteit gesteld. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;lid=7&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=7"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=10&amp;g=2005-03-15" onderdeel="artikel=10" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=10&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=10" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=10"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukII/Artikel11" code="a-11" stam-id="898763" versie-id="1314182" id="C16486721" label-id="871564" inwerking="1981-06-10" label="Artikel 11" bron="Stb.1981-35" effect="nieuwe-regeling" ondertekening_bron="1981-02-04" publicatie_bron="1981-02-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>11</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel11/Lid1" label-id="871564L1">
+    <lidnr>1</lidnr>
+    <al>Te zijner ondersteuning beschikt de ombudsman over een bureau. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=11&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel11/Lid2" label-id="871564L2">
+    <lidnr>2</lidnr>
+    <al> De tot het bureau behorende personen worden door Ons op voordracht van de ombudsman benoemd, bevorderd, geschorst en ontslagen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=11&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukII/Artikel11/Lid3" label-id="871564L3">
+    <lidnr>3</lidnr>
+    <al> Wij bepalen in welke gevallen tot het bureau behorende personen door de ombudsman worden benoemd, bevorderd, geschorst en ontslagen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=11&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>35</publicatienr><uitgiftedatum isodatum="1981-02-24">24-02-1981</uitgiftedatum><ondertekeningsdatum isodatum="1981-02-04">04-02-1981</ondertekeningsdatum><dossierref dossier="14178">14178</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1981</publicatiejaar><publicatienr>326</publicatienr><ondertekeningsdatum isodatum="1981-05-15">15-05-1981</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1981-06-10">10-06-1981</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=11&amp;g=2005-03-15" onderdeel="artikel=11" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=11"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;artikel=11&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=11" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=11"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen Hoofdstuk I.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=II&amp;g=2005-03-15" onderdeel="hoofdstuk=II" korte-verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=II"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="hoofdstuk=II" korte-verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=II"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/HoofdstukIII" stam-id="899023" versie-id="11640372" id="C15777771" label-id="871794" inwerking="2005-03-15" label="Hoofdstuk III" bron="Stb.2005-71" effect="vernummerd-wijziging" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr>III</nr>
+    <titel status="officieel">Aanvullende bepalingen betreffende het onderzoek</titel>
+  </kop><artikel bwb-ng-variabel-deel="/HoofdstukIII/Artikel12" code="n1-12" stam-id="898783" versie-id="11640322" id="C16486751" label-id="871584" inwerking="2005-03-15" label="Artikel 12" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>12</nr>
+  </kop>
+  <al>De ombudsman is niet verplicht een onderzoek als bedoeld in <extref verwijzing-id="1935602" doc="jci1.3:c:BWBR0005537&amp;artikel=9:18" bwb-id="BWBR0005537" label-id="6767144">artikel 9:18, eerste lid, van de Algemene wet bestuursrecht</extref>, in te stellen of voort te zetten indien een verzoekschrift, dezelfde gedraging betreffende, in behandeling is bij een tot de behandeling van verzoekschriften bevoegde commissie uit de Eerste of Tweede Kamer of uit de verenigde vergadering der Staten-Generaal of – behoudens indien een nieuw feit of een nieuwe omstandigheid bekend is geworden en zulks tot een ander oordeel over de bedoelde gedraging zou hebben kunnen leiden – daarover door de betrokken commissie haar conclusie op een verzoekschrift aan de Eerste of Tweede Kamer dan wel de verenigde vergadering der Staten-Generaal is voorgesteld.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=12&amp;g=2005-03-15" onderdeel="artikel=12" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=12&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=12" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=12"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIII/Artikel13" code="n1-13" stam-id="898793" versie-id="11640332" id="C16486761" label-id="871594" inwerking="2005-03-15" label="Artikel 13" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>13</nr>
+  </kop>
+  <al>
+    <extref verwijzing-id="1935600" doc="jci1.3:c:BWBR0005537&amp;artikel=9:31" bwb-id="BWBR0005537" label-id="6767294">Artikel 9:31, eerste lid, derde volzin, van de Algemene wet bestuursrecht</extref> is niet van toepassing op Onze Ministers.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=13&amp;g=2005-03-15" onderdeel="artikel=13" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=13"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=13&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=13" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=13"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIII/Artikel14" code="n1-14" stam-id="898803" versie-id="11640342" id="C16486771" label-id="871604" inwerking="2005-03-15" label="Artikel 14" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>14</nr>
+  </kop>
+  <al>Onze Ministers kunnen aan de ombudsman het betreden van bepaalde plaatsen verbieden, indien dit naar hun oordeel de veiligheid van de staat zou schaden.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=14&amp;g=2005-03-15" onderdeel="artikel=14" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=14"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=14&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=14" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=14"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIII/Artikel15" code="n1-15" stam-id="898813" versie-id="11640352" id="C16486781" label-id="871614" inwerking="2005-03-15" label="Artikel 15" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>15</nr>
+  </kop>
+  <al>De ombudsman kan bevelen dat personen die, hoewel wettelijk opgeroepen, niet zijn verschenen, door de openbare macht voor hem worden gebracht om aan hun verplichtingen te voldoen.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=15&amp;g=2005-03-15" onderdeel="artikel=15" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=15"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=15&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=15" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=15"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIII/Artikel16" code="n1-16" stam-id="898823" versie-id="11640362" id="C16486791" label-id="871624" inwerking="2005-03-15" label="Artikel 16" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>16</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/HoofdstukIII/Artikel16/Lid1" label-id="871624L1">
+    <lidnr>1</lidnr>
+    <al>De ombudsman zendt jaarlijks een verslag van zijn werkzaamheden aan de beide Kamers der Staten-Generaal en aan Onze Ministers, alsmede aan de vertegenwoordigende organen van provincies, gemeenten en waterschappen en aan de algemene besturen van gemeenschappelijke regelingen als bedoeld in <intref verwijzing-id="1935594" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871434" bwb-ng-variabel-deel="/HoofdstukI/Artikel1a">artikel 1a, eerste lid, onder b</intref>, voorzover de ombudsman ten aanzien van hun bestuursorganen verzoekschriften heeft behandeld. <extref verwijzing-id="1935593" doc="jci1.3:c:BWBR0005252&amp;artikel=10" bwb-id="BWBR0005252" label-id="1776654">Artikel 10 van de Wet openbaarheid van bestuur</extref> is van overeenkomstige toepassing met dien verstande dat de ombudsman bij het verslag gegevens kan voegen, slechts ter vertrouwelijke kennisneming door de leden van de Staten-Generaal en Onze Ministers.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=16&amp;lid=1&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukIII/Artikel16/Lid2" label-id="871624L2">
+    <lidnr>2</lidnr>
+    <al>De ombudsman draagt er zorg voor dat het verslag openbaar wordt gemaakt en algemeen verkrijgbaar wordt gesteld.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=16&amp;lid=2&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/HoofdstukIII/Artikel16/Lid3" label-id="871624L3">
+    <lidnr>3</lidnr>
+    <al>De ombudsman kan ook dadelijk na het afsluiten van een onderzoek de beide Kamers der Staten-Generaal, vertegenwoordigende organen van provincies, gemeenten en waterschappen en algemene besturen van gemeenschappelijke regelingen inlichten omtrent zijn bevindingen en oordeel, zo dikwijls hij de eerdere kennisneming daarvan voor het betreffende orgaan van belang acht of een orgaan als hiervoor bedoeld dit verzoekt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=16&amp;lid=3&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=16&amp;g=2005-03-15" onderdeel="artikel=16" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=16"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;artikel=16&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=16" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=16"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="vernummerd-wijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummerd-wijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen Hoofdstuk II.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=III&amp;g=2005-03-15" onderdeel="hoofdstuk=III" korte-verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=III"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="hoofdstuk=III" korte-verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=III"/></jcis></meta-data></hoofdstuk>
+      <hoofdstuk bwb-ng-variabel-deel="/HoofdstukIV" stam-id="6781263" versie-id="11640422" id="C15777821" label-id="6769404" inwerking="2005-03-15" label="Hoofdstuk IV" bron="Stb.2005-71" effect="vernummering" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Hoofdstuk</label>
+    <nr>IV</nr>
+    <titel status="officieel"> Overgangs- en slotbepalingen </titel>
+  </kop><artikel bwb-ng-variabel-deel="/HoofdstukIV/Artikel17" code="n1-17" stam-id="898843" versie-id="11640382" id="C16486801" label-id="871634" inwerking="2005-03-15" label="Artikel 17" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>17</nr>
+  </kop>
+  <al>De voordrachten voor ter uitvoering van deze wet te nemen koninklijke besluiten worden gedaan door Onze Minister van Binnenlandse Zaken en Koninkrijksrelaties.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=17&amp;g=2005-03-15" onderdeel="artikel=17" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=17"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV&amp;artikel=17&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=17" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=17"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIV/Artikel18" code="n1-18" stam-id="898863" versie-id="11640392" id="C15777791" label-id="871644" inwerking="2005-03-15" label="Artikel 18" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>18</nr>
+  </kop>
+  <al>Indien provincies, gemeenten, waterschappen of gemeenschappelijke regelingen een eigen voorziening voor de behandeling van verzoekschriften hebben ingesteld als bedoeld in <intref verwijzing-id="1935583" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871434" bwb-ng-variabel-deel="/HoofdstukI/Artikel1a">artikel 1a, eerste lid, onder b</intref>, blijft de ombudsman bevoegd verzoekschriften ten aanzien van hun bestuursorganen te behandelen die voor de ingangsdatum van de eigen voorziening door hem zijn ontvangen.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=18&amp;g=2005-03-15" onderdeel="artikel=18" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=18"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV&amp;artikel=18&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=18" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=18"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIV/Artikel19" code="n1-19" stam-id="898873" versie-id="11640402" id="C15777801" label-id="871654" inwerking="2005-03-15" label="Artikel 19" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>19</nr>
+  </kop>
+  <al>Tot een jaar na inwerkingtreding van een besluit als bedoeld in <intref verwijzing-id="1935582" doc="jci1.3:c:BWBR0003372&amp;hoofdstuk=I&amp;artikel=1a&amp;z=2005-03-15&amp;g=2005-03-15" bwb-id="BWBR0003372" label-id="871434" bwb-ng-variabel-deel="/HoofdstukI/Artikel1a">artikel 1a, eerste lid, onder e</intref>, kan met betrekking tot een gedraging van het desbetreffende bestuursorgaan die heeft plaatsgevonden voordat het desbetreffende bestuursorgaan is uitgezonderd, een verzoekschrift bij de ombudsman worden ingediend.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=19&amp;g=2005-03-15" onderdeel="artikel=19" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=19"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV&amp;artikel=19&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=19" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=19"/></jcis></meta-data></artikel><artikel bwb-ng-variabel-deel="/HoofdstukIV/Artikel20" code="n1-20" stam-id="898883" versie-id="11640412" id="C16486811" label-id="871664" inwerking="2005-03-15" label="Artikel 20" bron="Stb.2005-71" effect="nieuw" ondertekening_bron="2005-02-03" publicatie_bron="2005-02-22" publicatie_iwt="2005-03-08" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>20</nr>
+  </kop>
+  <al>Deze wet wordt aangehaald als: Wet Nationale ombudsman.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;artikel=20&amp;g=2005-03-15" onderdeel="artikel=20" korte-verwijzing="1.0:c:BWBR0003372&amp;artikel=20"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV&amp;artikel=20&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="artikel=20" korte-verwijzing="jci1.3:c:BWBR0003372&amp;artikel=20"/></jcis></meta-data></artikel><meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen Hoofdstuk III.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=IV&amp;g=2005-03-15" onderdeel="hoofdstuk=IV" korte-verwijzing="1.0:c:BWBR0003372&amp;hoofdstuk=IV"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="hoofdstuk=IV" korte-verwijzing="jci1.3:c:BWBR0003372&amp;hoofdstuk=IV"/></jcis></meta-data></hoofdstuk>
+    </wettekst>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2005-71"><publicatiejaar>2005</publicatiejaar><publicatienr>71</publicatienr><uitgiftedatum isodatum="2005-02-22">22-02-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-03">03-02-2005</ondertekeningsdatum><dossierref dossier="28747">28747</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2005-116"><publicatiejaar>2005</publicatiejaar><publicatienr>116</publicatienr><uitgiftedatum isodatum="2005-03-08">08-03-2005</uitgiftedatum><ondertekeningsdatum isodatum="2005-02-28">28-02-2005</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2005-03-15">15-03-2005</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003372&amp;g=2005-03-15" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0003372"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003372&amp;z=2005-03-15&amp;g=2005-03-15" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0003372"/></jcis></meta-data></wetgeving></toestand>
