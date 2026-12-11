@@ -2,6 +2,10 @@
 
 This is a trial run under no annex, not reviewed. VLRS 0.1.0-beta.1 has an annex for the Netherlands only, so this isn't a VLRS run: it claims no conformance level and writes no `formalisation.json`, and it makes no precision claim.
 
+> Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.
+
+This is the notice that Art. 49 para. 1 let. c of the Swiss Publications Ordinance (PublV) asks of anyone who reuses Fedlex's data: this is not an official publication, and only the Federal Chancellery's publication is authoritative.
+
 lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snapshot of 11 December 2026. This run reads every one of them against Fedlex's dated consolidations, in German, and asks when the reference broke. **172 cite a unit that was in force when the citing text took its words and ended later. 46 cite a unit that had already ended before that day (37) or ended on it (9). 33 cite a unit or act that no version read prints. 53 can't be dated**, 52 of them because Fedlex's versions of the cited act start after the citing text took its words. lean-ch-law's data states none of these four. The results are mechanical: a program computed them from Fedlex's versions, notes and act dates. Every comparison with lean-ch-law's own verdicts and notes below is reading.
 
 ## What was checked
