@@ -1,0 +1,75 @@
+{
+ "rows": 879,
+ "D": "2026-12-11",
+ "K": "2026-12-11",
+ "annex": null,
+ "results": {
+  "resolved_at_other_date": 851,
+  "undetermined": 28
+ },
+ "cases": {
+  "end_not_stated": 3,
+  "ended_after_source": 721,
+  "ended_before_source": 110,
+  "ended_on_source_date": 20,
+  "several_ends_stated": 14,
+  "source_date_unknown": 11
+ },
+ "ended": {
+  "chain_carries_to_act_in_force": {
+   "no": 399,
+   "unread": 172,
+   "yes": 280
+  },
+  "no_clause_with_spent_amendments": 399,
+  "no_clause_without_spent_amendments": 384,
+  "unit_kind": {
+   "after_done_at": 22,
+   "annex": 49,
+   "article": 634,
+   "recital_only": 120,
+   "title_or_citations": 4,
+   "unread": 22
+  },
+  "unit_kind_no_clause": {
+   "after_done_at": 3,
+   "annex": 33,
+   "article": 339,
+   "recital_only": 20,
+   "title_or_citations": 2,
+   "unread": 2
+  }
+ },
+ "by_list": {
+  "agriculture": {
+   "no": 19,
+   "unread": 4,
+   "yes": 71
+  },
+  "all": {
+   "no": 349,
+   "unread": 154,
+   "yes": 123
+  },
+  "class_a": {
+   "no": 19,
+   "unread": 1
+  },
+  "consumer": {
+   "no": 6,
+   "unread": 4,
+   "yes": 22
+  },
+  "digital": {
+   "no": 3,
+   "unread": 8,
+   "yes": 48
+  },
+  "transport": {
+   "no": 3,
+   "unread": 1,
+   "yes": 16
+  }
+ },
+ "review": "Not reviewed. Nine rows compared with Valentin Strach's hand check of EU digital law; see COMPARE-HANDCHECK.md."
+}

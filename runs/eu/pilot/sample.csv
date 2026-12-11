@@ -1,0 +1,61 @@
+id,pilot_set,list,reported_as,checker_status,source,source_unit,target,target_unit,file,line
+eu-ell-0860,class_a,class_a,class_a_case_1,,32013R0229,art. 15(2)(d),32009R0073,art. 2(d),reports/2026-12-all-eu-law-dangling-references-preliminary.md,59
+eu-ell-0861,class_a,class_a,class_a_case_1,,32013R0229,art. 22(1),32009R0073,art. 141,reports/2026-12-all-eu-law-dangling-references-preliminary.md,59
+eu-ell-0862,class_a,class_a,class_a_case_2,,32019R1149,art. 24(1),32013R1271,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,70
+eu-ell-0863,class_a,class_a,class_a_case_2,,32019R1149,art. 25(9),32013R1271,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,70
+eu-ell-0864,class_a,class_a,class_a_case_2,,32019R1149,art. 29,32013R1271,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,70
+eu-ell-0865,class_a,class_a,class_a_case_3,,32011R0142,art. 25(2)(e)(i),32010R0206,"annex II, part 1",reports/2026-12-all-eu-law-dangling-references-preliminary.md,78
+eu-ell-0866,class_a,class_a,class_a_case_3,,32011R0142,annex XIV,32010R0206,"annex II, part 1",reports/2026-12-all-eu-law-dangling-references-preliminary.md,78
+eu-ell-0867,class_a,class_a,class_a_case_3,,32011R0142,annex XV,32010R0206,"annex II, part 1",reports/2026-12-all-eu-law-dangling-references-preliminary.md,78
+eu-ell-0868,class_a,class_a,class_a_case_4,,32002L0032,art. 1,31976L0895,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,85
+eu-ell-0869,class_a,class_a,class_a_case_4,,32002L0032,art. 1,31986L0362,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,85
+eu-ell-0870,class_a,class_a,class_a_case_4,,32002L0032,art. 1,31986L0363,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,85
+eu-ell-0871,class_a,class_a,class_a_case_4,,32002L0032,art. 1,31990L0642,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,85
+eu-ell-0872,class_a,class_a,class_a_case_5,,31998L0024,art. 1(5),31994L0055,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,91
+eu-ell-0873,class_a,class_a,class_a_case_5,,31998L0024,art. 1(5),31996L0049,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,91
+eu-ell-0874,class_a,class_a,class_a_case_6,,31994R2100,art. 14(3),31992R1765,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,97
+eu-ell-0875,class_a,class_a,class_a_case_7,,32013R0409,art. 14(1),32006R1794,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,105
+eu-ell-0876,class_a,class_a,class_a_case_7,,32013R0409,art. 14(2),32006R1794,,reports/2026-12-all-eu-law-dangling-references-preliminary.md,105
+eu-ell-0877,class_a,class_a,class_a_case_8,,32010R0578,art. 21(2),32006R1670,art. 2,reports/2026-12-all-eu-law-dangling-references-preliminary.md,113
+eu-ell-0878,class_a,class_a,class_a_case_8,,32010R0578,annex II,32006R1670,art. 2,reports/2026-12-all-eu-law-dangling-references-preliminary.md,113
+eu-ell-0879,class_a,class_a,class_a_case_9,,32021R2115,art. 3(14),32014R0702,art. 2(20),reports/2026-12-all-eu-law-dangling-references-preliminary.md,121
+eu-ell-0013,random,digital,covered,covered,32000L0031,,31995L0046,,EuLawLean/CrossRef/Data/Digital.lean,527
+eu-ell-0020,random,digital,covered,covered,32000L0031,,31999L0093,,EuLawLean/CrossRef/Data/Digital.lean,537
+eu-ell-0027,random,digital,covered,covered,32014R0910,,31995L0046,,EuLawLean/CrossRef/Data/Digital.lean,548
+eu-ell-0033,random,digital,covered,covered,32016R0679,,32003L0098,,EuLawLean/CrossRef/Data/Digital.lean,591
+eu-ell-0037,random,digital,covered,covered,32018L1972,,32012R0531,,EuLawLean/CrossRef/Data/Digital.lean,621
+eu-ell-0038,random,digital,covered,covered,32018L1972,,32013R0526,,EuLawLean/CrossRef/Data/Digital.lean,625
+eu-ell-0045,random,digital,covered,covered,32019L1024,,32016L1148,,EuLawLean/CrossRef/Data/Digital.lean,681
+eu-ell-0053,random,digital,covered,covered,32022R1925,,32016L1148,,EuLawLean/CrossRef/Data/Digital.lean,793
+eu-ell-0055,random,digital,covered,covered,32022R2065,,32018R1046,,EuLawLean/CrossRef/Data/Digital.lean,829
+eu-ell-0056,random,digital,not_covered,noSuccessor,32022R2065,,32021R1232,,EuLawLean/CrossRef/Data/Digital.lean,838
+eu-ell-0067,random,consumer,covered,spentAmendment,32005L0029,,31984L0450,,EuLawLean/CrossRef/Data/Consumer.lean,289
+eu-ell-0068,random,consumer,covered,spentAmendment,32005L0029,,31997L0007,,EuLawLean/CrossRef/Data/Consumer.lean,290
+eu-ell-0075,random,consumer,covered,covered,32011L0083,,31990L0314,,EuLawLean/CrossRef/Data/Consumer.lean,300
+eu-ell-0078,random,consumer,covered,covered,32011L0083,,32008L0048,,EuLawLean/CrossRef/Data/Consumer.lean,308
+eu-ell-0087,random,consumer,covered,covered,32019L0770,,31990L0385,,EuLawLean/CrossRef/Data/Consumer.lean,360
+eu-ell-0090,random,consumer,covered,covered,32019L0770,,32001R0045,,EuLawLean/CrossRef/Data/Consumer.lean,364
+eu-ell-0091,random,consumer,covered,covered,32019L0770,,32002L0065,,EuLawLean/CrossRef/Data/Consumer.lean,366
+eu-ell-0092,random,consumer,covered,covered,32019L0770,,32003L0098,,EuLawLean/CrossRef/Data/Consumer.lean,367
+eu-ell-0103,random,transport,not_covered,replacedWithoutClause,32004R0785,,31999D0468,,EuLawLean/CrossRef/Data/Transport.lean,151
+eu-ell-0106,random,transport,covered,covered,32006R1107,,31995L0046,,EuLawLean/CrossRef/Data/Transport.lean,155
+eu-ell-0111,random,transport,covered,covered,32010R1177,,31995L0046,,EuLawLean/CrossRef/Data/Transport.lean,170
+eu-ell-0124,random,agriculture,covered,spentAmendment,32009R1224,,32005R2115,,EuLawLean/CrossRef/Data/Agriculture.lean,1199
+eu-ell-0127,random,agriculture,covered,spentAmendment,32009R1224,,32007R0676,,EuLawLean/CrossRef/Data/Agriculture.lean,1202
+eu-ell-0155,random,agriculture,covered,covered,32013R1308,,32001R0045,,EuLawLean/CrossRef/Data/Agriculture.lean,1244
+eu-ell-0161,random,agriculture,covered,covered,32013R1308,,32009R0260,,EuLawLean/CrossRef/Data/Agriculture.lean,1255
+eu-ell-0165,random,agriculture,covered,covered,32013R1308,,32012R1151,,EuLawLean/CrossRef/Data/Agriculture.lean,1261
+eu-ell-0168,random,agriculture,covered,covered,32013R1380,,31986R2930,,EuLawLean/CrossRef/Data/Agriculture.lean,1298
+eu-ell-0171,random,agriculture,covered,covered,32016R0429,,31989L0662,,EuLawLean/CrossRef/Data/Agriculture.lean,1326
+eu-ell-0183,random,agriculture,covered,covered,32016R0429,,32013D1082,,EuLawLean/CrossRef/Data/Agriculture.lean,1350
+eu-ell-0187,random,agriculture,covered,spentAmendment,32017R0625,,32012R1151,,EuLawLean/CrossRef/Data/Agriculture.lean,1542
+eu-ell-0188,random,agriculture,covered,spentAmendment,32017R0625,,32014R0652,,EuLawLean/CrossRef/Data/Agriculture.lean,1543
+eu-ell-0189,random,agriculture,covered,covered,32017R0625,,31995L0046,,EuLawLean/CrossRef/Data/Agriculture.lean,1547
+eu-ell-0193,random,agriculture,covered,covered,32017R0625,,32001R0045,,EuLawLean/CrossRef/Data/Agriculture.lean,1553
+eu-ell-0200,random,agriculture,covered,covered,32018R0848,,32001L0081,,EuLawLean/CrossRef/Data/Agriculture.lean,1651
+eu-ell-0204,random,agriculture,not_covered,replacedWithoutClause,32018R0848,,32013R1307,,EuLawLean/CrossRef/Data/Agriculture.lean,1684
+eu-ell-0208,random,agriculture,covered,covered,32021R1139,,32018R1046,,EuLawLean/CrossRef/Data/Agriculture.lean,1771
+eu-ell-0211,random,agriculture,covered,supersededBySource,32021R2115,,32009R0073,,EuLawLean/CrossRef/Data/Agriculture.lean,1791
+eu-ell-0219,random,agriculture,covered,covered,32021R2117,,32018R1046,,EuLawLean/CrossRef/Data/Agriculture.lean,1886
+eu-ell-0220,random,agriculture,covered,covered,32023R2842,,32005R0768,,EuLawLean/CrossRef/Data/Agriculture.lean,1926
+eu-ell-0223,random,agriculture,not_covered,replacedWithoutClause,32024R1468,,32005R1698,,EuLawLean/CrossRef/Data/Agriculture.lean,1984

@@ -1,0 +1,28 @@
+# The program that made the run
+
+This program made every result in this folder. It's here so anyone can check the run against the EU's register itself. It's under the Apache License 2.0, in `LICENSE`.
+
+## What it needs
+
+- Python 3, standard library only. The run used 3.15.2.
+- [eu-law-lean](https://github.com/ValentinStrach/eu-law-lean) at commit `f99c48de`, unpacked as `sources/eu-law-lean/` in a work folder, only to rebuild `input.csv` with `extract.py`. The run itself reads `input.csv`.
+
+## Check the run
+
+```
+RECHECK_WORK=$PWD/work python3 -I -B runs/eu/src/register_run.py
+```
+
+`RECHECK_WORK` names the work folder; without it, the program uses `work/` three folders above `src/`. It keeps every answer of the register under `cache/eu/register/` there and fetches only what the cache lacks. It writes `results/` beside `src/`, over the published files, so `git diff` shows what changed. `REGISTER_OFFLINE=1` forbids every request; an answer missing from the cache then reads as unread, and the row's result can change. Use it only with a full cache.
+
+The other programs:
+
+- `extract.py` rebuilds `input.csv` from eu-law-lean's generated lists and the class A cases of its report.
+- `pilot.py` and `register_pilot.py` replay the 60-row pilot in `pilot/`, through Bron (`BRON_OFFLINE=1`) and through the register.
+- `register.py` and `bron.py` are the two paced, cached clients; `register_pilot.py` holds the date rule the full run uses.
+
+## What a check from an empty cache costs
+
+The full run's rows name 3 026 distinct GET requests to Cellar, the register's SPARQL endpoint and its content negotiation for English texts (742 MB of answers with the pilot's). The program waits at least 0.55 seconds between two requests, and its User-Agent starts with `steddle-lean-law-poc`.
+
+A check from an empty cache can differ from the published run. The register states each act's dates and flags as it stands now (`windows_as_stated_now`), and the register changes.
