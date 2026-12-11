@@ -1,0 +1,98 @@
+{
+ "what": "a trial run under no annex, not reviewed",
+ "review": "Not reviewed. No person and no second model has read these results. The model that wrote the run (Claude Opus 5.5, Amp) read the five worked examples in REPORT.md, the rows the four reader fixes changed, the printed_after_source and ended_on_source_date rows, and E00726.",
+ "source": {
+  "repository": "https://github.com/dg996/dvns-law",
+  "commit": "9b8405d0da6652b0a49989480425d9c7cbe65e55",
+  "list": "risultati/errori.csv, blocco statale_vigente, the three reference categories"
+ },
+ "as_of": "2026-12-08",
+ "D": "2026-12-08",
+ "annex": null,
+ "rows": 682,
+ "rows_expected": 682,
+ "by_their_category_and_class": {
+  "rinvio_a_disposizione_inesistente": {
+   "undetermined|renditions_unread": 1,
+   "dangling|": 2
+  },
+  "rinvio_a_norma_abrogata|none": {
+   "resolved_at_other_date|ended_after_source": 533,
+   "resolved_at_other_date|ended_before_source": 64,
+   "resolved_at_other_date|printed_after_source": 2,
+   "resolved_at_other_date|ended_on_source_date": 3
+  },
+  "rinvio_a_norma_abrogata|salvato_da_clausola": {
+   "resolved_at_other_date|ended_after_source": 60,
+   "resolved_at_other_date|ended_before_source": 7,
+   "resolved_at_other_date|printed_after_source": 1
+  },
+  "rinvio_che_si_rompera_il_2027": {
+   "resolved|": 9
+  }
+ },
+ "results": {
+  "resolved_at_other_date": 670,
+  "undetermined": 1,
+  "dangling": 2,
+  "resolved": 9
+ },
+ "results_by_case": {
+  "resolved_at_other_date|ended_after_source": 593,
+  "resolved_at_other_date|ended_before_source": 71,
+  "resolved_at_other_date|printed_after_source": 3,
+  "resolved_at_other_date|ended_on_source_date": 3,
+  "undetermined|renditions_unread": 1,
+  "dangling|": 2,
+  "resolved|": 9
+ },
+ "S_against_words_day": {
+  "ended_after_source -> ended_after_source": 585,
+  "ended_before_source -> ended_after_source": 45,
+  "ended_before_source -> ended_before_source": 12,
+  "ended_before_source -> walk_limit": 9,
+  "printed_after_source -> printed_after_source": 3,
+  "ended_after_source -> ": 6,
+  "ended_on_source_date -> ended_after_source": 3,
+  "ended_before_source -> printed_after_source": 1,
+  "ended_before_source -> ": 3,
+  "ended_before_source -> ended_on_source_date": 1,
+  "ended_after_source -> walk_limit": 1,
+  "ended_after_source -> printed_after_source": 1
+ },
+ "words_since_limit": 11,
+ "broken_by_basis": {
+  "stated": 670
+ },
+ "marker_act_equals_their_note": {
+  "same": 670,
+  "differs": 0
+ },
+ "number_in_words_false": 57,
+ "comma_in_words_false": 4,
+ "words_not_in_source_on_D": [
+  "E00113",
+  "E00215",
+  "E00432",
+  "E00466",
+  "E00467",
+  "E00574",
+  "E00584",
+  "E00595",
+  "E00763"
+ ],
+ "read_failed": [],
+ "pages_read": 3710,
+ "distinct_pages": 2433,
+ "days_from_their_break_date_to_target_ended_on": {
+  "n": 670,
+  "min": -1931,
+  "median": 50,
+  "max": 1765,
+  "zero": 1,
+  "negative": 17,
+  "over_365": 9
+ },
+ "pilot_rows_same_result": 74,
+ "pilot_rows": 74
+}

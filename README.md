@@ -76,7 +76,7 @@ Both exit 0 when everything passes, 1 when a file fails and 2 when they couldn't
 - turns the fault vectors into fault rows and validates them against `fault-row.schema.json`;
 - runs negative controls that must be refused.
 
-The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. A file that names another version than the core's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read. A folder without `formalisation.json` that holds anything but the checker's own cache files is refused with exit 2, as `check law` refuses it. A trial run's folder, such as `runs/eu`, is one of those: with no annex it has no `formalisation.json`, so neither checker reads it.
+The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. A file that names another version than the core's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read. A folder without `formalisation.json` that holds anything but the checker's own cache files is refused with exit 2, as `check law` refuses it. A trial run's folder, such as `runs/eu` or `runs/it`, is one of those: with no annex it has no `formalisation.json`, so neither checker reads it.
 
 `checker/test` runs the checker's own tests. With `CHECK` set to the path of Checkable CLI's `check`, it also compares the two checkers' output on the Dutch run, line for line.
 
@@ -86,6 +86,7 @@ The check of a run's folder reads `formalisation.json`, every fault row, every s
 |---|---|---|---|---|
 | [`runs/nl/`](runs/nl/REPORT.md) | The 1 079 references that lean-dutch-law lists as dangling in Dutch law on 2026-12-09 | 796 resolved at another date, 137 dangling, 98 undetermined, 48 not cited | Every tag's words by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results by both | `checker/run runs/nl` or `check law runs/nl` |
 | [`runs/eu/`](runs/eu/REPORT.md) | A trial run under no annex: the 879 references between EU acts that eu-law-lean lists, on 2026-12-11 | 851 point at an act that had ended, 399 of them with no clause that carries the reference to an act in force; 28 undetermined | Not reviewed | Neither checker reads it. `src/README.md` says how to replay it |
+| [`runs/it/`](runs/it/REPORT.md) | A trial run under no annex: the 682 references in Italian state law in force that dvns-law flags, on 2026-12-08 | 670 resolved at another date, 9 resolved, 2 dangling, 1 undetermined | Not reviewed | Neither checker reads it. `src/README.md` says how to replay it |
 
 A program computed every result from the register's identifiers, dates and bytes. The word checks and the result checks are reading, and the report names the models that read. Nothing in a run is proved, and a run claims no level of conformance. Its report says what it shows and what it does not.
 
@@ -130,4 +131,4 @@ Tools:
 
 ## Licence
 
-The text, the schemas and the test vectors are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). See [the licence](LICENSE.txt). The checker is code, under the Apache License 2.0, as [the checker's licence note](checker/LICENSE.md) and the NOTICE say. Each run's data carries its own licence: [the Dutch run's licence note](runs/nl/LICENSE.md) gives CC0 1.0 and lists which file is which, and so does [the EU trial run's](runs/eu/LICENSE.md). The publisher's files in `checker/cache/` are CC0 1.0.
+The text, the schemas and the test vectors are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). See [the licence](LICENSE.txt). The checker is code, under the Apache License 2.0, as [the checker's licence note](checker/LICENSE.md) and the NOTICE say. Each run's data carries its own licence: [the Dutch run's licence note](runs/nl/LICENSE.md) gives CC0 1.0 and lists which file is which, and so does [the EU trial run's](runs/eu/LICENSE.md). [The Italian trial run's](runs/it/LICENSE.md) gives CC BY 4.0, because its sources are under that licence. The publisher's files in `checker/cache/` are CC0 1.0.
