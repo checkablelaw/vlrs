@@ -1,4 +1,4 @@
-"""The standard's columns for one checked reference (packages/steddle/standard, core 0.1.0-beta.1).
+"""The standard's columns for one checked reference (VLRS core 0.1.0-beta.1).
 
 The resolution follows core 6.5 literally, from P, S, C and D, independent of recheck.py's outcome, so the two rules can be compared row by row.
 """

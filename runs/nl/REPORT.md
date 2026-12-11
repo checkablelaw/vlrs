@@ -151,6 +151,6 @@ The first is the standard's own checker, which needs Python 3 and installs `json
 | `formalisation.json` | `formalisation.schema.json` | 1 | 1 |
 | `results/references.jsonl` | `reference.schema.json` | 146 | 146 |
 
-Every fault row carries `standard` 0.1.0-beta.1, checked against the schemas at commit `9b0037f`. Both checkers report: 1104 row(s), 2063 check(s), 0 failure(s).
+Every fault row carries `standard` 0.1.0-beta.1, checked against the schemas of VLRS 0.1.0-beta.1 in this repository's `schema/` folder. Both checkers report: 1104 row(s), 2063 check(s), 0 failure(s).
 
 To check the results themselves from the register, use the program in `src/`. Its README says what it needs and what a check from an empty cache costs.
