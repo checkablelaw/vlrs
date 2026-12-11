@@ -1,0 +1,52 @@
+{
+ "rows": 304,
+ "source_commit": "1891a1c3f0ce0a71ee5aaf1029f02d84462d35bf",
+ "D": "2026-12-11",
+ "K": "2026-12-11",
+ "annex": null,
+ "results": {
+  "dangling": 33,
+  "resolved_at_other_date": 218,
+  "undetermined": 53
+ },
+ "results_by_case": {
+  "dangling / no_act_under_sr": 6,
+  "dangling / not_printed": 27,
+  "resolved_at_other_date / ended_after_source": 172,
+  "resolved_at_other_date / ended_before_source": 37,
+  "resolved_at_other_date / ended_on_source_date": 9,
+  "undetermined / source_before_coverage": 1,
+  "undetermined / target_before_coverage": 52
+ },
+ "by_their_verdict": {
+  "confirmed": {
+   "dangling / no_act_under_sr": 6,
+   "dangling / not_printed": 14,
+   "resolved_at_other_date / ended_after_source": 133,
+   "resolved_at_other_date / ended_before_source": 23,
+   "resolved_at_other_date / ended_on_source_date": 7,
+   "undetermined / source_before_coverage": 1,
+   "undetermined / target_before_coverage": 27
+  },
+  "false_positive": {
+   "dangling / not_printed": 3,
+   "resolved_at_other_date / ended_before_source": 3,
+   "resolved_at_other_date / ended_on_source_date": 1,
+   "undetermined / target_before_coverage": 5
+  },
+  "known": {
+   "dangling / not_printed": 4,
+   "resolved_at_other_date / ended_after_source": 21,
+   "resolved_at_other_date / ended_before_source": 5,
+   "resolved_at_other_date / ended_on_source_date": 1,
+   "undetermined / target_before_coverage": 17
+  },
+  "not_an_error": {
+   "dangling / not_printed": 6,
+   "resolved_at_other_date / ended_after_source": 18,
+   "resolved_at_other_date / ended_before_source": 6,
+   "undetermined / target_before_coverage": 3
+  }
+ },
+ "review": "Not reviewed. A trial run under no annex."
+}

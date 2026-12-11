@@ -1,0 +1,22 @@
+{
+ "rows": 60,
+ "drawn_from": 304,
+ "seed": 20261211,
+ "D": "2026-12-08",
+ "K": "2026-12-11",
+ "annex": null,
+ "results": {
+  "dangling": 6,
+  "resolved_at_other_date": 39,
+  "undetermined": 15
+ },
+ "results_by_case": {
+  "dangling / no_act_under_sr": 1,
+  "dangling / not_printed": 5,
+  "resolved_at_other_date / ended_after_source": 30,
+  "resolved_at_other_date / ended_before_source": 7,
+  "resolved_at_other_date / ended_on_source_date": 2,
+  "undetermined / target_before_coverage": 15
+ },
+ "review": "Not reviewed. A trial run under no annex."
+}
