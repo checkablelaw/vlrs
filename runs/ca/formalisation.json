@@ -1,0 +1,652 @@
+{
+  "jurisdiction": "CA",
+  "scope": [
+    "statutes",
+    "regulations"
+  ],
+  "as_of": "2026-12-11",
+  "as_known_on": "2026-12-11",
+  "sources": [
+    {
+      "name": "lean-canadian-law, federal fault lists",
+      "url": "https://github.com/richardsondx/lean-canadian-law",
+      "commit": "73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3",
+      "file": "results/faults-internal.csv",
+      "sha256": "2fdfa456fc15bc702b59ff974a887e0b17ca8489363018445738ed2b11303eec",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "lean-canadian-law, federal fault lists",
+      "url": "https://github.com/richardsondx/lean-canadian-law",
+      "commit": "73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3",
+      "file": "results/faults-external.csv",
+      "sha256": "97a0193b8cf65099ec561e8c9b40fc700bc7a6d2012671dd9b919774621e5ec2",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Consolidated Acts and regulations of Canada, LIMS XML, with git history",
+      "register": "laws-lois-xml",
+      "url": "https://github.com/justicecanada/laws-lois-xml",
+      "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+      "retrieved": "2026-12-11",
+      "note": "A rendition is one lims:pit-date of a file, read from the latest commit that carries it. Each row names the sha256 of its source file's bytes at the commit above."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (git history lookups)",
+  "results": "results/",
+  "licence": {
+    "code": "Apache-2.0",
+    "data": "CC0-1.0"
+  },
+  "coverage": [
+    {
+      "regulation": "A-0.6 (fr)",
+      "from": "2019-07-11",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "B-8.05",
+      "from": "2019-08-28",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "B-8.05 (fr)",
+      "from": "2019-08-28",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "B-9.859",
+      "from": "2021-01-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "B-9.859 (fr)",
+      "from": "2021-01-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "B-9.8591",
+      "from": "2019-09-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "B-9.8591 (fr)",
+      "from": "2019-09-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "B-9.8595",
+      "from": "2022-06-23",
+      "held": 17,
+      "named": 17
+    },
+    {
+      "regulation": "B-9.8595 (fr)",
+      "from": "2022-06-23",
+      "held": 17,
+      "named": 17
+    },
+    {
+      "regulation": "B-9.8596",
+      "from": "2024-06-20",
+      "held": 14,
+      "named": 14
+    },
+    {
+      "regulation": "B-9.8596 (fr)",
+      "from": "2024-06-20",
+      "held": 14,
+      "named": 14
+    },
+    {
+      "regulation": "C-29",
+      "from": "2019-07-12",
+      "held": 8,
+      "named": 8
+    },
+    {
+      "regulation": "C-3",
+      "from": "2020-10-01",
+      "held": 10,
+      "named": 10
+    },
+    {
+      "regulation": "C-34",
+      "from": "2020-07-01",
+      "held": 8,
+      "named": 8
+    },
+    {
+      "regulation": "C-34 (fr)",
+      "from": "2020-07-01",
+      "held": 8,
+      "named": 8
+    },
+    {
+      "regulation": "C-6.16 (fr)",
+      "from": "2026-05-06",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "C-7.5 (fr)",
+      "from": "2020-02-26",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "C-7.8 (fr)",
+      "from": "2020-02-26",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "C.R.C., c. 870",
+      "from": "2020-09-28",
+      "held": 33,
+      "named": 33
+    },
+    {
+      "regulation": "D-1.5",
+      "from": "2019-06-21",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "D-1.5 (fr)",
+      "from": "2019-06-21",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/2007-115 (fr)",
+      "from": "2020-10-06",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "DORS/2007-128 (fr)",
+      "from": "2018-11-02",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "DORS/2008-178 (fr)",
+      "from": "2016-12-23",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/2009-182 (fr)",
+      "from": "2015-04-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/2009-298 (fr)",
+      "from": "2010-03-24",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/2009-89 (fr)",
+      "from": "2010-07-12",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/2010-99 (fr)",
+      "from": "2010-07-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/2012-139 (fr)",
+      "from": "2015-01-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/2015-121 (fr)",
+      "from": "2015-05-29",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/2018-66 (fr)",
+      "from": "2020-01-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/2019-150 (fr)",
+      "from": "2019-12-15",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/2019-183 (fr)",
+      "from": "2019-08-15",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "DORS/2019-251 (fr)",
+      "from": "2019-10-30",
+      "held": 11,
+      "named": 11
+    },
+    {
+      "regulation": "DORS/2021-148 (fr)",
+      "from": "2021-06-17",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "DORS/2021-247 (fr)",
+      "from": "2021-12-13",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "DORS/2022-140 (fr)",
+      "from": "2022-06-21",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "DORS/2023-138 (fr)",
+      "from": "2023-06-19",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "DORS/2024-132 (fr)",
+      "from": "2024-06-17",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "DORS/2024-26 (fr)",
+      "from": "2024-02-19",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "DORS/2026-135 (fr)",
+      "from": "2026-06-19",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "DORS/86-959 (fr)",
+      "from": "2006-03-22",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "DORS/93-516 (fr)",
+      "from": "2020-12-13",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "DORS/96-433 (fr)",
+      "from": "2021-01-01",
+      "held": 25,
+      "named": 25
+    },
+    {
+      "regulation": "E-0.7",
+      "from": "2018-11-26",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "E-0.7 (fr)",
+      "from": "2018-11-26",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "E-0.9",
+      "from": "2020-09-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "E-0.9 (fr)",
+      "from": "2020-09-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "E-1.6",
+      "from": "2015-01-15",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "E-1.6 (fr)",
+      "from": "2015-01-15",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "F-11.9",
+      "from": "2019-08-28",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "G-11.55",
+      "from": "2020-12-04",
+      "held": 20,
+      "named": 20
+    },
+    {
+      "regulation": "G-11.55 (fr)",
+      "from": "2020-12-04",
+      "held": 20,
+      "named": 20
+    },
+    {
+      "regulation": "H-5.67",
+      "from": "2019-06-21",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "H-5.67 (fr)",
+      "from": "2019-06-21",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "H-6",
+      "from": "2019-07-12",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "H-6 (fr)",
+      "from": "2019-07-12",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "I-9",
+      "from": "2018-11-05",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "I-9 (fr)",
+      "from": "2018-11-05",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "J-0.7",
+      "from": "2019-07-29",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "J-0.7 (fr)",
+      "from": "2019-07-29",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "J-0.8",
+      "from": "2020-02-04",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "J-0.8 (fr)",
+      "from": "2020-02-04",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "N-16.6",
+      "from": "2019-07-12",
+      "held": 7,
+      "named": 7
+    },
+    {
+      "regulation": "P-19.32",
+      "from": "2019-08-15",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "P-33.01",
+      "from": "2019-07-11",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "P-33.01 (fr)",
+      "from": "2019-07-11",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "P-33.3 (fr)",
+      "from": "2019-07-29",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "P-4.2 (fr)",
+      "from": "2018-12-13",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "P-7.01",
+      "from": "2019-06-21",
+      "held": 7,
+      "named": 7
+    },
+    {
+      "regulation": "R-5.4 (fr)",
+      "from": "2007-04-05",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "R-7.36",
+      "from": "2021-06-29",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "SI/2016-34",
+      "from": "2016-10-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2007-115",
+      "from": "2020-10-06",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "SOR/2008-178",
+      "from": "2016-12-23",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2008-218",
+      "from": "2016-12-23",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2009-298",
+      "from": "2010-03-24",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2010-99",
+      "from": "2010-07-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "SOR/2011-17",
+      "from": "2019-01-11",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "SOR/2012-139",
+      "from": "2015-01-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "SOR/2014-275",
+      "from": "2019-03-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "SOR/2014-69",
+      "from": "2021-01-30",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2015-167",
+      "from": "2015-07-01",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "SOR/2016-208",
+      "from": "2016-07-08",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2018-66",
+      "from": "2020-01-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "SOR/2019-113",
+      "from": "2020-05-06",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "SOR/2019-183",
+      "from": "2019-08-15",
+      "held": 5,
+      "named": 5
+    },
+    {
+      "regulation": "SOR/2020-216",
+      "from": "2020-10-06",
+      "held": 8,
+      "named": 8
+    },
+    {
+      "regulation": "SOR/2022-140",
+      "from": "2022-06-21",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "SOR/2022-209",
+      "from": "2022-10-08",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2022-9",
+      "from": "2022-01-31",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/2024-132",
+      "from": "2024-06-17",
+      "held": 6,
+      "named": 6
+    },
+    {
+      "regulation": "SOR/2025-36",
+      "from": "2025-02-26",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "SOR/86-959",
+      "from": "2006-03-22",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "SOR/96-433",
+      "from": "2021-01-01",
+      "held": 25,
+      "named": 25
+    },
+    {
+      "regulation": "T-13 (fr)",
+      "from": "2020-07-01",
+      "held": 3,
+      "named": 3
+    },
+    {
+      "regulation": "TR/2016-34 (fr)",
+      "from": "2016-10-01",
+      "held": 1,
+      "named": 1
+    },
+    {
+      "regulation": "W-12.3",
+      "from": "2019-08-28",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "W-12.3 (fr)",
+      "from": "2019-08-28",
+      "held": 4,
+      "named": 4
+    },
+    {
+      "regulation": "Y-0.2",
+      "from": "2013-06-19",
+      "held": 2,
+      "named": 2
+    },
+    {
+      "regulation": "Y-0.2 (fr)",
+      "from": "2013-06-19",
+      "held": 2,
+      "named": 2
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 20261211,
+  "population": "23011 tagged internal references in section text that his generator resolves to a live section, unique by site and target, in instruments of at most 400 sections",
+  "sound": {
+    "n": 25,
+    "expected": "resolved",
+    "passed": 25,
+    "results": {
+      "resolved": 25
+    }
+  },
+  "seeded": {
+    "n": 25,
+    "expected": "dangling",
+    "mutation": "target number + 'zq'",
+    "passed": 25,
+    "results": {
+      "dangling": 25
+    }
+  }
+}
