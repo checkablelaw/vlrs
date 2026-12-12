@@ -6,6 +6,7 @@ This program made every result in this folder. It's here so anyone can check the
 
 - Python 3, standard library only. The run used 3.15.2.
 - [lean-ch-law](https://github.com/swissspidy/lean-ch-law) at commit `1891a1c3`, unpacked as `sources/lean-ch-law-1891a1c3/` in a work folder. The program reads its `results/faults.csv`.
+- lean-ch-law's `results/faults.csv` at commit `dd69f8a0`, as `sources/lean-ch-law-dd69f8a0/results/faults.csv`. The program reads its `id` column to keep `their_id`.
 - For the pilot only, lean-ch-law at commit `e852623d`, unpacked as `sources/lean-ch-law/`.
 
 ## Check the run

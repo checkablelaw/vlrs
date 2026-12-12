@@ -4,6 +4,7 @@
 
 - The run read commit `1891a1c3f0ce0a71ee5aaf1029f02d84462d35bf`, head of `main` on 11 December 2026, 20:52 UTC by `git ls-remote`. Its tarball came from codeload.github.com with GET only (sha256 `fa4bb93c84870fcc232bd4c0e2042274c25c7fa8064dfec52f39f72d273a8030`), unpacked read-only.
 - The pilot read the earlier head, commit `e852623d667b84da550221ce950f7663da3ec2a5`, fetched the same way at 15:05 UTC (sha256 `ef5094150cdc3d2cf6d64188a9047ae0a4af1c17a70296f814bcd5bd5ee0c95a`).
+- For `their_id` only, the run read `results/faults.csv` at commit `dd69f8a0a01aa869ec7308782bd686bb6fdb2f80` (12 December 2026), from a read-only clone of GitHub's repository (sha256 of the file `2e0dbc4420e44de04f370ae6d53f32c43aacd0b9b29f2a0e780b2827676b4a5a`).
 
 ## What it reports
 
@@ -29,6 +30,8 @@ Its README says an AI assistant did every review, not a lawyer, and gives each r
 ## Extraction into `input.csv`
 
 `src/run.py` keeps the 304 reference rows in the file's order as `ch-lcl-001` to `ch-lcl-304`, with their row number as `their_row`, and their verdict, significance and note. Mechanical.
+
+In `results/`, `their_id` is lean-ch-law's stable id for the finding, by `finding_id` in its `tools/export_results.py` (commit `582bc8a`): the first 12 hex digits of the SHA-256 of `reference`, kind, SR, site and detail, joined by U+001F. It's kept only where `results/faults.csv` at `dd69f8a` lists the id, in 302 rows; rows 045 and 057 have none. Mechanical.
 
 The pilot, in `pilot/`, drew 60 of the same 304 with `random.Random(20261211).sample(range(304), 60)`, sorted, as `ch-lcl-01` to `ch-lcl-60`: 33 `refToInactive` and 27 `danglingRef`; by their verdict, 46 confirmed, 7 known, 5 not an error and 2 false positives.
 

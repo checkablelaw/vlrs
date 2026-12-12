@@ -10,9 +10,13 @@ A unit is printed in a version when its element holds words other than its numbe
 unit is printed as '...' with a footnote. S is the start of the earliest version from which the source unit has its
 words on D without a break, found by binary search. A target's end is found the same way. Both searches assume that a
 unit's text, once changed, doesn't come back, and that a target is printed in one unbroken run of versions.
+
+their_id is lean-ch-law's own id for the finding, by finding_id in its tools/export_results.py (582bc8a). It is kept
+only where lean-ch-law's results/faults.csv at IDS_COMMIT lists it, and is empty otherwise.
 """
 import csv
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -25,6 +29,7 @@ import fedlex as F  # noqa: E402
 
 PILOT_D, FULL_D, K, SEED, N = '2026-12-08', '2026-12-11', '2026-12-11', 20261211, 60
 FULL_COMMIT = '1891a1c3f0ce0a71ee5aaf1029f02d84462d35bf'
+IDS_COMMIT = 'dd69f8a0a01aa869ec7308782bd686bb6fdb2f80'
 D = FULL_D
 HERE = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DEU = 'http://publications.europa.eu/resource/authority/language/DEU'
@@ -464,15 +469,18 @@ def main(pilot):
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
+    ids = set() if pilot else {x['id'] for x in csv.DictReader(
+        open(os.path.join(F.WORK, 'sources', 'lean-ch-law-' + IDS_COMMIT[:8], 'results', 'faults.csv'), encoding='utf-8'))}
     out = []
     for row in rows:
         calls = []
         res = decide(row, calls)
-        out.append({**row, 'D': D, 'K': K, **res, 'basis': 'mechanical', 'language': 'de',
+        theirs = hashlib.sha256('\x1f'.join(('reference', row['kind'], row['sr'], row['site'], row['detail'])).encode('utf-8')).hexdigest()[:12]
+        out.append({**row, **({} if pilot else {'their_id': theirs if theirs in ids else ''}), 'D': D, 'K': K, **res, 'basis': 'mechanical', 'language': 'de',
                     'caveats': 'windows_as_stated_now; not_authentic; publisher_hash_absent' + ('; ' + res['caveat'] if res.get('caveat') else ''),
                     'calls': sorted(set(calls))})
         print(row['id'], res['result'], res.get('case', ''), F.stats, flush=True)
-    cols = ['id', 'their_row', 'kind', 'review', 'sr', 'site', 'detail', 'D', 'K', 'result', 'case', 'source_in_force_from',
+    cols = ['id', 'their_row'] + ([] if pilot else ['their_id']) + ['kind', 'review', 'sr', 'site', 'detail', 'D', 'K', 'result', 'case', 'source_in_force_from',
             'source_entered_into_force', 'target_sr', 'target_act', 'target_act_from', 'target_level', 'target_articles', 'target_path', 'target_last_printed', 'target_ended_on',
             'target_first_version', 'target_checked', 'source_version_on_d', 'source_fingerprint', 'basis', 'language', 'caveats',
             'fedlex_url', 'explanation']
