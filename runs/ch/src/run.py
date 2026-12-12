@@ -311,6 +311,7 @@ def decide(row, calls):
             S = out['source_in_force_from'] = max(dates)
             out['caveat'] = 's_from_notes'
         else:
+            out.pop('source_in_force_from')
             return {**out, 'result': 'undetermined', 'case': 'source_before_coverage',
                     'explanation': f'The source unit has its words in the first version Fedlex holds ({S}), the act entered into force on {entry}, '
                                    'and a note that amends the unit states no date.'}
