@@ -1,0 +1,147 @@
+"""Write vlrs/ for lean-eu-law from lean-eu-law/rows-<mode>.jsonl in the work folder, which date_rows.py writes.
+
+    RECHECK_WORK=$PWD/work python3 -I -B runs/eu/src/to_vlrs.py all <out-folder>
+
+Rows Cellar dates as ended go to results/faults.jsonl as refToInactive; undetermined rows stay there with no result
+and say why in eu_undetermined; rows whose target Cellar states in force on D are no fault and go to
+results/not-faults.csv (core 10.4). Writes the counts to lean-eu-law/counts-<mode>.json in the work folder.
+"""
+import csv
+import datetime
+import hashlib
+import json
+import os
+import sys
+from collections import Counter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from date_rows import HIS, HIS_COMMIT, OUT, SEED  # noqa: E402
+
+D = '2026-12-11'
+STD = '0.1.0-beta.1'
+REPO = 'https://github.com/GustavFredrikson/lean-eu-law'
+ACT_LEVEL = (' Act level: Cellar states dates for whole acts, so S and the end are those of the acts, not of articles.'
+             " Dates from Cellar's metadata; no text of either act was read.")
+
+
+def short(t, n=120):
+    t = ' '.join(t.split())
+    return t if len(t) <= n else t[:n].rstrip() + '...'
+
+
+def unit(par):
+    return f'Article {par}' if par else ''
+
+
+def days(a, b):
+    return (datetime.date.fromisoformat(a) - datetime.date.fromisoformat(b)).days
+
+
+def end_compared(r):
+    """Cellar's end against his repealed_date. Both name the first day the target is out of force."""
+    if not r['target_ended_on']:
+        return 'no_cellar_end'
+    if not r['his_repealed_date']:
+        return 'no_lean_eu_law_date'
+    d = days(r['target_ended_on'], r['his_repealed_date'])
+    return 'same' if d == 0 else 'cellar_one_day_later' if d == 1 else 'cellar_one_day_earlier' if d == -1 else (
+        'cellar_later' if d > 0 else 'cellar_earlier')
+
+
+def s_compared(r):
+    if not r['S']:
+        return 'no_cellar_s'
+    if not r['his_src_valid_from']:
+        return 'no_lean_eu_law_date'
+    return 'same' if r['S'] == r['his_src_valid_from'] else 'cellar_earlier' if r['S'] < r['his_src_valid_from'] else 'cellar_later'
+
+
+def main():
+    mode, out = sys.argv[1], sys.argv[2]
+    rows = [json.loads(l) for l in open(os.path.join(OUT, f'rows-{mode}.jsonl'), encoding='utf-8')]
+    faults, others = [], []
+    for r in rows:
+        row = {'id': r['his_id'], 'family': 'reference', 'kind': 'refToInactive', 'basis': 'mechanical',
+               'citation': f"{short(r['src_title'])} (CELEX {r['src_celex']})" + (f", {unit(r['src_par'])}" if r['src_par'] else ''),
+               'official_url': f"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:{r['src_celex']}",
+               'words': r['words'],
+               'target_citation': f"{short(r['dst_title'])} (CELEX {r['dst_celex']})" + (f", {unit(r['dst_par'])}" if r['dst_par'] else ''),
+               'explanation': r['explanation'] + ACT_LEVEL,
+               'lean_decl': r['lean_module'], 'as_of': D, 'as_known_on': D, 'register': 'cellar', 'jurisdiction': 'eu',
+               'source_regulation': r['src_celex']}
+        if r['src_par']:
+            row['source_unit'] = unit(r['src_par'])
+        if r['S'] and r['case'] != 'source_date_unknown':
+            row['source_in_force_from'] = r['S']
+        if r['dst_celex']:
+            row['target_regulation'] = r['dst_celex']
+        else:
+            row['explanation'] = (f"lean-eu-law's row names no CELEX for the target ({r['dst_act']}), so Cellar was not asked."
+                                  + ACT_LEVEL)
+        if r['dst_par']:
+            row['target_unit'] = unit(r['dst_par'])
+        if r['result'] == 'resolved_at_other_date':
+            row |= {'resolution': 'resolved_at_other_date', 'resolution_case': r['case'], 'target_ended_on': r['target_ended_on']}
+        elif r['result'] == 'undetermined':
+            row['eu_undetermined'] = r['case']
+        if r['cellar_dst_repealed_by']:
+            row |= {'broken_by': r['cellar_dst_repealed_by'], 'broken_by_basis': 'stated'}
+        row |= {'asserted': 'program', 'caveats': [{'kind': 'windows_as_stated_now', 'manifest_read_on': D}], 'standard': STD,
+                'lean_eu_law_commit': HIS_COMMIT, 'lean_eu_law_file': 'results/faults.jsonl', 'lean_eu_law_line': r['his_line'],
+                'lean_eu_law_context': r['context'], 'lean_eu_law_repealed_date': r['his_repealed_date'],
+                'lean_eu_law_src_valid_from': r['his_src_valid_from'],
+                'end_compared': end_compared(r), 'source_day_compared': s_compared(r)}
+        (others if r['result'] == 'resolved' else faults).append(row)
+
+    for d in ('results', 'controls'):
+        os.makedirs(os.path.join(out, d), exist_ok=True)
+    with open(os.path.join(out, 'results', 'faults.jsonl'), 'w', encoding='utf-8') as f:
+        for row in faults:
+            f.write(json.dumps(row, ensure_ascii=False) + '\n')
+    cols = ['id', 'basis', 'citation', 'official_url', 'words', 'target_citation', 'explanation', 'lean_decl', 'as_of',
+            'as_known_on', 'register', 'jurisdiction', 'source_regulation', 'source_unit', 'source_in_force_from',
+            'target_regulation', 'target_unit', 'broken_by', 'asserted', 'caveats', 'standard', 'lean_eu_law_commit',
+            'lean_eu_law_file', 'lean_eu_law_line', 'lean_eu_law_context', 'lean_eu_law_repealed_date', 'lean_eu_law_src_valid_from']
+    with open(os.path.join(out, 'results', 'not-faults.csv'), 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore', lineterminator='\n')
+        w.writeheader()
+        for row in others:
+            w.writerow({k: json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v for k, v in row.items()})
+    open(os.path.join(out, 'results', 'references.jsonl'), 'w').close()
+    open(os.path.join(out, 'controls', 'seeded.jsonl'), 'w').close()
+
+    src = os.path.join(HIS, 'results', 'faults.jsonl')
+    form = {
+        'jurisdiction': 'EU', 'scope': ['regulations', 'directives', 'decisions'], 'as_of': D, 'as_known_on': D,
+        'sources': [
+            {'name': 'lean-eu-law, proved faults', 'url': REPO, 'commit': HIS_COMMIT, 'file': 'results/faults.jsonl',
+             'sha256': hashlib.sha256(open(src, 'rb').read()).hexdigest(), 'retrieved': D},
+            {'name': 'Cellar, the Publications Office of the European Union, SPARQL endpoint', 'register': 'cellar',
+             'url': 'https://publications.europa.eu/webapi/rdf/sparql', 'retrieved': D,
+             'note': 'Act metadata only: entry into force, end of validity, in-force flag, repealed by. No text was read to date a row.'}],
+        'levels': ['references'], 'prover': 'none (Cellar metadata lookups)', 'results': 'results/',
+        'licence': {'data': 'CC0-1.0'}}
+    with open(os.path.join(out, 'formalisation.json'), 'w', encoding='utf-8') as f:
+        json.dump(form, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+
+    allr = faults + others
+    c = {'rows': len(rows), 'faults_file': len(faults), 'not_faults': len(others), 'seed': SEED,
+         'by_result': dict(Counter(r.get('resolution_case') or ('undetermined:' + r['eu_undetermined'] if 'eu_undetermined' in r
+                                    else 'in_force_on_D') for r in allr).most_common()),
+         'by_context': {k: dict(Counter(r.get('resolution_case') or r.get('eu_undetermined') or 'in_force_on_D'
+                                        for r in allr if r['lean_eu_law_context'] == k).most_common()) for k in ('live', 'redirected')},
+         'end_compared': dict(Counter(r['end_compared'] for r in allr).most_common()),
+         'source_day_compared': dict(Counter(r['source_day_compared'] for r in allr).most_common()),
+         'source_placeholder_1001': sum(1 for r in rows if '1001-01-01' in r['cellar_src_entry_into_force']),
+         'pairs': len({(r['src_celex'], r['dst_celex']) for r in rows}),
+         'acts': len({r['src_celex'] for r in rows} | {r['dst_celex'] for r in rows})}
+    with open(os.path.join(OUT, f'counts-{mode}.json'), 'w', encoding='utf-8') as f:
+        json.dump(c, f, indent=1)
+        f.write('\n')
+    print(json.dumps(c, indent=1))
+
+
+if __name__ == '__main__':
+    main()
