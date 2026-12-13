@@ -94,7 +94,10 @@ class RunFolder(unittest.TestCase):
     def test_a_row_that_breaks_a_rule_fails_from_beta_2_on(self):
         self.name_version('0.1.0-beta.2')
         code, out = checker(self.run)
-        self.assertEqual(code, 0)
+        self.assertEqual(code, 1)
+        self.assertEqual(out.count('FAIL'), 2)
+        for line in (127, 130):
+            self.assertIn(f'FAIL results/faults.jsonl line {line} meets the rules of 10.5\n    rule 5: target_ended_on 2002-04-01 is coverage_from, without ended_on_coverage_start\n', out)
         self.assertIn('ok   results/faults.jsonl line 1 meets the rules of 10.5\n', out)
         self.assertIn('ok   results/references.jsonl line 1 meets the rules of 10.5\n', out)
         self.assertIn('ok   every id once in the three files, rule 6 of 10.5\n', out)

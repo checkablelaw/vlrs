@@ -1,0 +1,87 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "end-on-the-coverage-start-stated",
+    "description": "Row ca-lcl-t018 of the Canadian run, seeded with the caveat ended_on_coverage_start. It breaks no rule.",
+    "register": "justice-laws",
+    "jurisdiction": "ca",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row ca-lcl-t018 of checkablelaw/vlrs at e574f66, runs/ca/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "ca-lcl-t018",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Economic Action Plan 2013 Act, No. 2 (E-0.7), section 364*(2)",
+                "official_url": "https://laws-lois.justice.gc.ca/eng/acts/E-0.7/section-364.html",
+                "words": "340",
+                "target_citation": "Economic Action Plan 2013 Act, No. 2 (E-0.7), section 340",
+                "explanation": "none of the 4 held renditions of E-0.7, pit-dates from 2018-11-26 prints section 340; the earliest, 2018-11-26@1fb8069ccea3, keeps the placeholder '[Repealed before coming into force, 2018, c. 24, s. 33]' with in-force day 2018-11-26",
+                "lean_decl": "",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "laws-lois-xml",
+                "jurisdiction": "ca",
+                "source_regulation": "E-0.7",
+                "source_rendition": "2026-05-20@069b3064b126",
+                "source_unit": "section 364*(2)",
+                "source_fingerprint": "sha256:9624d19a8563b2e425d93f92839d62752ad4aa7bd29639bf786644c16d82ba9c",
+                "source_span_start": 108276,
+                "source_span_end": 109746,
+                "reference_span_start": 109273,
+                "reference_span_end": 109305,
+                "source_in_force_from": "2018-11-26",
+                "target_regulation": "E-0.7",
+                "target_unit": "section 340",
+                "target_ended_on": "2018-11-26",
+                "coverage_from": "2018-11-26",
+                "target_marker_rendition": "2018-11-26@1fb8069ccea3",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_coverage",
+                "broken_by": [
+                    "2018, c. 24, s. 33"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "tag_number_in_words": true,
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "unsettled: no Annex CA, see ANNEX-QUESTIONS.md question 6"
+                        ]
+                    },
+                    {
+                        "kind": "no_shown_window",
+                        "rendition": "2026-05-20@069b3064b126"
+                    },
+                    {
+                        "kind": "ended_on_coverage_start",
+                        "coverage_from": "2018-11-26"
+                    }
+                ],
+                "standard": "0.1.0-beta.2",
+                "list": "placeholder",
+                "his_kind": "refToTombstone",
+                "his_commit": "73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3",
+                "his_file": "(counted in results/counts.json, listed nowhere; recovered by src/reproduce.py)",
+                "his_line": null,
+                "his_row": {
+                    "group": "en-acts",
+                    "chapter": "E-0.7",
+                    "site": "body:364",
+                    "target": "340",
+                    "context": "text"
+                },
+                "xml_commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+                "source_file": "eng/acts/E-0.7.xml",
+                "pattern": "none",
+                "repealed_before_commencement": true,
+                "marker_text": "[Repealed before coming into force, 2018, c. 24, s. 33]",
+                "printed": []
+            }
+        ],
+        "fails": []
+    }
+}

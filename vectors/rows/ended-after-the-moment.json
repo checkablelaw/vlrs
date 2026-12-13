@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
     "name": "ended-after-the-moment",
-    "description": "Row nl-ldl-0005 of the Dutch run, seeded with D moved to 1 January 2024. Its target_ended_on, 1 July 2024, then lies after D, so the target was still printed on D. It breaks rule 2.",
+    "description": "Row nl-ldl-0005 of the Dutch run, seeded with D and K moved to 1 January 2024. Its target_ended_on, 1 July 2024, then lies after D, so the target was still printed on D. It breaks rule 2.",
     "register": "bwb",
     "jurisdiction": "nl",
     "taken_on": "2026-12-13",
@@ -68,7 +68,7 @@
                         ]
                     }
                 ],
-                "standard": "0.1.0-beta.1",
+                "standard": "0.1.0-beta.2",
                 "tag_number_in_words": true,
                 "outcome": "resolved_at_other_date",
                 "rule_agrees": "true",

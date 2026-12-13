@@ -1,0 +1,56 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "placeholder-as-the-source-date",
+    "description": "Row eu-ell-0233 of eu-law-lean as published: S is 1002-02-02, a placeholder the register states for Commission Decision 80/34/EEC of 30 November 1979, and the row calls the reference ended_after_source with an end on 1 April 1975. It breaks rule 7.",
+    "register": "cellar",
+    "jurisdiction": "eu",
+    "taken_on": "2026-12-13",
+    "taken_from": "github.com/mischasigtermans/eu-law-lean at 884abd7e, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "eu-ell-0233",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "80/34/EEC: Commission Decision of 30 November 1979 on the implementation of the reform of agricultural structures in the Federal Republic of Germany in 1979... (CELEX 31980D0034)",
+                "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31980D0034",
+                "target_citation": "Commission Decision of 13 March 1974 pursuant to Article 18 of Directive No 72/159/EEC on provisions notified by the Federal Republic of Germany for the impl... (CELEX 31974D0185)",
+                "explanation": "The register states an end of validity of 1975-03-31; every one gives ended_after_source. Ended 1975-04-01 by the latest; S is 1002-02-02. Act level: Cellar states dates for whole acts, so S and the end are those of the acts, not of units. Read from Cellar metadata; no text of either act was read for the date.",
+                "lean_decl": "EuLaw.CrossRef.Data.All.citations",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "cellar",
+                "jurisdiction": "eu",
+                "source_regulation": "31980D0034",
+                "target_regulation": "31974D0185",
+                "source_in_force_from": "1002-02-02",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "1975-04-01",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "eu_law_lean_list": "all",
+                "eu_law_lean_commit": "6b4056de8b00c777ab439d3a541aa9b366b6614a",
+                "eu_law_lean_file": "EuLawLean/CrossRef/Data/All.lean",
+                "eu_law_lean_line": 4450,
+                "eu_law_lean_status": "noSuccessor",
+                "eu_law_lean_stratum": "operative_candidate",
+                "recheck_commit": "1a04dd41b1b63a928e2643bde9588a707b856429",
+                "carried_over": "unread",
+                "carried_over_basis": "mechanical",
+                "chain": "31974D0185 (unread)",
+                "spent_amendment": false
+            }
+        ],
+        "fails": [
+            7
+        ]
+    }
+}

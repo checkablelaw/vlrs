@@ -348,7 +348,7 @@
                         ]
                     }
                 ],
-                "standard": "0.1.0-beta.1",
+                "standard": "0.1.0-beta.2",
                 "tag_number_in_words": true,
                 "outcome": "removed_before_source",
                 "rule_agrees": "true",

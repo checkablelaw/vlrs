@@ -1,0 +1,62 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "source-date-before-the-act",
+    "description": "Row eu-ell-0054 of eu-law-lean, seeded with the day the register states for Regulation (EU) 2022/2065, 19 October 2022, as source_regulation_dated. Its S, 17 February 2022, is the earliest entry into force the register lists, which is before the regulation was made. The row carries no retroactive_commencement and states no words' day. It breaks rule 8.",
+    "register": "cellar",
+    "jurisdiction": "eu",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row eu-ell-0054 of github.com/mischasigtermans/eu-law-lean at 884abd7e, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "eu-ell-0054",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 200... (CELEX 32022R2065)",
+                "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+                "target_citation": "Directive 2001/95/EC of the European Parliament and of the Council of 3 December 2001 on general product safety (Text with EEA relevance) (CELEX 32001L0095)",
+                "explanation": "The register states an end of validity of 2024-12-12; every one gives ended_after_source. Ended 2024-12-13 by the latest; S is 2022-02-17. Act level: Cellar states dates for whole acts, so S and the end are those of the acts, not of units. Read from Cellar metadata; no text of either act was read for the date.",
+                "lean_decl": "EuLaw.CrossRef.Data.Digital.citations",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "cellar",
+                "jurisdiction": "eu",
+                "source_regulation": "32022R2065",
+                "target_regulation": "32001L0095",
+                "source_in_force_from": "2022-02-17",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2024-12-13",
+                "broken_by": [
+                    "32023R0988"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.2",
+                "eu_law_lean_list": "digital",
+                "eu_law_lean_commit": "6b4056de8b00c777ab439d3a541aa9b366b6614a",
+                "eu_law_lean_file": "EuLawLean/CrossRef/Data/Digital.lean",
+                "eu_law_lean_line": 807,
+                "eu_law_lean_status": "covered",
+                "recheck_commit": "1a04dd41b1b63a928e2643bde9588a707b856429",
+                "carried_over": "yes",
+                "carried_over_by": "32023R0988",
+                "carried_over_article": "Article 50",
+                "carried_over_basis": "mechanical",
+                "chain": "32001L0095 (yes) to 32023R0988 ; 32023R0988 in force on D",
+                "spent_amendment": false,
+                "source_regulation_dated": "2022-10-19"
+            }
+        ],
+        "fails": [
+            8
+        ]
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "dated-case-without-an-end",
+    "description": "Row 7217829a487a of lean-swedish-law as published at commit 39390a7: ended_after_source with no target_ended_on. The register names the act that ended the target but not the day. It breaks rule 2.",
+    "register": "rkrattsbaser",
+    "jurisdiction": "se",
+    "taken_on": "2026-12-13",
+    "taken_from": "github.com/GustavFredrikson/lean-swedish-law at 39390a7, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "7217829a487a",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Lag (1995:831) om transplantation m.m., 15 §",
+                "official_url": "https://rkrattsbaser.gov.se/sfst?bet=1995:831",
+                "words": "8 kap. 6 och 7 §§ lagen (2006:351)",
+                "target_citation": "Lag (2006:351) om genetisk integritet m.m., 8 kap. 7 §",
+                "explanation": "SFS 2024:849 repealed the target; SFSR gives no date, but SFS 2024:849 was issued in 2024, after S (2006-07-01). Dates come from the register: SFSR, the amendment register, and the repeal notes in the text as in force when read (SFST), at rkrattsbaser.gov.se. No text as it stood on S or on the end was read.",
+                "lean_decl": "SweLaw.F.F3",
+                "as_of": "2026-10-28",
+                "as_known_on": "2026-12-11",
+                "register": "rkrattsbaser",
+                "jurisdiction": "se",
+                "source_regulation": "SFS 1995:831",
+                "source_unit": "15 §",
+                "target_regulation": "SFS 2006:351",
+                "target_unit": "8 kap. 7 §",
+                "source_in_force_from": "2006-07-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "broken_by": [
+                    "SFS 2024:849"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "dates_from": "register",
+                "s_from": "marker_and_register",
+                "end_from": "",
+                "lean_swedish_law_commit": "35a4cefb3d9858358a713fc997a5a4baa41755c8",
+                "lean_swedish_law_line": 396,
+                "lean_swedish_law_result": "inactive",
+                "lean_swedish_law_basis": "proved",
+                "register_reads": [
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=1995:831",
+                        "sha256": "sha256:a119c3792c33b465b16fc4f84d34277a0d80bea063199efa5b438e9ca976625e",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=1995:831",
+                        "sha256": "sha256:3b07cfe8a706f4175a88e000d16b2cb233d50c6d8241f1d92edd6babc51f49f0",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=2006:351",
+                        "sha256": "sha256:a8e19f46ca9c762d28f0687edce1972d2edd90a7d660634c50c4c6f31dea68ca",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=2006:351",
+                        "sha256": "sha256:15b605a0bf0bc52bc533a8ede46157e2a7aac49dc3064c80467ea4f1261d12b3",
+                        "read": "2026-12-11"
+                    }
+                ]
+            }
+        ],
+        "fails": [
+            2
+        ]
+    }
+}

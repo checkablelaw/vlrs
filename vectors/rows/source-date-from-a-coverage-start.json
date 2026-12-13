@@ -46,7 +46,7 @@
                         "kind": "source_date_from_rendition"
                     }
                 ],
-                "standard": "0.1.0-beta.1",
+                "standard": "0.1.0-beta.2",
                 "ch_case": "source_before_coverage",
                 "source_version_on_d": "2026-10-01",
                 "their_kind": "refToInactive",

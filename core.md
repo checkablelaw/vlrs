@@ -160,9 +160,11 @@ A resolution at a moment uses these dates, each read from the register:
 
 - **D**, the moment's `as_of`, and **K**, its `as_known_on`;
 - **S**, the source date: the first day of the in-force window the register states for the source unit's text in the rendition the moment resolves to. Where the register states no such day for the unit, S is the first day of that rendition's in-force window, and the resolution carries `source_date_from_rendition`. Where that rendition is also the earliest the implementation holds of the source regulation, its first day marks where the holdings start and says nothing about the text, so the resolution states no S and the source's coverage start as `source_coverage_from`;
-- **W**, the words' day, which a resolution may state: the first day from which the source unit holds the words that make the reference, without a break up to D. W is on or before S. Where W is before S, an older text of the unit already made the same reference;
+- **W**, the words' day, which a resolution may state: the first day from which the source unit holds the words that make the reference, without a break up to D. W is on or before S, unless S is before the source regulation was issued: the words exist only from the day of issue, so W is then on or after that day. Where W is before S, an older text of the unit already made the same reference;
 - **C**, the start of coverage of the target regulation (6.4);
 - **P**, the target's printed days: the union of the in-force windows of the held renditions, shown on K, that print the target unit. A window may start after D where the manifest names such a rendition. A text the register shows as future but its manifest does not name is no rendition, and never counts towards P; the annex says how its register shows one, and 7.2 gives its caveat.
+
+S is the day the register states the text came into force, even where that day is before the source regulation was issued; such a resolution carries `retroactive_commencement` with both days, and states W. S is never a day the register lists without calling it the day the text came into force, such as a day from which an act applies, or a placeholder.
 
 A rendition **prints** a unit when it holds the unit's text. A rendition that keeps only a marker that the unit has ended, or a heading with no text, does not print it. A marker is still the register's statement that the unit existed and ended, with the day and often the act, and 6.5 uses it. Registers mark an ended unit in different ways, and some drop it without a marker; the annex says how its register does both.
 
@@ -242,6 +244,7 @@ The list is closed. A caveat outside it is no caveat under this standard; an imp
 | `no_shown_window` | The register states no shown window for the rendition, so it matches any `as_known_on` (4.4) | `rendition` |
 | `windows_as_stated_now` | The windows are the register's current statement; an earlier statement cannot be read back (4.4) | `manifest_read_on` |
 | `retroactive` | The rendition applied from a day before the register first showed it | `in_force_from`, `shown_from` |
+| `retroactive_commencement` | The register states S before the day the source regulation was issued (6.3) | `in_force_from`, `issued_on` |
 | `knowledge_revised` | The register has since shown another text for `as_of`; the answer is what it showed on `as_known_on` | `shown_until` |
 | `publisher_hash_absent` | The register states no hash of its own for the document | |
 | `publisher_hash_differs` | The register's own hash does not match the document; the fingerprint still names the bytes (5.4) | `algorithm` |
@@ -252,6 +255,7 @@ The list is closed. A caveat outside it is no caveat under this standard; an imp
 | `found_in_words` | The reference was found in the source's words, not stated by the register (6.2) | `by` |
 | `source_date_from_rendition` | The register states no day for the source unit's text; S is the rendition's first day (6.3) | |
 | `source_before_coverage` | S is before the start of coverage of the target (6.5) | `coverage_from` |
+| `ended_on_coverage_start` | The end is C, the first day of the earliest held rendition, so the target may have ended on any day before it (10.5, rule 5) | `coverage_from` |
 | `renditions_unread` | Renditions the manifest names were not read, so a history may miss a text (6.4) | `renditions` |
 | `act_inferred` | The act named as ending the target is a candidate, not stated by the register (6.6) | `acts` |
 | `printed_in_future_text` | The register shows a text it marks as future, from a day after D, that prints the target. The manifest does not name it, so it is no rendition and no part of P, and the publisher may still change it before that day (6.3) | `from`, `url` |
@@ -291,7 +295,7 @@ A project claims one level, for one register, at one version of VLRS. Each level
 
 A project states its level in `formalisation.json` (10.1) with the version of VLRS and the day of the check, and publishes who ran the check. Nobody certifies a level; the check is public and anyone may run it again.
 
-A check runs against one version of VLRS: the version a folder names. That is the version in `formalisation.json`'s `conformance`, or, where it names none, the first version a row names. A version that is neither released (13) nor the current draft is passed over, and where none is left the check runs against the current draft. The check uses that version's schemas and rules, so a folder made under a released version keeps passing it after a later version comes out. The schemas accept any version's number in `standard`, in `formalisation.json`'s `conformance`, in a fault row and in a vector, so they don't tell which version a file was made under. The check reads that number in every file and reports, as a line of its own, each one that names another version than the one it checks against. That line fails the check, even where every schema passes.
+A check runs against one version of VLRS: the version a folder names. That is the version in `formalisation.json`'s `conformance`, or, where it names none, the first version a row names. A version that is neither released (13) nor the current draft is passed over, and where none is left the check runs against the current draft. The check uses that version's schemas, and its rules where it has them, so a folder made under a released version keeps passing it after a later version comes out. The schemas accept any version's number in `standard`, in `formalisation.json`'s `conformance`, in a fault row and in a vector, so they don't tell which version a file was made under. The check reads that number in every file and reports, as a line of its own, each one that names another version than the one it checks against. That line fails the check, even where every schema passes.
 
 From 0.1.0-beta.2 on, the check also tests every row against the rules of 10.5, each on a line of its own. A row that breaks one fails the check, even where every schema passes.
 
@@ -326,6 +330,7 @@ A row of `results/faults.csv` and `results/faults.jsonl` may add these columns. 
 | `source_in_force_from` | S (6.3) |
 | `source_coverage_from` | The first day of the earliest held rendition of the source regulation (6.3) |
 | `words_in_source_from`, `resolution_case_at_words` | W, and the case on W (6.3, 6.5) |
+| `source_regulation_dated`, `target_regulation_dated` | The day the register states each regulation was issued |
 | `target_regulation`, `target_unit` | The target as the reference names it |
 | `target_last_rendition`, `target_ended_on` | The last rendition that printed the target, and the day after its window ends, or the day a marker gives (6.5) |
 | `target_marker_rendition` | The earliest held rendition that carries a marker that the target ended (6.5) |
@@ -337,6 +342,7 @@ A row of `results/faults.csv` and `results/faults.jsonl` may add these columns. 
 | `asserted` | Who states the reference (6.2) |
 | `tag_number_in_words` | The `number_in_words` of the reference's `tag_check`, where a program ran it (6.2) |
 | `caveats` | Every caveat of section 7 that applies, as a list |
+| `reads` | Each page of the register the result rests on, with the day it was read |
 | `standard` | The version of this standard the row was produced under |
 
 `schema/fault-row.schema.json` defines them.
@@ -361,13 +367,19 @@ The case of a resolution at another date stands in `resolution_case`, so the fiv
 Every row of `results/faults.jsonl`, `controls/seeded.jsonl` and `results/references.jsonl` meets the rules below. Each compares values the row states, so a program checks it from the rows alone. A rule whose values a row doesn't state doesn't apply to it. In a reference, the values are its resolution's members: S is `source_in_force_from`, W is `words_in_source_from`, the case on W is `case_at_words` and the held window is `held`. Its caveats are those of its resolution and its source.
 
 1. **The source is the citing text.** The source rendition is a rendition of the source regulation, and `source_fingerprint` names its bytes (5.1). Where `source_rendition` and `official_url` are both addresses in the form of the European Legislation Identifier (ELI), they name the same work: the segments after `/eli/`, up to the first segment after the third that is eight digits or two lowercase letters.
-2. **The case follows from S and the end.** With `ended_after_source`, `target_ended_on` is after S; with `ended_on_source_date`, it equals S; with `ended_before_source`, it is before S (6.5). The case on W meets the same test with W. In a resolution at another date, `target_ended_on` is on or before D.
-3. **The held window follows from S and the end.** Where a row with `ended_after_source` states a held window, `held_from` is S, and `held_until` is on or after S and before `target_ended_on` (6.5). A dangling row, and a row with `ended_on_source_date`, `ended_before_source` or `ended_before_coverage`, states no held window.
-4. **S and W are not after D.** S is on or before D, unless the row carries `not_commenced` (7.2). W is on or before S (6.3).
-5. **No S from a coverage start.** A row that carries `source_date_from_rendition` and states `source_coverage_from` has an S other than that day (6.3).
+2. **The case follows from S and the end.** A row whose case on S, or on W, is `ended_after_source`, `ended_on_source_date` or `ended_before_source` states `target_ended_on`. With `ended_after_source`, it is after S; with `ended_on_source_date`, it equals S; with `ended_before_source`, it is before S (6.5). The case on W meets the same test with W. In a resolution at another date, `target_ended_on` is on or before D.
+3. **The held window follows from S and the end.** In a row with `ended_after_source`, `held_from` is S, and `held_until` is on or after S and before `target_ended_on` (6.5). A dangling row, and a row with `ended_on_source_date`, `ended_before_source` or `ended_before_coverage`, states no held window.
+4. **S and W are not after D, and W is not after S unless the text commenced before it was issued.** S is on or before D, unless the row carries `not_commenced` (7.2). W is on or before D. W is on or before S, unless the row carries `retroactive_commencement` for S with an `issued_on` after S: then W is on or after that `issued_on` (6.3).
+5. **No date from a coverage start.** A row that carries `source_date_from_rendition` and states `source_coverage_from` has an S other than that day (6.3). A row with `ended_before_coverage` whose `target_ended_on` is `coverage_from` carries `ended_on_coverage_start` (7.2).
 6. **One row, one id.** No two rows of a folder's three files share an `id`.
+7. **No placeholder for a day.** No date column of 10.2, and no `as_of`, that a row states holds a day before 1 January 1200. A register may write a placeholder such as 1001-01-01 where it has no day; the annex names the register's placeholders and its earliest real day.
+8. **Nothing starts before its act.** Where S is before `source_regulation_dated`, the row carries `retroactive_commencement` with S as `in_force_from` and that day as `issued_on`, and states W (6.3). W is not before `source_regulation_dated`. A row has no case `ended_after_source`, `ended_on_source_date` or `ended_before_source` on S where S is before `target_regulation_dated`, and none on W where W is: a reference can't have stood before the act it cites existed.
+9. **One end for each target.** Among the rows of a folder's results files resolved at another date, rows that name the same target, at the same D and K, state the same `target_ended_on`. Rows name the same target when they state the same `target_regulation` and the same `target_unit`, or, where neither row states a unit, the same `target_citation`.
+10. **No read after K without `windows_as_stated_now`.** Where a row carries `windows_as_stated_now`, its `manifest_read_on` is on or after K. A page in `reads` read after K needs `windows_as_stated_now` with a `manifest_read_on` on or after that day (4.4).
 
-A check of rule 1 sees only the addresses. The citation check of 5.4 shows that `source_fingerprint` names the source's bytes.
+A check of rule 1 sees only the addresses. The citation check of 5.4 shows that `source_fingerprint` names the bytes at `source_rendition`. That those bytes are the source unit rests on its step 4, which is reading.
+
+Rules 7 and 8 are what the core can state for every register. Which days a register writes as placeholders, its earliest real day, and which of the days it lists are the day a text came into force are for the annex.
 
 ## 11. The open format
 

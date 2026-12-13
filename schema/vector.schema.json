@@ -57,7 +57,7 @@
                 },
                 "reference": {"$ref": "reference.schema.json", "required": ["resolution"]},
                 "rows": {"description": "Rows in the columns of a fault row (10.2), as published or seeded (11.2).", "type": "array", "minItems": 1, "items": {"$ref": "fault-row.schema.json"}},
-                "fails": {"description": "The rules of 10.5 the rows break, by number, in order; empty where they break none.", "type": "array", "uniqueItems": true, "items": {"enum": [1, 2, 3, 4, 5, 6]}}
+                "fails": {"description": "The rules of 10.5 the rows break, by number, in order; empty where they break none.", "type": "array", "uniqueItems": true, "items": {"enum": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}}
             },
             "dependentRequired": {"rows": ["fails"], "fails": ["rows"]},
             "if": {"required": ["rows"]},

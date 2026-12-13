@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
     "name": "rendition-of-the-citing-act",
-    "description": "The same 28 references as lean-ch-law published them at commit e356e83, after the fix: each source rendition is a file of the act the row cites. They break no rule.",
+    "description": "The same 28 references as lean-ch-law published them at commit e356e83, after the fix: each source rendition is a file of the source act. They break no rule.",
     "register": "fedlex",
     "jurisdiction": "ch",
     "taken_on": "2026-12-13",

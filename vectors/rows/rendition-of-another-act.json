@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
     "name": "rendition-of-another-act",
-    "description": "The 28 rows lean-ch-law published at commit d28884e whose source rendition is a file of another act than the one the row cites: the ELI work in source_rendition differs from the one in official_url. The rows took the rendition from the cited act. They break rule 1.",
+    "description": "The 28 rows lean-ch-law published at commit d28884e whose source rendition is a file of the target act, not of the source act: the ELI work in source_rendition differs from the one in official_url. They break rule 1.",
     "register": "fedlex",
     "jurisdiction": "ch",
     "taken_on": "2026-12-13",

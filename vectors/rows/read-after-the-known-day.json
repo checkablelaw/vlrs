@@ -1,0 +1,80 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "read-after-the-known-day",
+    "description": "Row c3be39288ed7 of lean-swedish-law at commit 39390a7, with its register_reads in the form of reads. It gives as_known_on 2026-12-11 and a windows_as_stated_now caveat of 2026-12-11, while it read a page on 2026-12-12. It breaks rule 10.",
+    "register": "rkrattsbaser",
+    "jurisdiction": "se",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row c3be39288ed7 of github.com/GustavFredrikson/lean-swedish-law at 39390a7, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "c3be39288ed7",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Lag (1981:775) om införande av utsökningsbalken, 25 §",
+                "official_url": "https://rkrattsbaser.gov.se/sfst?bet=1981:775",
+                "words": "16 § lagen (1984:650)",
+                "target_citation": "Lag (1984:650) om införande av lagen (1984:649) om företagshypotek",
+                "explanation": "The target ended on 2004-01-01 (act_register); S is 2001-12-01. Dates come from the register: SFSR, the amendment register, and the repeal notes in the text as in force when read (SFST), at rkrattsbaser.gov.se. No text as it stood on S or on the end was read.",
+                "lean_decl": "SweLaw.F.F1",
+                "as_of": "2026-10-28",
+                "as_known_on": "2026-12-11",
+                "register": "rkrattsbaser",
+                "jurisdiction": "se",
+                "source_regulation": "SFS 1981:775",
+                "source_unit": "25 §",
+                "target_regulation": "SFS 1984:650",
+                "source_in_force_from": "2001-12-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2004-01-01",
+                "broken_by": [
+                    "SFS 2003:528"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.2",
+                "dates_from": "register",
+                "s_from": "marker_and_register",
+                "end_from": "act_register",
+                "lean_swedish_law_commit": "35a4cefb3d9858358a713fc997a5a4baa41755c8",
+                "lean_swedish_law_line": 186,
+                "lean_swedish_law_result": "actInactive",
+                "lean_swedish_law_basis": "proved",
+                "reads": [
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=1981:775",
+                        "read": "2026-12-11",
+                        "fingerprint": "sha256:1a3546b820978256f8d9245305b11286bf4ec4cc5068777b133d147f2572618d"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=1981:775",
+                        "read": "2026-12-11",
+                        "fingerprint": "sha256:293614d16ccba6b4d03674196b2644f2019b8df5e1bbd4e41f7288c39ff231cf"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=1984:650",
+                        "read": "2026-12-12",
+                        "fingerprint": "sha256:6f5e5a014c45c0c03303e91a8303c31b75d88a32b379c2e265ebdef4c79204fd"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=1984:650",
+                        "read": "2026-12-12",
+                        "fingerprint": "sha256:23e51937e9e56125a7c7c37ea392be43edbf501adfbb468c2519bc20758d9dae"
+                    }
+                ]
+            }
+        ],
+        "fails": [
+            10
+        ]
+    }
+}

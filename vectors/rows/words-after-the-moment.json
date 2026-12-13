@@ -1,0 +1,148 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "words-after-the-moment",
+    "description": "Row nl-ldl-0001 of the Dutch run, a dangling reference, seeded with no S and a words' day of 1 January 2027, after D, 9 December 2026. W is never after D. It breaks rule 4.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row nl-ldl-0001 of checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0001",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "Invoeringswet Wetboek van Strafrecht (BWBR0001855), artikel 3",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001855&artikel=3&g=2026-12-09",
+                "words": "artt. 434",
+                "target_citation": "Wetboek van Strafrecht (BWBR0001854), artikel 434",
+                "explanation": "no rendition of BWBR0001854 the register holds prints artikel 434 (126 renditions, from 2002-04-01; method: contents of every rendition shown on K). the source text is in force from 1886-09-01, before the first held rendition of the target (2002-04-01); a removal before 2002-04-01 cannot be ruled out",
+                "lean_decl": "r_BWBR0001855_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0001855",
+                "source_rendition": "2002-01-01_0",
+                "source_unit": "artikel 3",
+                "source_fingerprint": "sha256:34a696d4c63aac5e824dc3039e4b06af244540f4cfa16e26c4da8200cefd5edf",
+                "source_span_start": 9613,
+                "source_span_end": 24168,
+                "reference_span_start": 20356,
+                "reference_span_end": 20488,
+                "target_regulation": "BWBR0001854",
+                "target_unit": "artikel 434",
+                "coverage_from": "2002-04-01",
+                "resolution": "dangling",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "publisher_hash_differs",
+                        "algorithm": "sha512"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-07-02",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-12-31",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-01",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-03",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-04-01",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-05-09",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2002-04-01"
+                    }
+                ],
+                "standard": "0.1.0-beta.2",
+                "tag_number_in_words": true,
+                "outcome": "dangling_on_every_held_date",
+                "rule_agrees": "true",
+                "source_predates_coverage": "true",
+                "source_amended_by": "stb-1886-64",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "source /parts",
+                        "kind": "upstream_hash_differs"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-07-02",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-12-31",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-01",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-03",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-04-01",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-05-09",
+                        "first_visible": "2012-07-01"
+                    }
+                ],
+                "words_in_source_from": "2027-01-01"
+            }
+        ],
+        "fails": [
+            4
+        ]
+    }
+}

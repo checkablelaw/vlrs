@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
     "name": "rendition-of-another-act-second-run",
-    "description": "The 34 rows lean-swiss-law published at commit c6e7be6 with the same fault: the source rendition is a file of another act than the one the row cites. They break rule 1.",
+    "description": "The 34 rows lean-swiss-law published at commit c6e7be6 with the same fault: the source rendition is a file of the target act, not of the source act. They break rule 1.",
     "register": "fedlex",
     "jurisdiction": "ch",
     "taken_on": "2026-12-13",

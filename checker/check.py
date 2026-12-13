@@ -60,6 +60,9 @@ def other_version(standard):
 
 
 S_CASES = {'ended_after_source': 'after', 'ended_on_source_date': 'equal to', 'ended_before_source': 'before'}
+DATE_COLUMNS = ('as_of', 'as_known_on', 'source_in_force_from', 'words_in_source_from', 'source_coverage_from', 'source_regulation_dated', 'target_regulation_dated',
+                'target_ended_on', 'target_text_in_force_from', 'held_from', 'held_until', 'coverage_from')
+FIRST_DAY = '1200-01-01'
 
 
 def eli_work(url):
@@ -78,18 +81,25 @@ def flat(ref):
     """A reference's values in the columns of a fault row, as 10.5 reads them."""
     r = ref.get('resolution') if isinstance(ref.get('resolution'), dict) else {}
     s = ref.get('source') if isinstance(ref.get('source'), dict) else {}
-    out = {k: r[k] for k in ('as_of', 'source_in_force_from', 'words_in_source_from', 'source_coverage_from', 'target_ended_on') if k in r}
+    out = {k: r[k] for k in ('as_of', 'as_known_on', 'source_in_force_from', 'words_in_source_from', 'source_coverage_from', 'source_regulation_dated',
+                             'target_regulation_dated', 'target_ended_on', 'target_text_in_force_from', 'reads') if k in r}
     for k, c in (('result', 'resolution'), ('case', 'resolution_case'), ('case_at_words', 'resolution_case_at_words')):
         if k in r: out[c] = r[k]
     if isinstance(r.get('held'), dict):
         out['held_from'] = r['held'].get('from'); out['held_until'] = r['held'].get('until')
+    if isinstance(r.get('coverage'), dict) and 'from' in r['coverage']:
+        out['coverage_from'] = r['coverage']['from']
     out['caveats'] = [c for x in (r, s) if isinstance(x.get('caveats'), list) for c in x['caveats']]
     out['source_rendition'] = s.get('rendition'); out['official_url'] = s.get('publisher_url')
+    if isinstance(ref.get('target'), dict):
+        out['target_regulation'] = ref['target'].get('regulation')
+        u = ref['target'].get('unit')
+        out['target_unit'] = f'{u.get("kind")} {u.get("number", u.get("position"))}' if isinstance(u, dict) else None
     return out
 
 
 def rules(r):
-    """The rules of core 10.5 one row breaks, as (rule, problem); rule 6 is id_rules."""
+    """The rules of core 10.5 one row breaks, as (rule, problem); rules 6 and 9 are id_rules and end_rules."""
     day = lambda k: r.get(k) if isinstance(r.get(k), str) else None
     S, W, E, D, hf, hu = day('source_in_force_from'), day('words_in_source_from'), day('target_ended_on'), day('as_of'), day('held_from'), day('held_until')
     case, wcase = r.get('resolution_case'), r.get('resolution_case_at_words')
@@ -103,23 +113,73 @@ def rules(r):
             out.append((2, f'{c} needs target_ended_on {E} {S_CASES[c]} {name} {start}'))
     if r.get('resolution') == 'resolved_at_other_date' and E and D and E > D:
         out.append((2, f'target_ended_on {E} is after as_of {D}'))
+    for c in dict.fromkeys(x for x in (case, wcase) if x in S_CASES):
+        if not E:
+            out.append((2, f'{c} states no target_ended_on'))
     if case == 'ended_after_source':
-        if (hf or hu) and (hf != S or not hu or hu < S or (E and hu >= E)):
+        if (S and hf and hf != S) or (hu and (hu < (S or hu) or (E and hu >= E))):
             out.append((3, f'the held window {hf} to {hu} is not from source_in_force_from {S} to before target_ended_on {E}'))
     elif ('held_from' in r or 'held_until' in r) and (case in ('ended_on_source_date', 'ended_before_source', 'ended_before_coverage') or r.get('resolution') == 'dangling'):
         out.append((3, f'{case or "dangling"} states a held window'))
     if S and D and S > D and 'not_commenced' not in kinds:
         out.append((4, f'source_in_force_from {S} is after as_of {D} without not_commenced'))
-    if W and S and W > S:
+    issued_on = [c.get('issued_on') for c in r.get('caveats') or [] if isinstance(c, dict) and c.get('kind') == 'retroactive_commencement' and c.get('in_force_from') == S] if isinstance(r.get('caveats'), list) else []
+    issued_on = [d for d in issued_on if isinstance(d, str) and S and d > S]
+    if W and issued_on and W < max(issued_on):
+        out.append((4, f'words_in_source_from {W} is before issued_on {max(issued_on)} of retroactive_commencement'))
+    elif W and S and W > S and not issued_on:
         out.append((4, f'words_in_source_from {W} is after source_in_force_from {S}'))
+    if W and D and W > D:
+        out.append((4, f'words_in_source_from {W} is after as_of {D}'))
     if S and S == day('source_coverage_from') and 'source_date_from_rendition' in kinds:
         out.append((5, f'source_in_force_from {S} is source_coverage_from, with source_date_from_rendition'))
+    if case == 'ended_before_coverage' and E and E == day('coverage_from') and 'ended_on_coverage_start' not in kinds:
+        out.append((5, f'target_ended_on {E} is coverage_from, without ended_on_coverage_start'))
+    for k in DATE_COLUMNS:
+        if day(k) and day(k) < FIRST_DAY:
+            out.append((7, f'{k} {day(k)} is before {FIRST_DAY}'))
+    issued, cited = day('source_regulation_dated'), day('target_regulation_dated')
+    if S and issued and S < issued:
+        named = [c for c in r.get('caveats') or [] if isinstance(c, dict) and c.get('kind') == 'retroactive_commencement'] if isinstance(r.get('caveats'), list) else []
+        if not any(c.get('in_force_from') == S and c.get('issued_on') == issued for c in named):
+            out.append((8, f'source_in_force_from {S} is before source_regulation_dated {issued} without retroactive_commencement naming both'))
+        if not W:
+            out.append((8, f'source_in_force_from {S} is before source_regulation_dated {issued} and the row states no words_in_source_from'))
+    if W and issued and W < issued:
+        out.append((8, f'words_in_source_from {W} is before source_regulation_dated {issued}, the day the citing act was issued'))
+    for start, name, c in ((S, 'source_in_force_from', case), (W, 'words_in_source_from', wcase)):
+        if cited and start and start < cited and c in S_CASES:
+            out.append((8, f'{c} on {name} {start}, before target_regulation_dated {cited}, the day the cited act was issued'))
+    known = day('as_known_on')
+    read_on = [c.get('manifest_read_on') for c in r.get('caveats') or [] if isinstance(c, dict) and c.get('kind') == 'windows_as_stated_now'] if isinstance(r.get('caveats'), list) else []
+    read_on = [d for d in read_on if isinstance(d, str)]
+    for d in read_on:
+        if known and d < known:
+            out.append((10, f'windows_as_stated_now gives manifest_read_on {d}, before as_known_on {known}'))
+    for x in r['reads'] if isinstance(r.get('reads'), list) else []:
+        d = x.get('read') if isinstance(x, dict) else None
+        if isinstance(d, str) and known and d > known and not any(d <= m for m in read_on):
+            out.append((10, f'a page read on {d}, after as_known_on {known}, without windows_as_stated_now from that day'))
     return out
 
 
 def id_rules(ids):
     seen = collections.Counter(i for i in ids if isinstance(i, str))
     return [(6, f'id {i} occurs {n} times') for i, n in seen.items() if n > 1]
+
+
+def end_rules(rows):
+    """Rule 9 of core 10.5, over the result rows of a folder or a vector, in fault-row columns."""
+    out, ends = [], {}
+    for r in rows:
+        E = r.get('target_ended_on')
+        target = r.get('target_unit') or r.get('target_citation')
+        if r.get('resolution') == 'resolved_at_other_date' and isinstance(E, str) and isinstance(r.get('target_regulation'), str) and isinstance(target, str):
+            ends.setdefault((r['target_regulation'], target, r.get('as_of'), r.get('as_known_on')), {}).setdefault(E, r.get('id'))
+    for (reg, unit, _, _), days in ends.items():
+        if len(days) > 1:
+            out.append((9, f'{reg} {unit}'.rstrip() + ' ends on ' + ', '.join(f'{d} ({i})' for d, i in sorted(days.items()))))
+    return out
 
 
 def before(a, b):
@@ -130,14 +190,14 @@ def holds(windows, d):
     return any(w['from'] <= d <= w.get('until', '9999-12-31') for w in windows)
 
 
-NOT_FROM_DATES = {'target_regulation_unknown', 'target_not_in_register', 'target_regulation_unread', 'unit_ambiguous', 'source_outside_units', 'renditions_unread'}
+NOT_FROM_DATES = {'target_regulation_unknown', 'target_not_in_register', 'target_regulation_unread', 'unit_ambiguous', 'source_outside_units', 'source_date_unknown', 'renditions_unread'}
 
 
 def replay(r):
     D, C, P, S, because = r['as_of'], r.get('coverage', {}).get('from'), r.get('printed', []), r.get('source_in_force_from'), r.get('because')
     if holds(P, D):
         return 'resolved', None
-    if because in NOT_FROM_DATES and (because != 'source_outside_units' or P):
+    if because in NOT_FROM_DATES and (because not in ('source_outside_units', 'source_date_unknown') or P):
         return 'undetermined', because
     if P and S and S < C:
         return 'undetermined', 'source_before_coverage'
@@ -295,7 +355,7 @@ def check_run(folder):
     if CHECKED != VERSION:
         V = load(f'{ROOT}/releases/{CHECKED}')
     print("checking a run's folder")
-    rows, checks, ids = 0, 0, []
+    rows, checks, ids, results = 0, 0, [], []
 
     def line(label, problems):
         nonlocal checks
@@ -333,9 +393,13 @@ def check_run(folder):
             if schema == 'fault-row.schema.json' and isinstance(row, dict) and 'standard' in row:
                 line(f'{label} names the version checked, {CHECKED}', other_version(row['standard']))
             if CHECKED not in WITHOUT_RULES and isinstance(row, dict):
-                line(f'{label} meets the rules of 10.5', [f'rule {n}: {p}' for n, p in rules(flat(row) if schema == 'reference.schema.json' else row)])
+                as_row = flat(row) if schema == 'reference.schema.json' else row
+                line(f'{label} meets the rules of 10.5', [f'rule {n}: {p}' for n, p in rules(as_row)])
+                if name.startswith('results/'):
+                    results.append({**as_row, 'id': ids[-1]})
     if CHECKED not in WITHOUT_RULES:
         line('every id once in the three files, rule 6 of 10.5', [f'rule {n}: {p}' for n, p in id_rules(ids)])
+        line('one end for each target in the results, rule 9 of 10.5', [f'rule {n}: {p}' for n, p in end_rules(results)])
     for here, dirs, files in sorted(os.walk(folder)):
         dirs.sort()
         for f in sorted(files):
@@ -367,7 +431,7 @@ for f in vectors:
     report(f'{name} names the version checked, {VERSION}', other_version(v['standard']))
     e = v['expected']
     if 'rows' in e:
-        found = sorted({n for r in e['rows'] for n, _ in rules(r)} | {n for n, _ in id_rules([r.get('id') for r in e['rows']])})
+        found = sorted({n for r in e['rows'] for n, _ in rules(r)} | {n for n, _ in id_rules([r.get('id') for r in e['rows']]) + end_rules(e['rows'])})
         report(f'{name} breaks ' + (f'rule(s) {", ".join(map(str, e["fails"]))} of 10.5' if e['fails'] else 'no rule of 10.5'), [] if found == sorted(e['fails']) else [f'breaks {found}'])
         continue
     cites = ([e['citation']] if 'citation' in e else []) + e.get('citations', [])
@@ -477,6 +541,8 @@ for b in ('renditions_unread', 'source_outside_units'):
     report(f'  replay gives resolved when P holds D, whatever because {b} says', [] if replay(r) == ('resolved', None) else [str(replay(r))])
 r = copy.deepcopy(v0['expected']['reference']['resolution']); del r['source_in_force_from']
 report('  replay refuses a resolution that needs S and has none', [] if replay(r) == ('invalid', 'source_in_force_from_missing') else [str(replay(r))])
+r['because'] = 'source_date_unknown'
+report('  replay gives source_date_unknown when the source has no S', [] if replay(r) == ('undetermined', 'source_date_unknown') else [str(replay(r))])
 r = copy.deepcopy(u['expected']['reference']['resolution']); r['as_of'] = '2000-01-01'
 report('  replay gives source_before_coverage when S and D are both before C', [] if replay(r) == ('undetermined', 'source_before_coverage') else [str(replay(r))])
 print('the source day as a boundary (6.5):')

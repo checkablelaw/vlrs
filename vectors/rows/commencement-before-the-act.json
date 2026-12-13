@@ -1,0 +1,81 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "commencement-before-the-act",
+    "description": "Row a4e1e27c2d2a of lean-swedish-law at commit 39390a7, seeded with the day the register states SFS 1985:827 was issued, 7 November 1985 (Utfärdad), as source_regulation_dated. The register states the act in force from 1 January 1984 (Ikraft), so S is before the act was issued, and the row carries no retroactive_commencement and states no words' day. It breaks rule 8.",
+    "register": "rkrattsbaser",
+    "jurisdiction": "se",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row a4e1e27c2d2a of github.com/GustavFredrikson/lean-swedish-law at 39390a7, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "a4e1e27c2d2a",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Förordning (1985:827) om belopp för år 1984 enligt 4 § förordning en (1983:944) om statsbidrag till social hemhjälp, ingress",
+                "official_url": "https://rkrattsbaser.gov.se/sfst?bet=1985:827",
+                "words": "4 § förordningen (1983:944)",
+                "target_citation": "Förordning (1983:944) om statsbidrag till kommunerna för stöd och hjälp i boendet",
+                "explanation": "The target ended on 1992-01-01 (act_register); S is 1984-01-01. Dates come from the register: SFSR, the amendment register, and the repeal notes in the text as in force when read (SFST), at rkrattsbaser.gov.se. No text as it stood on S or on the end was read.",
+                "lean_decl": "SweLaw.F.F2",
+                "as_of": "2026-10-28",
+                "as_known_on": "2026-12-11",
+                "register": "rkrattsbaser",
+                "jurisdiction": "se",
+                "source_regulation": "SFS 1985:827",
+                "source_unit": "ingress",
+                "target_regulation": "SFS 1983:944",
+                "source_in_force_from": "1984-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "1992-01-01",
+                "broken_by": [
+                    "SFS 1991:1516"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.2",
+                "dates_from": "register",
+                "s_from": "act_in_force",
+                "end_from": "act_register",
+                "lean_swedish_law_commit": "35a4cefb3d9858358a713fc997a5a4baa41755c8",
+                "lean_swedish_law_line": 270,
+                "lean_swedish_law_result": "actInactive",
+                "lean_swedish_law_basis": "proved",
+                "register_reads": [
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=1985:827",
+                        "sha256": "sha256:a47ec02ae3a1e5340321b9cb3e1d789758a091a38efa07730f4bc2affbeababf",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=1985:827",
+                        "sha256": "sha256:9407451680a00a319321e124ffbb9afd8fd7365e63b3326e406466492a1933f4",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=1983:944",
+                        "sha256": "sha256:ce9405cb530b281dae96ea8a2ebe64d7442aa035b0abdb93f3b5b3c29c4cf3cd",
+                        "read": "2026-12-11"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=1983:944",
+                        "sha256": "sha256:de9bc78c9d9db3024e0246c9a589d640fb24dcd227ec416aa7e6bf3513288093",
+                        "read": "2026-12-11"
+                    }
+                ],
+                "source_regulation_dated": "1985-11-07"
+            }
+        ],
+        "fails": [
+            8
+        ]
+    }
+}
