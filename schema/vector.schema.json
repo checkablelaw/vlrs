@@ -1,11 +1,14 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://vlrs.org/schema/0.1.0-beta.1/vector.schema.json",
+    "$id": "https://vlrs.org/schema/0.1.0-beta.2/vector.schema.json",
     "title": "VLRS test vector",
-    "description": "A real case from a register, frozen with the answer an implementation must give, the publisher files it rests on and the day it was taken (core 0.1.0-beta.1, section 11.2).",
+    "description": "A real case from a register, frozen with the answer an implementation must give, the publisher files it rests on and the day it was taken (core 0.1.0-beta.2, section 11.2).",
     "type": "object",
-    "required": ["standard", "name", "description", "register", "jurisdiction", "taken_on", "sources", "expected"],
+    "required": ["standard", "name", "description", "register", "jurisdiction", "taken_on", "expected"],
     "additionalProperties": false,
+    "if": {"properties": {"expected": {"required": ["rows"]}}, "required": ["expected"]},
+    "then": {"required": ["taken_from"], "properties": {"sources": false}},
+    "else": {"required": ["sources"], "properties": {"taken_from": false}},
     "properties": {
         "standard": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$"},
         "name": {"type": "string", "pattern": "^[a-z0-9-]+$"},
@@ -52,9 +55,15 @@
                         "properties": {"fingerprint": {"$ref": "citation.schema.json#/$defs/fingerprint"}}
                     }
                 },
-                "reference": {"$ref": "reference.schema.json", "required": ["resolution"]}
-            }
+                "reference": {"$ref": "reference.schema.json", "required": ["resolution"]},
+                "rows": {"description": "Rows in the columns of a fault row (10.2), as published or seeded (11.2).", "type": "array", "minItems": 1, "items": {"$ref": "fault-row.schema.json"}},
+                "fails": {"description": "The rules of 10.5 the rows break, by number, in order; empty where they break none.", "type": "array", "uniqueItems": true, "items": {"enum": [1, 2, 3, 4, 5, 6]}}
+            },
+            "dependentRequired": {"rows": ["fails"], "fails": ["rows"]},
+            "if": {"required": ["rows"]},
+            "then": {"maxProperties": 2}
         },
+        "taken_from": {"description": "For a vector of rows: where the rows were published, by repository and commit, or which published row a reader seeded them from.", "type": "string", "minLength": 1},
         "notes": {"type": "array", "items": {"type": "string", "minLength": 1}}
     }
 }

@@ -1,0 +1,61 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "source-date-unknown",
+    "description": "Row ch-lcl-298 of lean-ch-law at commit d28884e, seeded in the form 6.3 and 6.5 give it: no S, the coverage start as source_coverage_from, and the reason source_date_unknown. It breaks no rule.",
+    "register": "fedlex",
+    "jurisdiction": "ch",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row ch-lcl-298 of github.com/swissspidy/lean-ch-law at d28884e, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "ch-lcl-298",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 957.1 Art. 8a",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2009/450/de#art_8_a",
+                "target_citation": "SR 220 Art. 697j",
+                "explanation": "The source unit has its words in the first version Fedlex holds (2020-01-01), the act entered into force on 2009-10-01, and a note that amends the unit states no date.",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 957.1",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2009-450-20261001-de-xml-3.xml",
+                "source_unit": "art_8_a",
+                "source_fingerprint": "sha256:777a72a7364e513f69d346390bd8398a5c1f1f23298c18b893d68bbba20b5647",
+                "target_regulation": "SR 220",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "ch_case": "source_before_coverage",
+                "source_version_on_d": "2026-10-01",
+                "their_kind": "refToInactive",
+                "their_review": "confirmed",
+                "their_significance": "minor",
+                "their_commit": "59b7806da15d53b3bbf527096fad457d53e0d6cf",
+                "their_file": "results/faults.csv",
+                "their_line": 306,
+                "language": "de",
+                "source_coverage_from": "2020-01-01",
+                "undetermined_because": "source_date_unknown"
+            }
+        ],
+        "fails": []
+    }
+}

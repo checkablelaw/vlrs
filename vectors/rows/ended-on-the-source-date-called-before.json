@@ -1,0 +1,158 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "ended-on-the-source-date-called-before",
+    "description": "Row nl-ldl-0010 of the Dutch run, whose target ended on its S, 1 January 2020, seeded with the case version 2 of that run gave it: ended_before_source. That case needs the end before S. It breaks rule 2.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row nl-ldl-0010 of checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0010",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Besluit Buitengewone Rechtspleging (BWBR0002008), artikel 1",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0002008&artikel=1&g=2026-12-09",
+                "words": "Zesde Boek van het Wetboek van Strafvordering",
+                "target_citation": "Wetboek van Strafvordering (BWBR0001903), boek Zesde",
+                "explanation": "on 2020-01-01 the target rendition 2020-01-01_0..2026-07-01_0 has it absent. boek Zesde was last printed in 2019-08-01_0 (in force until 2019-12-31); the source text came into force later, on 2020-01-01. broken_by: candidates inferred from commencement on that day (2020-01-01); the register does not state which act ended the unit. The target ended on 2020-01-01, the day the source text came into force: P ends the day before S",
+                "lean_decl": "r_BWBR0002008_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0002008",
+                "source_rendition": "2020-01-01_0",
+                "source_unit": "artikel 1",
+                "source_fingerprint": "sha256:b2a53cc5aea38ea81a108e17c89cc1c7771a2b1e146981ca912c0761336f34bc",
+                "source_span_start": 5400,
+                "source_span_end": 10374,
+                "reference_span_start": 7162,
+                "reference_span_end": 7331,
+                "source_in_force_from": "2020-01-01",
+                "target_regulation": "BWBR0001903",
+                "target_unit": "boek Zesde",
+                "target_last_rendition": "2019-08-01_0",
+                "target_ended_on": "2020-01-01",
+                "coverage_from": "2002-03-08",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "broken_by": [
+                    "stb-2018-37",
+                    "stb-2017-82",
+                    "stb-2019-413",
+                    "stb-2019-504",
+                    "stb-2018-401"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-07-02",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-08-01",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-01",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-04-01",
+                        "shown_from": "2012-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-25",
+                        "shown_from": "2018-07-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-01",
+                        "shown_from": "2018-07-28"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2018-37",
+                            "stb-2017-82",
+                            "stb-2019-413",
+                            "stb-2019-504",
+                            "stb-2018-401"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "removed_before_source",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2019-506",
+                "target_first_missing_rendition": "2020-01-01_0",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-07-02",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-08-01",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-01",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-04-01",
+                        "first_visible": "2012-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-25",
+                        "first_visible": "2018-07-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-01",
+                        "first_visible": "2018-07-28"
+                    }
+                ]
+            }
+        ],
+        "fails": [
+            2
+        ]
+    }
+}

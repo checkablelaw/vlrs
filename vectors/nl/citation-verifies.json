@@ -1,5 +1,5 @@
 {
-    "standard": "0.1.0-beta.1",
+    "standard": "0.1.0-beta.2",
     "name": "citation-verifies",
     "description": "Article 119a of Book 6 of the Civil Code for conduct on 1 June 2019, as the register showed it on 1 January 2020. The fingerprint is the SHA-256 of the publisher's file, the publisher's own SHA-512 matches it, and the span starts at the article's element and ends after it.",
     "register": "bwb",

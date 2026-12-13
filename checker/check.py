@@ -1,4 +1,4 @@
-import copy, datetime, glob, hashlib, html, json, os, re, sys, time, urllib.request
+import collections, copy, datetime, glob, hashlib, html, json, os, re, sys, time, urllib.request
 from jsonschema import Draft202012Validator, ValidationError, validators
 from referencing import Registry, Resource
 
@@ -19,12 +19,6 @@ def fetch(url, path):
     with open(path, 'wb') as f:
         f.write(body)
     print(f'got  {url}')
-schemas = {}
-for f in glob.glob(f'{ROOT}/schema/*.schema.json'):
-    s = json.load(open(f))
-    Draft202012Validator.check_schema(s)
-    schemas[os.path.basename(f)] = s
-reg = Registry().with_resources([(s['$id'], Resource.from_contents(s)) for s in schemas.values()])
 
 
 def whole_value(validator, pattern, instance, schema):
@@ -35,7 +29,19 @@ def whole_value(validator, pattern, instance, schema):
 
 # Registered for the dialect, or a $ref into another schema that names $schema falls back to the stock validator.
 Validator = validators.validates(Draft202012Validator.META_SCHEMA['$id'])(validators.extend(Draft202012Validator, {'pattern': whole_value}))
-V = {k: Validator(s, registry=reg) for k, s in schemas.items()}
+
+
+def load(folder):
+    schemas = {}
+    for f in glob.glob(f'{folder}/schema/*.schema.json'):
+        s = json.load(open(f))
+        Draft202012Validator.check_schema(s)
+        schemas[os.path.basename(f)] = s
+    reg = Registry().with_resources([(s['$id'], Resource.from_contents(s)) for s in schemas.values()])
+    return {k: Validator(s, registry=reg) for k, s in schemas.items()}
+
+
+V = load(ROOT)
 fails = 0
 
 
@@ -44,10 +50,76 @@ def errs(name, doc):
 
 
 VERSION = re.search(r'^VLRS (\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+?)?),', open(f'{ROOT}/core.md').read().split('\n', 3)[2]).group(1)
+RELEASED = sorted(os.listdir(f'{ROOT}/releases')) if os.path.isdir(f'{ROOT}/releases') else []
+WITHOUT_RULES = {'0.1.0-beta.1'}
+CHECKED = VERSION
 
 
 def other_version(standard):
-    return [] if standard == VERSION else [f'names {standard}, not {VERSION}']
+    return [] if standard == CHECKED else [f'names {standard}, not {CHECKED}']
+
+
+S_CASES = {'ended_after_source': 'after', 'ended_on_source_date': 'equal to', 'ended_before_source': 'before'}
+
+
+def eli_work(url):
+    m = re.search(r'/eli/([^#?]*)', url) if isinstance(url, str) else None
+    if not m:
+        return None
+    out = []
+    for s in m.group(1).split('/'):
+        if s == '' or (len(out) >= 3 and re.fullmatch(r'\d{8}|[a-z]{2}', s)):
+            break
+        out.append(s)
+    return '/'.join(out)
+
+
+def flat(ref):
+    """A reference's values in the columns of a fault row, as 10.5 reads them."""
+    r = ref.get('resolution') if isinstance(ref.get('resolution'), dict) else {}
+    s = ref.get('source') if isinstance(ref.get('source'), dict) else {}
+    out = {k: r[k] for k in ('as_of', 'source_in_force_from', 'words_in_source_from', 'source_coverage_from', 'target_ended_on') if k in r}
+    for k, c in (('result', 'resolution'), ('case', 'resolution_case'), ('case_at_words', 'resolution_case_at_words')):
+        if k in r: out[c] = r[k]
+    if isinstance(r.get('held'), dict):
+        out['held_from'] = r['held'].get('from'); out['held_until'] = r['held'].get('until')
+    out['caveats'] = [c for x in (r, s) if isinstance(x.get('caveats'), list) for c in x['caveats']]
+    out['source_rendition'] = s.get('rendition'); out['official_url'] = s.get('publisher_url')
+    return out
+
+
+def rules(r):
+    """The rules of core 10.5 one row breaks, as (rule, problem); rule 6 is id_rules."""
+    day = lambda k: r.get(k) if isinstance(r.get(k), str) else None
+    S, W, E, D, hf, hu = day('source_in_force_from'), day('words_in_source_from'), day('target_ended_on'), day('as_of'), day('held_from'), day('held_until')
+    case, wcase = r.get('resolution_case'), r.get('resolution_case_at_words')
+    kinds = {c.get('kind') for c in r.get('caveats') or [] if isinstance(c, dict)} if isinstance(r.get('caveats'), list) else set()
+    out = []
+    a, b = eli_work(r.get('official_url')), eli_work(r.get('source_rendition'))
+    if a and b and a != b:
+        out.append((1, f'source_rendition names the work {b}, official_url names {a}'))
+    for c, start, name in ((case, S, 'source_in_force_from'), (wcase, W, 'words_in_source_from')):
+        if c in S_CASES and start and E and not {'after': E > start, 'equal to': E == start, 'before': E < start}[S_CASES[c]]:
+            out.append((2, f'{c} needs target_ended_on {E} {S_CASES[c]} {name} {start}'))
+    if r.get('resolution') == 'resolved_at_other_date' and E and D and E > D:
+        out.append((2, f'target_ended_on {E} is after as_of {D}'))
+    if case == 'ended_after_source':
+        if (hf or hu) and (hf != S or not hu or hu < S or (E and hu >= E)):
+            out.append((3, f'the held window {hf} to {hu} is not from source_in_force_from {S} to before target_ended_on {E}'))
+    elif ('held_from' in r or 'held_until' in r) and (case in ('ended_on_source_date', 'ended_before_source', 'ended_before_coverage') or r.get('resolution') == 'dangling'):
+        out.append((3, f'{case or "dangling"} states a held window'))
+    if S and D and S > D and 'not_commenced' not in kinds:
+        out.append((4, f'source_in_force_from {S} is after as_of {D} without not_commenced'))
+    if W and S and W > S:
+        out.append((4, f'words_in_source_from {W} is after source_in_force_from {S}'))
+    if S and S == day('source_coverage_from') and 'source_date_from_rendition' in kinds:
+        out.append((5, f'source_in_force_from {S} is source_coverage_from, with source_date_from_rendition'))
+    return out
+
+
+def id_rules(ids):
+    seen = collections.Counter(i for i in ids if isinstance(i, str))
+    return [(6, f'id {i} occurs {n} times') for i, n in seen.items() if n > 1]
 
 
 def before(a, b):
@@ -192,6 +264,25 @@ def i_json(text):
     return v
 
 
+def folder_version(form, folder):
+    """The version a folder names (core 9): its conformance's, else the first a row names, passing over one that is neither released nor the draft."""
+    if isinstance(form, dict) and isinstance(form.get('conformance'), dict) and form['conformance'].get('standard') in RELEASED + [VERSION]:
+        return form['conformance']['standard']
+    for name in RUN_FILES:
+        try:
+            with open(f'{folder}/{name}', encoding='utf-8') as f:
+                for raw in f:
+                    try:
+                        standard = json.loads(raw).get('standard')
+                    except (ValueError, AttributeError):
+                        continue
+                    if standard in RELEASED + [VERSION]:
+                        return standard
+        except (OSError, UnicodeDecodeError):
+            continue
+    return VERSION
+
+
 def check_run(folder):
     """A run's folder, offline: the same lines in the same order as `check law <folder>` in Checkable CLI."""
     try:
@@ -199,8 +290,12 @@ def check_run(folder):
             form = i_json(f.read().decode('utf-8'))
     except (OSError, UnicodeDecodeError, Refused) as e:
         sys.exit(f'{folder}/formalisation.json is not JSON: {e}')
+    global V, CHECKED
+    CHECKED = folder_version(form, folder)
+    if CHECKED != VERSION:
+        V = load(f'{ROOT}/releases/{CHECKED}')
     print("checking a run's folder")
-    rows, checks = 0, 0
+    rows, checks, ids = 0, 0, []
 
     def line(label, problems):
         nonlocal checks
@@ -209,7 +304,7 @@ def check_run(folder):
 
     line('formalisation.json against formalisation.schema.json', errs('formalisation.schema.json', form))
     if isinstance(form, dict) and isinstance(form.get('conformance'), dict) and 'standard' in form['conformance']:
-        line(f'formalisation.json names the version checked, {VERSION}', other_version(form['conformance']['standard']))
+        line(f'formalisation.json names the version checked, {CHECKED}', other_version(form['conformance']['standard']))
     for name, schema in RUN_FILES.items():
         try:
             with open(f'{folder}/{name}', 'rb') as f:
@@ -230,11 +325,17 @@ def check_run(folder):
             except Refused as e:
                 line(label, [f'is not JSON: {e}'])
                 continue
+            if isinstance(row, dict):
+                ids.append(row.get('id'))
             if schema == 'reference.schema.json' and isinstance(row, dict):
                 row.pop('id', None)
             line(f'{label} against {schema}', errs(schema, row))
             if schema == 'fault-row.schema.json' and isinstance(row, dict) and 'standard' in row:
-                line(f'{label} names the version checked, {VERSION}', other_version(row['standard']))
+                line(f'{label} names the version checked, {CHECKED}', other_version(row['standard']))
+            if CHECKED not in WITHOUT_RULES and isinstance(row, dict):
+                line(f'{label} meets the rules of 10.5', [f'rule {n}: {p}' for n, p in rules(flat(row) if schema == 'reference.schema.json' else row)])
+    if CHECKED not in WITHOUT_RULES:
+        line('every id once in the three files, rule 6 of 10.5', [f'rule {n}: {p}' for n, p in id_rules(ids)])
     for here, dirs, files in sorted(os.walk(folder)):
         dirs.sort()
         for f in sorted(files):
@@ -257,7 +358,7 @@ if os.path.isfile(f'{CACHE}/formalisation.json'):
 
 
 vectors = sorted(glob.glob(f'{ROOT}/vectors/*/*.json'))
-DOCUMENTS = {s['fingerprint']: s['url'] for f in vectors for s in json.load(open(f))['sources'] if s['role'] == 'document'}
+DOCUMENTS = {s['fingerprint']: s['url'] for f in vectors for s in json.load(open(f)).get('sources', []) if s['role'] == 'document'}
 skips = 0
 rows = []
 for f in vectors:
@@ -265,6 +366,10 @@ for f in vectors:
     report(f'{name} against vector.schema.json', errs('vector.schema.json', v))
     report(f'{name} names the version checked, {VERSION}', other_version(v['standard']))
     e = v['expected']
+    if 'rows' in e:
+        found = sorted({n for r in e['rows'] for n, _ in rules(r)} | {n for n, _ in id_rules([r.get('id') for r in e['rows']])})
+        report(f'{name} breaks ' + (f'rule(s) {", ".join(map(str, e["fails"]))} of 10.5' if e['fails'] else 'no rule of 10.5'), [] if found == sorted(e['fails']) else [f'breaks {found}'])
+        continue
     cites = ([e['citation']] if 'citation' in e else []) + e.get('citations', [])
     if 'reference' in e:
         ref = e['reference']; cites.append(ref['source'])
@@ -279,6 +384,7 @@ for f in vectors:
         if 'tag_check' in ref:
             words = html.unescape(re.sub(r'<[^>]+>', '', tag.decode()))
             report(f'{name} tag_check recomputed from the tag\'s words {words!r}', [] if number_in_words(words, ref['target']['unit']['number']) is ref['tag_check']['number_in_words'] else ['differs'])
+        report(f'{name} meets the rules of 10.5', [f'rule {n}: {p}' for n, p in rules(flat(ref))])
         if 'target_citation' in ref['resolution']: cites.append(ref['resolution']['target_citation'])
         if ref['resolution']['result'] in ('dangling', 'resolved_at_other_date'): rows.append(row(v))
     for c in cites: spans(c)
@@ -298,8 +404,9 @@ for f in vectors:
 for r in rows:
     report(f'fault row {r["id"]} against fault-row.schema.json', errs('fault-row.schema.json', r))
     report(f'fault row {r["id"]} names the version checked, {VERSION}', other_version(r['standard']))
+    report(f'fault row {r["id"]} meets the rules of 10.5', [f'rule {n}: {p}' for n, p in rules(r)])
 form = {'jurisdiction': 'NL', 'scope': ['statutes', 'regulations'], 'as_of': '2026-12-10', 'as_known_on': '2026-12-10',
-        'conformance': {'standard': '0.1.0-beta.1', 'level': 3, 'register': 'bwb', 'checked_on': '2026-12-10', 'checked_by': 'example'},
+        'conformance': {'standard': '0.1.0-beta.2', 'level': 3, 'register': 'bwb', 'checked_on': '2026-12-10', 'checked_by': 'example'},
         'sources': [{'url': 'https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/manifest.xml', 'retrieved': '2026-12-10', 'sha256': 'sha256:' + '0' * 64, 'register': 'bwb',
                      'manifest': {'regulation': 'BWBR0001854', 'fingerprint': 'sha256:' + '0' * 64, 'retrieved': '2026-12-10'}}],
         'coverage': [{'regulation': 'BWBR0001854', 'from': '2002-04-01', 'held': 126, 'named': 126}], 'register_starts': '2002-05-01'}

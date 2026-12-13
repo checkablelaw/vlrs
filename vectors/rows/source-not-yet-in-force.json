@@ -1,0 +1,461 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "source-not-yet-in-force",
+    "description": "Rows nl-ldl-0129 and nl-ldl-0679 of the Dutch run: S, 1 January 2027, is after D, 9 December 2026, and each row carries not_commenced. They break no rule.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0129",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Wet allocatie arbeidskrachten door intermediairs (BWBR0009616), artikel 1b",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0009616&artikel=1b&g=2026-12-09",
+                "words": "artikel 1.5.3 van die wet",
+                "target_citation": "Wet educatie en beroepsonderwijs (BWBR0007625), artikel 1.5.3",
+                "explanation": "on 2027-01-01 the target rendition 2026-08-01_0..2026-08-01_0 has it renumbered. artikel 1.5.3 was last printed in 2026-01-01_0 (in force until 2026-07-31); the source text came into force later, on 2027-01-01. the same unit of the register (one stam_id) is printed as artikel 5.2.3 from 2026-08-01_0. broken_by: candidates inferred from commencement on that day (2026-08-01); the register does not state which act ended the unit",
+                "lean_decl": "r_BWBR0009616_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0009616",
+                "source_rendition": "2026-07-01_0",
+                "source_unit": "artikel 1b",
+                "source_fingerprint": "sha256:6c1ce94a86816bc09962bb2a5f476d5f83a982885313685779654e54aac41a95",
+                "source_span_start": 19103,
+                "source_span_end": 27303,
+                "reference_span_start": 23000,
+                "reference_span_end": 23152,
+                "source_in_force_from": "2027-01-01",
+                "target_regulation": "BWBR0007625",
+                "target_unit": "artikel 1.5.3",
+                "target_last_rendition": "2026-01-01_0",
+                "target_ended_on": "2026-08-01",
+                "coverage_from": "2001-12-22",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "broken_by": [
+                    "stb-2026-177"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "not_commenced",
+                        "units": [
+                            "Artikel 1b",
+                            "Artikel 12b",
+                            "Artikel 12ba",
+                            "Artikel 12c",
+                            "Artikel 12d",
+                            "Artikel 12e",
+                            "Artikel 12f",
+                            "Artikel 12g",
+                            "Artikel 12h",
+                            "Artikel 12i",
+                            "Artikel 12j",
+                            "Artikel 12k",
+                            "Artikel 12l",
+                            "Artikel 12m",
+                            "Artikel 12n",
+                            "Artikel 12o",
+                            "Artikel 12p",
+                            "Artikel 12q",
+                            "Artikel 12r",
+                            "Artikel 12t",
+                            "Artikel 12u",
+                            "Artikel 23a",
+                            "Artikel 23c",
+                            "Artikel 23d"
+                        ]
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2026-177"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "removed_before_source",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2025-385",
+                "target_first_missing_rendition": "2026-08-01_0",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "source /parts",
+                        "kind": "not_commenced",
+                        "articles": [
+                            "Artikel 1b",
+                            "Artikel 12b",
+                            "Artikel 12ba",
+                            "Artikel 12c",
+                            "Artikel 12d",
+                            "Artikel 12e",
+                            "Artikel 12f",
+                            "Artikel 12g",
+                            "Artikel 12h",
+                            "Artikel 12i",
+                            "Artikel 12j",
+                            "Artikel 12k",
+                            "Artikel 12l",
+                            "Artikel 12m",
+                            "Artikel 12n",
+                            "Artikel 12o",
+                            "Artikel 12p",
+                            "Artikel 12q",
+                            "Artikel 12r",
+                            "Artikel 12t",
+                            "Artikel 12u",
+                            "Artikel 23a",
+                            "Artikel 23c",
+                            "Artikel 23d"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "nl-ldl-0679",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "Besluit Jeugdwet (BWBR0035779), artikel 2.2.1",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0035779&artikel=2.2.1&g=2026-12-09",
+                "words": "artikel 2.19, eerste lid, onderdeel a",
+                "target_citation": "Jeugdwet (BWBR0034925), artikel 2.19",
+                "explanation": "no rendition of BWBR0034925 the register holds prints artikel 2.19 (74 renditions, from 2014-03-15; method: contents of every rendition shown on K). wetten.overheid.nl shows a future text from 2027-01-01 that prints artikel 2.19 (https://wetten.overheid.nl/BWBR0034925/2027-01-01/0, read 2026-12-11). Neither the publisher's repository nor Bron holds that text, so P does not hold it",
+                "lean_decl": "r_BWBR0035779_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0035779",
+                "source_rendition": "2026-01-01_0",
+                "source_unit": "artikel 2.2.1",
+                "source_fingerprint": "sha256:431516ff74361e7ae59fb8ccb67dc2ed66a459bf300c0bebc35286df46985246",
+                "source_span_start": 36099,
+                "source_span_end": 45695,
+                "reference_span_start": 36924,
+                "reference_span_end": 37087,
+                "source_in_force_from": "2027-01-01",
+                "target_regulation": "BWBR0034925",
+                "target_unit": "artikel 2.19",
+                "coverage_from": "2014-03-15",
+                "resolution": "dangling",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "not_commenced",
+                        "units": [
+                            "Artikel 2.2.1",
+                            "Artikel 2.2.2",
+                            "Artikel 2.2.3",
+                            "Artikel 2.2.4"
+                        ]
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2015-01-01",
+                        "shown_from": "2016-08-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-01-01",
+                        "shown_from": "2017-02-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-06-14",
+                        "shown_from": "2017-02-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-08-01",
+                        "shown_from": "2017-02-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-01-01",
+                        "shown_from": "2020-03-19"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-25",
+                        "shown_from": "2020-03-19"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-28",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-08-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2019-02-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2019-03-09",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2019-04-02",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2019-07-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2020-01-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2020-03-19",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2020-07-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-11-06",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-05-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-07-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-01",
+                        "shown_from": "2023-01-01"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "printed_in_future_text",
+                        "from": "2027-01-01",
+                        "url": "https://wetten.overheid.nl/BWBR0034925/2027-01-01/0"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "dangling_on_every_held_date",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2025-357",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "source /parts",
+                        "kind": "not_commenced",
+                        "articles": [
+                            "Artikel 2.2.1",
+                            "Artikel 2.2.2",
+                            "Artikel 2.2.3",
+                            "Artikel 2.2.4"
+                        ]
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2015-01-01",
+                        "first_visible": "2016-08-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-01-01",
+                        "first_visible": "2017-02-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-06-14",
+                        "first_visible": "2017-02-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-08-01",
+                        "first_visible": "2017-02-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-01-01",
+                        "first_visible": "2020-03-19"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-25",
+                        "first_visible": "2020-03-19"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-28",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-08-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2019-02-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2019-03-09",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2019-04-02",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2019-07-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2020-01-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2020-03-19",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2020-07-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-11-06",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-05-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-07-01",
+                        "first_visible": "2023-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-01",
+                        "first_visible": "2023-01-01"
+                    }
+                ]
+            }
+        ],
+        "fails": []
+    }
+}

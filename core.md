@@ -1,6 +1,6 @@
 # Verified Legal Reference Standard: core
 
-VLRS 0.1.0-beta.1, core. Draft for consultation. Not legal advice.
+VLRS 0.1.0-beta.2, core. Draft for consultation. Not legal advice.
 
 ## 1. Purpose and scope
 
@@ -159,7 +159,8 @@ A program may check the tag against its words too. The reference then carries `t
 A resolution at a moment uses these dates, each read from the register:
 
 - **D**, the moment's `as_of`, and **K**, its `as_known_on`;
-- **S**, the source date: the first day of the in-force window the register states for the source unit's text in the rendition the moment resolves to. Where the register states no such day for the unit, S is the first day of that rendition's in-force window, and the resolution carries `source_date_from_rendition`;
+- **S**, the source date: the first day of the in-force window the register states for the source unit's text in the rendition the moment resolves to. Where the register states no such day for the unit, S is the first day of that rendition's in-force window, and the resolution carries `source_date_from_rendition`. Where that rendition is also the earliest the implementation holds of the source regulation, its first day marks where the holdings start and says nothing about the text, so the resolution states no S and the source's coverage start as `source_coverage_from`;
+- **W**, the words' day, which a resolution may state: the first day from which the source unit holds the words that make the reference, without a break up to D. W is on or before S. Where W is before S, an older text of the unit already made the same reference;
 - **C**, the start of coverage of the target regulation (6.4);
 - **P**, the target's printed days: the union of the in-force windows of the held renditions, shown on K, that print the target unit. A window may start after D where the manifest names such a rendition. A text the register shows as future but its manifest does not name is no rendition, and never counts towards P; the annex says how its register shows one, and 7.2 gives its caveat.
 
@@ -182,6 +183,7 @@ A reference at a moment has exactly one of four results. The first test that hol
    - `target_regulation_unread`: the register holds the target regulation and the implementation has read none of its renditions, so it holds no coverage of it;
    - `unit_ambiguous`: the number names more than one unit in a rendition read;
    - `source_outside_units`: the register marks the reference in a part of the source document that lies outside every unit the implementation reads, so there is no source unit and no S. It applies where P is not empty and does not hold D, since only the cases of item 4 need S;
+   - `source_date_unknown`: the register states no day for the source unit's text, and the rendition the moment resolves to is the earliest the implementation holds of the source regulation, so there is no S (6.3). It applies where P is not empty and does not hold D, as `source_outside_units` does;
    - `renditions_unread`: a rendition the result depends on is known and not read;
    - `source_before_coverage`: S is before C and P is not empty, so whether the target was printed on S is unknown;
    - `date_before_coverage`: D is before C and P is not empty. Where S is before C as well, the reason is `source_before_coverage`.
@@ -189,11 +191,13 @@ A reference at a moment has exactly one of four results. The first test that hol
 4. **Resolved at another date**: P is not empty and does not hold D, or P is empty and a held rendition carries a marker that the target ended. It states one of five cases, which it keeps apart. The first four need S, D and P. In the first three, `target_ended_on` is the day after the last day of the last window in P, so the target was last printed on the day before it:
    - `ended_after_source`: P holds S. The target was printed on the day the source took its text, and stopped being printed before D;
    - `ended_on_source_date`: every window in P ends before S, and `target_ended_on` equals S. The target was last printed on the day before S and the source took its text on S, so the target stopped being printed on the very day the source's text began, as when one act repeals the target and makes or keeps the reference from the same day;
-   - `ended_before_source`: every window in P ends before S, and `target_ended_on` is before S. The target had stopped being printed before the day the source took its text, so the source took or kept a reference to a unit already gone;
+   - `ended_before_source`: every window in P ends before S, and `target_ended_on` is before S. The target had stopped being printed before the day the source took its present text, so the source kept a reference to a unit already gone. It does not say that the reference was written after the target ended: the same words may stand in an older text of the source unit, and only W tells which;
    - `printed_after_source`: P does not hold S and has a window that starts after S. The target was not printed on the day the source took its text, and was printed at some time after it, though not on D. The window may start after D (6.3);
    - `ended_before_coverage`: P is empty and a held rendition carries a marker for the target. The register states that the unit existed and ended on the day the marker gives, and no held rendition prints its text. It needs C and the marker, and no S.
 
 A resolution at another date states the last rendition that printed the target, the day after its in-force window ends as `target_ended_on` where the case is `ended_after_source`, `ended_on_source_date` or `ended_before_source`, and the act that ended the target (6.6). In the case `ended_before_coverage` it states the earliest held rendition that carries the marker as `target_marker_rendition`, the day the marker gives as `target_ended_on`, and the act the marker names, with `broken_by_basis` `stated`.
+
+A resolution that states W may state its case on W as `case_at_words`: the case of the first three that the same tests give with W in place of S. It changes no result and no case. Where the case on S is `ended_before_source` and the case on W is `ended_after_source`, the reference was written while the target was printed and kept after it ended.
 
 A resolution states coverage, except where it is undetermined because of `target_regulation_unknown`, `target_not_in_register` or `target_regulation_unread`: then the implementation holds no rendition of the target regulation to state coverage from.
 
@@ -201,11 +205,11 @@ Where S is before C and the earliest held rendition that prints the target state
 
 The order of the tests is part of the rule. A reason of item 2 never overrides item 1: a unit printed on D is resolved, whatever else the implementation could not read. A result that turns on a day before C is undetermined. Where P is empty and no held rendition carries a marker, the result is dangling even when S or D is before C, because on every day the implementation holds the target was neither printed nor marked as ended; C, stated beside it, bounds that claim. Where a held rendition carries a marker, the register's own statement decides, whatever S and D are.
 
-A resolution without S whose P is not empty and does not hold D, with D on or after C and no reason of item 2, has no result: the first four cases of item 4 need S, and S is required except with `source_outside_units`. Such a resolution is invalid. A check refuses it with the error `source_in_force_from_missing`, and the schema refuses `source_before_coverage` without S.
+A resolution without S whose P is not empty and does not hold D, with D on or after C and no reason of item 2, has no result: the first four cases of item 4 need S, and S is required except with `source_outside_units` or `source_date_unknown`. Such a resolution is invalid. A check refuses it with the error `source_in_force_from_missing`, and the schema refuses `source_before_coverage` without S.
 
 The **window the reference held** is the part of the source text's in-force window, from S, that P covers. A resolved reference and a resolution at another date state it where it is not empty.
 
-No live case of `printed_after_source` is known yet, and no vector holds one. Whether a stated `target_text_in_force_from` should count towards P is open for reviewers.
+Whether a stated `target_text_in_force_from` should count towards P is open for reviewers.
 
 ### 6.6 The act that ended a target
 
@@ -287,7 +291,9 @@ A project claims one level, for one register, at one version of VLRS. Each level
 
 A project states its level in `formalisation.json` (10.1) with the version of VLRS and the day of the check, and publishes who ran the check. Nobody certifies a level; the check is public and anyone may run it again.
 
-A check runs against one version of VLRS. The schemas accept any version's number in `standard`, in `formalisation.json`'s `conformance`, in a fault row and in a vector, so they don't tell which version a file was made under. The check reads that number in every file and reports, as a line of its own, each one that names another version than the one it checks against. That line fails the check, even where every schema passes.
+A check runs against one version of VLRS: the version a folder names. That is the version in `formalisation.json`'s `conformance`, or, where it names none, the first version a row names. A version that is neither released (13) nor the current draft is passed over, and where none is left the check runs against the current draft. The check uses that version's schemas and rules, so a folder made under a released version keeps passing it after a later version comes out. The schemas accept any version's number in `standard`, in `formalisation.json`'s `conformance`, in a fault row and in a vector, so they don't tell which version a file was made under. The check reads that number in every file and reports, as a line of its own, each one that names another version than the one it checks against. That line fails the check, even where every schema passes.
+
+From 0.1.0-beta.2 on, the check also tests every row against the rules of 10.5, each on a line of its own. A row that breaks one fails the check, even where every schema passes.
 
 ## 10. The extension to the shared files
 
@@ -298,7 +304,7 @@ VLRS adds fields to the shared standards' files and changes none of theirs. Ever
 | Field | Example | Meaning |
 |---|---|---|
 | `as_known_on` | `"2026-12-10"` | The day whose view of the register counts, beside the file's `as_of` |
-| `conformance` | `{"standard": "0.1.0-beta.1", "level": 2, "checked_on": "2026-12-10", "checked_by": "..."}` | The level claimed (9) |
+| `conformance` | `{"standard": "0.1.0-beta.2", "level": 2, "checked_on": "2026-12-10", "checked_by": "..."}` | The level claimed (9) |
 | `sources[].register` | `"bwb"` | The register the source belongs to, as its annex names it |
 | `sources[].manifest` | `{"regulation": "BWBR0001854", "fingerprint": "sha256:...", "retrieved": "2026-12-10"}` | Each manifest read, pinned (4.4) |
 | `coverage` | `[{"regulation": "BWBR0001854", "from": "2002-04-01", "held": 126, "named": 126}]` | Coverage per regulation (6.4) |
@@ -318,6 +324,8 @@ A row of `results/faults.csv` and `results/faults.jsonl` may add these columns. 
 | `source_fingerprint`, `source_span_start`, `source_span_end` | The source document and the unit's span |
 | `reference_span_start`, `reference_span_end` | The span of the reference itself, where the register marks it |
 | `source_in_force_from` | S (6.3) |
+| `source_coverage_from` | The first day of the earliest held rendition of the source regulation (6.3) |
+| `words_in_source_from`, `resolution_case_at_words` | W, and the case on W (6.3, 6.5) |
 | `target_regulation`, `target_unit` | The target as the reference names it |
 | `target_last_rendition`, `target_ended_on` | The last rendition that printed the target, and the day after its window ends, or the day a marker gives (6.5) |
 | `target_marker_rendition` | The earliest held rendition that carries a marker that the target ended (6.5) |
@@ -348,6 +356,19 @@ A reference whose result is resolved or undetermined is no fault, and a fault ro
 
 The case of a resolution at another date stands in `resolution_case`, so the five are counted apart within one kind.
 
+### 10.5 Rules a row meets
+
+Every row of `results/faults.jsonl`, `controls/seeded.jsonl` and `results/references.jsonl` meets the rules below. Each compares values the row states, so a program checks it from the rows alone. A rule whose values a row doesn't state doesn't apply to it. In a reference, the values are its resolution's members: S is `source_in_force_from`, W is `words_in_source_from`, the case on W is `case_at_words` and the held window is `held`. Its caveats are those of its resolution and its source.
+
+1. **The source is the citing text.** The source rendition is a rendition of the source regulation, and `source_fingerprint` names its bytes (5.1). Where `source_rendition` and `official_url` are both addresses in the form of the European Legislation Identifier (ELI), they name the same work: the segments after `/eli/`, up to the first segment after the third that is eight digits or two lowercase letters.
+2. **The case follows from S and the end.** With `ended_after_source`, `target_ended_on` is after S; with `ended_on_source_date`, it equals S; with `ended_before_source`, it is before S (6.5). The case on W meets the same test with W. In a resolution at another date, `target_ended_on` is on or before D.
+3. **The held window follows from S and the end.** Where a row with `ended_after_source` states a held window, `held_from` is S, and `held_until` is on or after S and before `target_ended_on` (6.5). A dangling row, and a row with `ended_on_source_date`, `ended_before_source` or `ended_before_coverage`, states no held window.
+4. **S and W are not after D.** S is on or before D, unless the row carries `not_commenced` (7.2). W is on or before S (6.3).
+5. **No S from a coverage start.** A row that carries `source_date_from_rendition` and states `source_coverage_from` has an S other than that day (6.3).
+6. **One row, one id.** No two rows of a folder's three files share an `id`.
+
+A check of rule 1 sees only the addresses. The citation check of 5.4 shows that `source_fingerprint` names the source's bytes.
+
 ## 11. The open format
 
 ### 11.1 Schemas
@@ -358,10 +379,12 @@ The case of a resolution at another date stands in `resolution_case`, so the fiv
 
 `vectors/` holds real cases from a register, frozen with the answer each must give. A vector names the request that produced it, the day it was taken, and the expected citation or resolution. An implementation gives every vector's expected answer for the moment the vector states; a vector whose register has since changed what it shows is still answered for the `as_known_on` it states. The vectors are the contract: any implementation, in any language, is checked against them.
 
+A vector under `vectors/rows/` holds rows in the columns of a fault row instead, as an implementation published them or a reader seeded them, and lists the rules of 10.5 those rows break, an empty list where they break none. A checker finds exactly those rules broken, no more and no fewer.
+
 ## 12. Annexes
 
 An annex maps one register to the core: the register and its publisher; its identifiers for regulations, renditions and units; the two windows and where they are stated; how a withdrawn rendition is marked; the publisher's hash; what the register marks as a reference and what it leaves in plain text; how it records the end of a unit; where the authentic text is published; the register's own start; and what is unsettled. Every statement about the register cites the publisher's own documentation, with its address and the day it was read.
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.1, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.1>'. A section is cited by its number after the address: https://vlrs.org/v/0.1.0-beta.1#6.5. A released version stays unchanged at its own address.
+Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.2, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.2>'. A section is cited by its number after the address: https://vlrs.org/v/0.1.0-beta.2#6.5. A released version stays unchanged at its own address.

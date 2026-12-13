@@ -43,7 +43,7 @@ VLRS is for projects that formalise or check law, and for readers of their findi
 - [The core](core.md): the same in every jurisdiction
 - [`annexes/`](annexes): one annex per register, as markdown and as JSON
 - [`schema/`](schema): a citation, a reference with its resolution, the fields added to `formalisation.json`, the columns added to a fault row, and a test vector, in JSON Schema 2020-12
-- [`vectors/`](vectors): real cases from the Dutch register, frozen with the answer each must give and the publisher's files they rest on
+- [`vectors/`](vectors): real cases from the Dutch register, frozen with the answer each must give and the publisher's files they rest on, and in `vectors/rows/` rows that runs published or a reader seeded, each with the rules of core 10.5 it breaks
 - [`checker/`](checker): the standard's own checker
 - [`runs/`](runs): runs of VLRS on a register's law, and trial runs under no annex, which are not part of the standard
 
@@ -74,9 +74,10 @@ Both exit 0 when everything passes, 1 when a file fails and 2 when they couldn't
 - checks that each `reference_span` cuts an `<extref>` that names the target;
 - replays each resolution by the rules of core 6.5;
 - turns the fault vectors into fault rows and validates them against `fault-row.schema.json`;
+- tests each reference vector, each fault row it makes and each vector under `vectors/rows/` against the rules of core 10.5, where a vector of rows passes only if they break exactly the rules it lists;
 - runs negative controls that must be refused.
 
-The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. A file that names another version than the core's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read. A folder without `formalisation.json` that holds anything but the checker's own cache files is refused with exit 2, as `check law` refuses it. A trial run's folder, such as `runs/eu`, `runs/it`, `runs/uk` or `runs/ch`, is one of those: with no annex it has no `formalisation.json`, so neither checker reads it.
+The check of a run's folder reads `formalisation.json`, every fault row, every seeded control and every reference, each against its schema, offline. It checks a folder against the version the folder names, with that version's schemas from `releases/`, so a folder made under 0.1.0-beta.1 keeps passing as it did. From 0.1.0-beta.2 on, it also tests every row against the rules of core 10.5. A file that names another version than the folder's fails, as core 9 says. So does a missing file, and a `.jsonl` file the checker doesn't read. A folder without `formalisation.json` that holds anything but the checker's own cache files is refused with exit 2, as `check law` refuses it. A trial run's folder, such as `runs/eu`, `runs/it`, `runs/uk` or `runs/ch`, is one of those: with no annex it has no `formalisation.json`, so neither checker reads it.
 
 `checker/test` runs the checker's own tests. With `CHECK` set to the path of Checkable CLI's `check`, it also compares the two checkers' output on the Dutch run, line for line.
 
@@ -107,7 +108,7 @@ A document whose bytes don't match its fingerprint fails the check. A manifest t
 
 ## Citing
 
-'VLRS 0.1.0-beta.1, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out.
+'VLRS 0.1.0-beta.2, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.2>'. A released version stays unchanged at its own address, as core section 13 sets out.
 
 ## Changelog
 

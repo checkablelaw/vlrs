@@ -1,0 +1,164 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "one-id-twice",
+    "description": "Rows nl-ldl-0005 and nl-ldl-0008 of the Dutch run, seeded with the second row given the first one's id. They break rule 6.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from rows nl-ldl-0005 and nl-ldl-0008 of checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0005",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Wetboek van Militair Strafrecht (BWBR0001869), artikel 54",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001869&artikel=54&g=2026-12-09",
+                "words": "248a",
+                "target_citation": "Wetboek van Strafrecht (BWBR0001854), artikel 248a",
+                "explanation": "on 2013-07-01 the target rendition 2005-01-01_0..2019-01-01_0 has it printed. last printed in 2024-01-01_0, absent from 2024-07-01_0. broken_by: candidates inferred from commencement on that day (2024-07-01); the register does not state which act ended the unit. the source unit text has not changed since 2013-07-01",
+                "lean_decl": "r_BWBR0001869_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0001869",
+                "source_rendition": "2020-01-01_0",
+                "source_unit": "artikel 54",
+                "source_fingerprint": "sha256:d1f5d4c31761f857583e73d31db96222d2ea2b35f64340f6152a0650dd7d2772",
+                "source_span_start": 137742,
+                "source_span_end": 140131,
+                "reference_span_start": 138344,
+                "reference_span_end": 138473,
+                "source_in_force_from": "2013-07-01",
+                "target_regulation": "BWBR0001854",
+                "target_unit": "artikel 248a",
+                "target_last_rendition": "2024-01-01_0",
+                "target_ended_on": "2024-07-01",
+                "coverage_from": "2002-04-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "held_from": "2013-07-01",
+                "held_until": "2024-06-30",
+                "broken_by": [
+                    "stb-2024-59",
+                    "stb-2024-162"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2024-59",
+                            "stb-2024-162"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "resolved_at_other_date",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2013-25",
+                "target_first_missing_rendition": "2024-07-01_0",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false"
+            },
+            {
+                "id": "nl-ldl-0005",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Besluit op de Bijzondere Gerechtshoven (BWBR0002007), artikel 18",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0002007&artikel=18&g=2026-12-09",
+                "words": "artikelen 9b",
+                "target_citation": "Besluit rechtspositie rechterlijke ambtenaren (BWBR0006530), artikel 9b",
+                "explanation": "on 2002-01-01 the target rendition 2002-01-01_3..2003-10-01_3 has it printed. last printed in 2009-12-01_4, absent from 2010-07-01_3. broken_by: candidates inferred from commencement on that day (2010-07-01); the register does not state which act ended the unit. the source unit text has not changed since 2002-01-01",
+                "lean_decl": "r_BWBR0002007_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0002007",
+                "source_rendition": "2002-01-01_0",
+                "source_unit": "artikel 18",
+                "source_fingerprint": "sha256:4970607d4d915b4da9362ab40ac8f017ed14d4f1f9798b73d31da7ea8073523a",
+                "source_span_start": 61480,
+                "source_span_end": 66518,
+                "reference_span_start": 62495,
+                "reference_span_end": 62628,
+                "source_in_force_from": "2002-01-01",
+                "target_regulation": "BWBR0006530",
+                "target_unit": "artikel 9b",
+                "target_last_rendition": "2009-12-01_4",
+                "target_ended_on": "2010-07-01",
+                "coverage_from": "2002-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "held_from": "2002-01-01",
+                "held_until": "2010-06-30",
+                "broken_by": [
+                    "stb-2010-210"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "publisher_hash_differs",
+                        "algorithm": "sha512"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2010-210"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "resolved_at_other_date",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2001-614",
+                "target_first_missing_rendition": "2010-07-01_3",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "source /parts",
+                        "kind": "upstream_hash_differs"
+                    }
+                ]
+            }
+        ],
+        "fails": [
+            6
+        ]
+    }
+}

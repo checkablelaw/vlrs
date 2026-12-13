@@ -1,0 +1,80 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "source-after-the-moment",
+    "description": "Row c36744b8aecc of lean-swedish-law as published at commit 39390a7: S, 20 November 2026, is after D, 28 October 2026, and the row carries no not_commenced caveat. It breaks rule 4.",
+    "register": "rkrattsbaser",
+    "jurisdiction": "se",
+    "taken_on": "2026-12-13",
+    "taken_from": "github.com/GustavFredrikson/lean-swedish-law at 39390a7, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "c36744b8aecc",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Förordning (2001:911) om avgifter för prövning av ärenden hos Finansinspektionen, 5 a §",
+                "official_url": "https://rkrattsbaser.gov.se/sfst?bet=2001:911",
+                "words": "lagen (2014:275)",
+                "target_citation": "Lag (2014:275) om viss verksamhet med konsumentkrediter",
+                "explanation": "The target ended on 2025-07-01 (act_register); S is 2026-11-20. Dates come from the register: SFSR, the amendment register, and the repeal notes in the text as in force when read (SFST), at rkrattsbaser.gov.se. No text as it stood on S or on the end was read.",
+                "lean_decl": "SweLaw.F.F5",
+                "as_of": "2026-10-28",
+                "as_known_on": "2026-12-12",
+                "register": "rkrattsbaser",
+                "jurisdiction": "se",
+                "source_regulation": "SFS 2001:911",
+                "source_unit": "5 a §",
+                "target_regulation": "SFS 2014:275",
+                "source_in_force_from": "2026-11-20",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2025-07-01",
+                "broken_by": [
+                    "SFS 2025:596"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-12"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "dates_from": "register",
+                "s_from": "marker_and_register",
+                "end_from": "act_register",
+                "lean_swedish_law_commit": "35a4cefb3d9858358a713fc997a5a4baa41755c8",
+                "lean_swedish_law_line": 560,
+                "lean_swedish_law_result": "actInactive",
+                "lean_swedish_law_basis": "proved",
+                "register_reads": [
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=2001:911",
+                        "sha256": "sha256:d054f2c170b44b6b5728098106934c17b0f4edcc0b0db7bfa23cd4c26a0f7257",
+                        "read": "2026-12-12"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=2001:911",
+                        "sha256": "sha256:cd633b54fe8434947e08fb5a666d7b1bf23b78ecc87dab2fcff642fe1595f8f3",
+                        "read": "2026-12-12"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfst?bet=2014:275",
+                        "sha256": "sha256:591169b74bf415a838cc16bc6e657aff941f9fc990c0d54a23d21ace6de5037e",
+                        "read": "2026-12-12"
+                    },
+                    {
+                        "url": "https://rkrattsbaser.gov.se/sfsr?bet=2014:275",
+                        "sha256": "sha256:6bf454651bd33e3bdaef5f3d14e8213ca84c12c0459327d1497e0b981c4c14d2",
+                        "read": "2026-12-12"
+                    }
+                ]
+            }
+        ],
+        "fails": [
+            4
+        ]
+    }
+}

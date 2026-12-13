@@ -2,7 +2,18 @@
 
 ## [Unreleased]
 
+The folder names 0.1.0-beta.2. It is published for comment first, as the governance asks, and released after that.
+
+**Added**
+- Six rules every row meets, in a new core 10.5: the source rendition belongs to the citing act; the case follows from S and the end; a held window follows from both; S is not after D unless the source has not yet commenced, and W is not after S; no S taken from where the holdings start; no id twice. Each compares values a row states, so a program checks them from the rows alone. From 0.1.0-beta.2 on, the check tests every row against them, each row on a line of its own (core 9).
+- W, the words' day: the first day the source unit holds the words that make the reference. It's optional, beside S, with the case on W (core 6.3, 6.5). Where the case on S is `ended_before_source` and the case on W is `ended_after_source`, the reference was written while the target stood and kept after it ended. In the Italian trial run, 71 of 670 references to a repealed provision are `ended_before_source` on S, and only 11 on W.
+- A source unit whose S would be the first day of the earliest rendition held now states no S. It gives that day as `source_coverage_from` and is undetermined with `source_date_unknown` (core 6.3, 6.5).
+- `vectors/rows/`: 16 vectors of rows, each with the list of rules its rows break, empty where they break none. Every rule has at least one that passes and one that must fail. The must-fail rows include the 28 rows of lean-ch-law at d28884e and the 34 of lean-swiss-law at c6e7be6 whose source rendition came from the cited act, and row ch-lcl-298, whose S was a coverage start.
+
 **Changed**
+- A check runs against the version a folder names, with that version's schemas, so a folder made under 0.1.0-beta.1 passes as it did (core 9). Every published run does.
+- `ended_before_source` says the source kept a reference to a unit already gone, not that it was written after the end. Only W tells which (core 6.5).
+- Core 6.5 no longer says no live case of `printed_after_source` is known. The Italian trial run has 3.
 - The Italian trial run read Normattiva's notes to an article as the article's own text, so words quoted only in a note gave 8 rows a words' day they don't have. It now reads the article without its notes. No result or case changes; the rows that ended before both S and the words' day go from 12 to 11. It also stamped `tag_check.on` with the day it ran, not the run's day.
 - The EU trial run published wrong numbers, and they are corrected. Its S was sometimes a date the register lists under entry into force that isn't one: a day from which the act applies, before it was adopted, or the placeholder 1002-02-02. Where the register states several ends, it settled the row by the latest end, an end nobody had shown to hold. Now S is the earliest listed date on or after the act's own date, and several ends leave a row undetermined unless a reading of the repealing act settles which holds. 39 of 879 rows change case. References to an ended act go from 851 to 829, those with no clause on the repeal chain from 399 to 390, and undetermined rows from 28 to 50. `runs/eu/REPORT.md` gives the counts as they stand now and what each of the three faults changed.
 - The Swiss trial run missed articles whose number Fedlex splits over two elements. 3 of 304 rows change: dangling goes from 33 to 31, ended on the source's date from 9 to 11, and one end moves from 1 July 2021 to 1 January 2023.
@@ -15,6 +26,11 @@
 - The Swiss trial run's replay notes gave 1 509 requests and 446 for the pilot, where the rows name 1 507 and 443.
 - The EU trial run takes every reading of a repealing act from one file, `runs/eu/src/readings.json`, which the rows proposed to eu-law-lean and lean-eu-law build from too. 4 rows end one day earlier: the register gives the day the repeal took effect as the act's end of validity, and the run added a day. No case and no count changes. The report now says that an end no reading checked may be one day late, as it was for 26 of the 62 acts read that have one stated end.
 - The EU trial run gets three rules for the end of a cited act. Where the register states one end and the repeal clause the row quotes names that day or a later one, the clause's day is the end: 13 rows end one day earlier and 2 end on 1 January 2011, not 16 December 2010, with no case changing. A model's reading that says the register's end doesn't end the whole act takes the end away, and an end before the cited act's own date is no end: 5 rows become undetermined. Ended rows go from 835 to 830 and undetermined rows from 44 to 49; rows with no clause stay at 390. The Italian trial run's report and annex questions no longer say who decided how S is read.
+
+**Next, for 0.1.0-beta.3**
+- An end by a court ruling that the register doesn't carry, such as a constitutional court's or the CJEU's.
+- A reference that still resolves, but to a renumbered, different provision.
+- A reference to a whole act, which the core leaves out today.
 
 ## [0.1.0-beta.1] - 2026-12-13
 

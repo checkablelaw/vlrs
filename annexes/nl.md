@@ -1,6 +1,6 @@
 # Annex NL: the Netherlands (Basiswettenbestand)
 
-VLRS 0.1.0-beta.1. Draft for consultation. Not legal advice. The publisher's documentation was read on 10 December 2026, and each statement below cites the document it rests on. A statement found only by reading the register's files, not its documentation, is marked 'observed' and is mechanical.
+VLRS 0.1.0-beta.2. Draft for consultation. Not legal advice. The publisher's documentation was read on 10 December 2026, and each statement below cites the document it rests on. A statement found only by reading the register's files, not its documentation, is marked 'observed' and is mechanical.
 
 Not yet reviewed by the publisher or by anyone outside the drafters.
 

@@ -1,8 +1,8 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://vlrs.org/schema/0.1.0-beta.1/reference.schema.json",
+    "$id": "https://vlrs.org/schema/0.1.0-beta.2/reference.schema.json",
     "title": "VLRS reference with its resolution",
-    "description": "A link from a source unit to a target unit, who states it, and its resolution at a moment (core 0.1.0-beta.1, section 6).",
+    "description": "A link from a source unit to a target unit, who states it, and its resolution at a moment (core 0.1.0-beta.2, section 6).",
     "type": "object",
     "required": ["target", "asserted"],
     "additionalProperties": false,
@@ -81,10 +81,13 @@
             "properties": {
                 "result": {"enum": ["resolved", "undetermined", "dangling", "resolved_at_other_date"]},
                 "case": {"description": "For resolved_at_other_date only (6.5).", "enum": ["ended_after_source", "ended_on_source_date", "ended_before_source", "printed_after_source", "ended_before_coverage"]},
-                "because": {"description": "For undetermined only (6.5).", "enum": ["target_regulation_unknown", "target_not_in_register", "target_regulation_unread", "unit_ambiguous", "source_outside_units", "renditions_unread", "date_before_coverage", "source_before_coverage"]},
+                "because": {"description": "For undetermined only (6.5).", "enum": ["target_regulation_unknown", "target_not_in_register", "target_regulation_unread", "unit_ambiguous", "source_outside_units", "source_date_unknown", "renditions_unread", "date_before_coverage", "source_before_coverage"]},
                 "as_of": {"description": "D.", "$ref": "citation.schema.json#/$defs/date"},
                 "as_known_on": {"description": "K.", "$ref": "citation.schema.json#/$defs/date"},
                 "source_in_force_from": {"description": "S (6.3).", "$ref": "citation.schema.json#/$defs/date"},
+                "source_coverage_from": {"description": "The first day of the earliest held rendition of the source regulation (6.3).", "$ref": "citation.schema.json#/$defs/date"},
+                "words_in_source_from": {"description": "W, the words' day (6.3).", "$ref": "citation.schema.json#/$defs/date"},
+                "case_at_words": {"description": "The case on W (6.5).", "enum": ["ended_after_source", "ended_on_source_date", "ended_before_source"]},
                 "coverage": {"$ref": "#/$defs/coverage"},
                 "printed": {"description": "P: the in-force windows of the held renditions, shown on K, that print the target, merged where they touch (6.3).", "type": "array", "items": {"$ref": "citation.schema.json#/$defs/window"}},
                 "held": {"description": "The window the reference held (6.5).", "$ref": "citation.schema.json#/$defs/window"},
@@ -122,6 +125,14 @@
                 {
                     "if": {"required": ["because"], "properties": {"because": {"const": "source_before_coverage"}}},
                     "then": {"required": ["source_in_force_from"]}
+                },
+                {
+                    "if": {"required": ["because"], "properties": {"because": {"const": "source_date_unknown"}}},
+                    "then": {"properties": {"source_in_force_from": false}}
+                },
+                {
+                    "if": {"required": ["case_at_words"]},
+                    "then": {"required": ["words_in_source_from", "case"]}
                 },
                 {
                     "if": {"properties": {"result": {"const": "dangling"}}},

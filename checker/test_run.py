@@ -83,6 +83,34 @@ class RunFolder(unittest.TestCase):
         self.assertIn('ok   results/faults.jsonl line 1 against fault-row.schema.json\n', out)
         self.assertRegex(out, r'FAIL results/faults\.jsonl line 1 names the version checked, \S+\n    names 0\.1\.0-alpha\.1, not ')
 
+    def name_version(self, version):
+        for name in ('results/faults.jsonl', 'controls/seeded.jsonl'):
+            path = os.path.join(self.run, name)
+            with open(path, encoding='utf-8') as f:
+                rows = [json.loads(l) for l in f if l.strip()]
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(''.join(json.dumps({**r, 'standard': version}, ensure_ascii=False) + '\n' for r in rows))
+
+    def test_a_row_that_breaks_a_rule_fails_from_beta_2_on(self):
+        self.name_version('0.1.0-beta.2')
+        code, out = checker(self.run)
+        self.assertEqual(code, 0)
+        self.assertIn('ok   results/faults.jsonl line 1 meets the rules of 10.5\n', out)
+        self.assertIn('ok   results/references.jsonl line 1 meets the rules of 10.5\n', out)
+        self.assertIn('ok   every id once in the three files, rule 6 of 10.5\n', out)
+        self.edit_first_row(lambda r: r.update(as_of='1800-01-01'))
+        code, out = checker(self.run)
+        self.assertEqual(code, 1)
+        self.assertIn('ok   results/faults.jsonl line 1 against fault-row.schema.json\n', out)
+        self.assertRegex(out, r'FAIL results/faults\.jsonl line 1 meets the rules of 10\.5\n    rule 4: source_in_force_from \S+ is after as_of 1800-01-01 without not_commenced\n')
+
+    def test_a_folder_naming_beta_1_is_checked_against_beta_1(self):
+        self.edit_first_row(lambda r: r.update(as_of='1800-01-01'))
+        code, out = checker(self.run)
+        self.assertEqual(code, 0)
+        self.assertIn('ok   results/faults.jsonl line 1 names the version checked, 0.1.0-beta.1\n', out)
+        self.assertNotIn('10.5', out)
+
     def test_an_unknown_rows_file_fails(self):
         shutil.copy(os.path.join(self.run, 'results', 'faults.jsonl'), os.path.join(self.run, 'results', 'extra.jsonl'))
         code, out = checker(self.run)

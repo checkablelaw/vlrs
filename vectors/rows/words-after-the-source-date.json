@@ -1,0 +1,705 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "words-after-the-source-date",
+    "description": "Row nl-ldl-0006 of the Dutch run, seeded with a words' day of 1 January 2011, after its S of 10 October 2010. W is never after S. It breaks rule 4.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row nl-ldl-0006 of checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0006",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Schepenwet (BWBR0001876), artikel 69",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001876&artikel=69&g=2026-12-09",
+                "words": "afdeling 5.3 van de Algemene wet bestuursrecht",
+                "target_citation": "Algemene wet bestuursrecht (BWBR0005537), afdeling 5.3",
+                "explanation": "on 2010-10-10 the target rendition 2009-07-01_0..2026-11-10_0 has it absent. afdeling 5.3 was last printed in 2009-03-01_0 (in force until 2009-06-30); the source text came into force later, on 2010-10-10. broken_by: candidates inferred from commencement on that day (2009-07-01); the register does not state which act ended the unit",
+                "lean_decl": "r_BWBR0001876_ext_law_0_nodes",
+                "as_of": "2026-12-09",
+                "as_known_on": "2026-12-09",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0001876",
+                "source_rendition": "2026-07-01_0",
+                "source_unit": "artikel 69",
+                "source_fingerprint": "sha256:e4822c0fbb4d42bb78813d859e930b75d574e00e3a6419c38e659636b75e1e20",
+                "source_span_start": 376019,
+                "source_span_end": 385143,
+                "reference_span_start": 383291,
+                "reference_span_end": 383461,
+                "source_in_force_from": "2010-10-10",
+                "target_regulation": "BWBR0005537",
+                "target_unit": "afdeling 5.3",
+                "target_last_rendition": "2009-03-01_0",
+                "target_ended_on": "2009-07-01",
+                "coverage_from": "2002-04-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "broken_by": [
+                    "stb-2009-264",
+                    "stb-2008-551",
+                    "stb-2009-265"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-01-01",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-02-01",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-03-01",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-03-08",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-06-16",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-10-11",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-12-13",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2006-12-31",
+                        "shown_from": "2007-01-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-01-01",
+                        "shown_from": "2011-04-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-02-23",
+                        "shown_from": "2011-04-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2011-03-15",
+                        "shown_from": "2011-04-28"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-20",
+                        "shown_from": "2012-06-13"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2013-01-01",
+                        "shown_from": "2013-04-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2013-01-15",
+                        "shown_from": "2013-04-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2013-02-16",
+                        "shown_from": "2013-04-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2013-03-15",
+                        "shown_from": "2013-04-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2013-04-01",
+                        "shown_from": "2013-04-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-01",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-06",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-25",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-02-22",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-04-01",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2014-07-01",
+                        "shown_from": "2014-07-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-04-30",
+                        "shown_from": "2016-11-03"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-05-20",
+                        "shown_from": "2016-11-03"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2016-07-01",
+                        "shown_from": "2016-11-03"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-01-01",
+                        "shown_from": "2018-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-03-31",
+                        "shown_from": "2018-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-04-11",
+                        "shown_from": "2018-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-01",
+                        "shown_from": "2018-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-06-13",
+                        "shown_from": "2018-07-01"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-10",
+                        "shown_from": "2018-07-12"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-10",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-23",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-10-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-11-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2021-12-21",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-28",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-03-02",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-05",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-09",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-05-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-02",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-10-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-11-01",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2022-11-04",
+                        "shown_from": "2022-11-05"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2023-05-15",
+                        "shown_from": "2023-05-16"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2026-05-21",
+                        "shown_from": "2026-11-10"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2026-06-04",
+                        "shown_from": "2026-11-10"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2026-07-01",
+                        "shown_from": "2026-11-10"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2026-08-01",
+                        "shown_from": "2026-11-10"
+                    },
+                    {
+                        "kind": "retroactive",
+                        "in_force_from": "2026-08-15",
+                        "shown_from": "2026-11-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2009-264",
+                            "stb-2008-551",
+                            "stb-2009-265"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "removed_before_source",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2010-339",
+                "target_first_missing_rendition": "2009-07-01_0",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false",
+                "bron_caveats": [
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-01-01",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-02-01",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-03-01",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-03-08",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-06-16",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-10-11",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-12-13",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2006-12-31",
+                        "first_visible": "2007-01-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-01-01",
+                        "first_visible": "2011-04-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-02-23",
+                        "first_visible": "2011-04-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2011-03-15",
+                        "first_visible": "2011-04-28"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2012-01-20",
+                        "first_visible": "2012-06-13"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2013-01-01",
+                        "first_visible": "2013-04-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2013-01-15",
+                        "first_visible": "2013-04-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2013-02-16",
+                        "first_visible": "2013-04-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2013-03-15",
+                        "first_visible": "2013-04-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2013-04-01",
+                        "first_visible": "2013-04-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-01",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-06",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-01-25",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-02-22",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-04-01",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2014-07-01",
+                        "first_visible": "2014-07-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-04-30",
+                        "first_visible": "2016-11-03"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-05-20",
+                        "first_visible": "2016-11-03"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2016-07-01",
+                        "first_visible": "2016-11-03"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-01-01",
+                        "first_visible": "2018-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-03-31",
+                        "first_visible": "2018-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-04-11",
+                        "first_visible": "2018-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-05-01",
+                        "first_visible": "2018-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-06-13",
+                        "first_visible": "2018-07-01"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2018-07-10",
+                        "first_visible": "2018-07-12"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-10",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-07-23",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-10-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-11-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2021-12-21",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-01-28",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-03-02",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-05",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-04-09",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-05-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-08-02",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-10-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-11-01",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2022-11-04",
+                        "first_visible": "2022-11-05"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2023-05-15",
+                        "first_visible": "2023-05-16"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2026-05-21",
+                        "first_visible": "2026-11-10"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2026-06-04",
+                        "first_visible": "2026-11-10"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2026-07-01",
+                        "first_visible": "2026-11-10"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2026-08-01",
+                        "first_visible": "2026-11-10"
+                    },
+                    {
+                        "from": "target /contents per rendition",
+                        "kind": "retroactive",
+                        "in_force_from": "2026-08-15",
+                        "first_visible": "2026-11-10"
+                    }
+                ],
+                "words_in_source_from": "2011-01-01"
+            }
+        ],
+        "fails": [
+            4
+        ]
+    }
+}

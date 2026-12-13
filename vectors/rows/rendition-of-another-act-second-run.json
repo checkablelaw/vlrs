@@ -1,0 +1,1822 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "rendition-of-another-act-second-run",
+    "description": "The 34 rows lean-swiss-law published at commit c6e7be6 with the same fault: the source rendition is a file of another act than the one the row cites. They break rule 1.",
+    "register": "fedlex",
+    "jurisdiction": "ch",
+    "taken_on": "2026-12-13",
+    "taken_from": "github.com/jessems/lean-swiss-law at c6e7be6, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "jsl-113",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 922.31 art_10/para_1_bis",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1991/2304_2304_2304/de#art_10",
+                "target_citation": "SR 922.01 art_8_bis",
+                "explanation": "S (2015-07-15) is before the first version Fedlex holds of the target act (2018-03-01); the target is printed there, no note says it was inserted after S, and it is not printed from 2025-02-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 922.31",
+                "source_unit": "art_10/para_1_bis",
+                "source_fingerprint": "sha256:609771c0ade2e6222c9ddb43c5697818c9f9b8044d204099934e31f8ee757d6d",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20250201-de-xml-2.xml",
+                "target_regulation": "SR 922.01",
+                "target_unit": "art_8_bis",
+                "source_in_force_from": "2015-07-15",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2025-02-01",
+                "coverage_from": "2018-03-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2023-12-01",
+                "source_version_on_d": "2025-02-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:der Jagdverordnung;missing_level=art",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 12663,
+                "language": "de"
+            },
+            {
+                "id": "jsl-114",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 451.1 art_2/para_2",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1991/249_249_249/de#art_2",
+                "target_citation": "SR 451 art_3/para_4",
+                "explanation": "The target is not printed in the version of 2020-04-01; a note there says it was repealed from 2014-09-01. S is 2000-03-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 451.1",
+                "source_unit": "art_2/para_2",
+                "source_fingerprint": "sha256:fc02e7027ce78aaa04764170b0dc2fd983b6f00ccbee80f78c48241c650f15c2",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20250801-de-xml-4.xml",
+                "target_regulation": "SR 451",
+                "target_unit": "art_3/para_4",
+                "source_in_force_from": "2000-03-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2014-09-01",
+                "coverage_from": "2020-04-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2025-08-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:NHG.",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 12675,
+                "language": "de"
+            },
+            {
+                "id": "jsl-116",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 451.1 art_23/para_3",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1991/249_249_249/de#art_23",
+                "target_citation": "SR 451 art_3/para_4",
+                "explanation": "The target is not printed in the version of 2020-04-01; a note there says it was repealed from 2014-09-01. S is 1991-02-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 451.1",
+                "source_unit": "art_23/para_3",
+                "source_fingerprint": "sha256:fc02e7027ce78aaa04764170b0dc2fd983b6f00ccbee80f78c48241c650f15c2",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20250801-de-xml-4.xml",
+                "target_regulation": "SR 451",
+                "target_unit": "art_3/para_4",
+                "source_in_force_from": "1991-02-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2014-09-01",
+                "coverage_from": "2020-04-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2025-08-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:NHG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 12723,
+                "language": "de"
+            },
+            {
+                "id": "jsl-117",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 922.32 art_10/para_1_bis",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1991/298_298_298/de#art_10",
+                "target_citation": "SR 922.01 art_8_bis",
+                "explanation": "S (2015-07-15) is before the first version Fedlex holds of the target act (2018-03-01); the target is printed there, no note says it was inserted after S, and it is not printed from 2025-02-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 922.32",
+                "source_unit": "art_10/para_1_bis",
+                "source_fingerprint": "sha256:e57e26f6565e22e08e640d38a88e81fdc87bb5a34c8119b81598bb267c3c06d0",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20250201-de-xml-2.xml",
+                "target_regulation": "SR 922.01",
+                "target_unit": "art_8_bis",
+                "source_in_force_from": "2015-07-15",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2025-02-01",
+                "coverage_from": "2018-03-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2023-12-01",
+                "source_version_on_d": "2025-02-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:der Jagdverordnung;missing_level=art",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 12785,
+                "language": "de"
+            },
+            {
+                "id": "jsl-169",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.311 art_52_b",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1999/359/de#art_52_b",
+                "target_citation": "SR 142.31 art_22/para_3_bis",
+                "explanation": "The target is printed on S (2022-09-01) and not from 2026-06-12.",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.311",
+                "source_unit": "art_52_b",
+                "source_fingerprint": "sha256:46d3f6acb99ac6fe1a1b41711c074e3acf6a8bab8f883a5825dabfdc9d5cf936",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20260612-de-xml.xml",
+                "target_regulation": "SR 142.31",
+                "target_unit": "art_22/para_3_bis",
+                "source_in_force_from": "2022-09-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-06-12",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2026-06-01",
+                "source_version_on_d": "2026-06-12",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1999/358",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AsylG);missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 22338,
+                "language": "de"
+            },
+            {
+                "id": "jsl-170",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.311 art_52_c",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1999/359/de#art_52_c",
+                "target_citation": "SR 142.31 art_22/para_3_bis",
+                "explanation": "S (2019-03-01) is before the first version Fedlex holds of the target act (2021-01-01); the target is printed there, no note says it was inserted after S, and it is not printed from 2026-06-12. Also: S comes from an amendment note on the heading that holds the citing unit (s_from_container_note); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.311",
+                "source_unit": "art_52_c",
+                "source_fingerprint": "sha256:46d3f6acb99ac6fe1a1b41711c074e3acf6a8bab8f883a5825dabfdc9d5cf936",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20260612-de-xml.xml",
+                "target_regulation": "SR 142.31",
+                "target_unit": "art_22/para_3_bis",
+                "source_in_force_from": "2019-03-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-06-12",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2026-06-01",
+                "source_version_on_d": "2026-06-12",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1999/358",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AsylG);missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 22347,
+                "language": "de"
+            },
+            {
+                "id": "jsl-171",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.311 art_52_d",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1999/359/de#art_52_d",
+                "target_citation": "SR 142.31 art_22/para_3_bis",
+                "explanation": "S (2019-03-01) is before the first version Fedlex holds of the target act (2021-01-01); the target is printed there, no note says it was inserted after S, and it is not printed from 2026-06-12. Also: S comes from an amendment note on the heading that holds the citing unit (s_from_container_note); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.311",
+                "source_unit": "art_52_d",
+                "source_fingerprint": "sha256:46d3f6acb99ac6fe1a1b41711c074e3acf6a8bab8f883a5825dabfdc9d5cf936",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20260612-de-xml.xml",
+                "target_regulation": "SR 142.31",
+                "target_unit": "art_22/para_3_bis",
+                "source_in_force_from": "2019-03-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-06-12",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2026-06-01",
+                "source_version_on_d": "2026-06-12",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1999/358",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AsylG);missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 22350,
+                "language": "de"
+            },
+            {
+                "id": "jsl-172",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.311 art_52_e",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1999/359/de#art_52_e",
+                "target_citation": "SR 142.31 art_22/para_3_bis",
+                "explanation": "S (2019-03-01) is before the first version Fedlex holds of the target act (2021-01-01); the target is printed there, no note says it was inserted after S, and it is not printed from 2026-06-12. Also: S comes from an amendment note on the heading that holds the citing unit (s_from_container_note); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.311",
+                "source_unit": "art_52_e",
+                "source_fingerprint": "sha256:46d3f6acb99ac6fe1a1b41711c074e3acf6a8bab8f883a5825dabfdc9d5cf936",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20260612-de-xml.xml",
+                "target_regulation": "SR 142.31",
+                "target_unit": "art_22/para_3_bis",
+                "source_in_force_from": "2019-03-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-06-12",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2026-06-01",
+                "source_version_on_d": "2026-06-12",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1999/358",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AsylG);missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 22357,
+                "language": "de"
+            },
+            {
+                "id": "jsl-192",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 742.142.1 art_3/para_2/lbl_k",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2000/124/de#art_3",
+                "target_citation": "SR 742.141.1 art_8_b_8_c",
+                "explanation": "Fedlex holds no version of the target act on S (2013-07-01); its first is 2021-01-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 742.142.1",
+                "source_unit": "art_3/para_2/lbl_k",
+                "source_fingerprint": "sha256:ee0eecec75104d2d9e10a009e71c30b671aaceb3be1771c4b0720b726244343c",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20260701-de-xml-1.xml",
+                "target_regulation": "SR 742.141.1",
+                "target_unit": "art_8_b_8_c",
+                "source_in_force_from": "2013-07-01",
+                "undetermined_because": "source_before_coverage",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    },
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2021-01-01"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "undetermined",
+                "run_case": "target_before_coverage",
+                "source_version_on_d": "2026-07-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:EBV);",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 23387,
+                "language": "de"
+            },
+            {
+                "id": "jsl-201",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 172.220.114 art_16/para_2",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2001/487/de#art_16",
+                "target_citation": "SR 172.220.1 art_12/para_3",
+                "explanation": "Fedlex holds no version of the target act on S (2002-01-01); its first is 2021-01-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 172.220.114",
+                "source_unit": "art_16/para_2",
+                "source_fingerprint": "sha256:4eb36d68bfa41d6acc449dc5e6ca81ae0eb77373f8188dfe622aabf534f879a3",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-123-20240101-de-xml-14.xml",
+                "target_regulation": "SR 172.220.1",
+                "target_unit": "art_12/para_3",
+                "source_in_force_from": "2002-01-01",
+                "undetermined_because": "source_before_coverage",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    },
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2021-01-01"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "undetermined",
+                "run_case": "target_before_coverage",
+                "source_version_on_d": "2024-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2001/123",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BPG.;missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 25926,
+                "language": "de"
+            },
+            {
+                "id": "jsl-202",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 172.220.114 art_66",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2001/487/de#art_66",
+                "target_citation": "SR 172.220.1 art_26",
+                "explanation": "The target is not printed in the version of 2021-01-01; a note there says it was repealed from 2013-07-01. S is 2002-01-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 172.220.114",
+                "source_unit": "art_66",
+                "source_fingerprint": "sha256:4eb36d68bfa41d6acc449dc5e6ca81ae0eb77373f8188dfe622aabf534f879a3",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-123-20240101-de-xml-14.xml",
+                "target_regulation": "SR 172.220.1",
+                "target_unit": "art_26",
+                "source_in_force_from": "2002-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2013-07-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2024-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2001/123",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BPG)",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 26042,
+                "language": "de"
+            },
+            {
+                "id": "jsl-210",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 360.1 art_6/para_2/lbl_i",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2002/29/de#art_6",
+                "target_citation": "SR 120 art_2/para_2/lbl_a",
+                "explanation": "The target is printed on S (2022-06-01) and not from 2024-01-01.",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 360.1",
+                "source_unit": "art_6/para_2/lbl_i",
+                "source_fingerprint": "sha256:30a975ed830a8d4430b8564c4539aadf08c06a41b4cc4f066c558462bef9e5b1",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20230901-de-xml-4.xml",
+                "target_regulation": "SR 120",
+                "target_unit": "art_2/para_2/lbl_a",
+                "source_in_force_from": "2022-06-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2024-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2023-09-01",
+                "source_version_on_d": "2023-09-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BWIS",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 26975,
+                "language": "de"
+            },
+            {
+                "id": "jsl-217",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 842 art_59/para_4",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2003/423/de#art_59",
+                "target_citation": "SR 843 art_55",
+                "explanation": "The target is not printed in the version of 2009-03-21; a note there says it was repealed from 2008-08-01. S is 2003-10-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 842",
+                "source_unit": "art_59/para_4",
+                "source_fingerprint": "sha256:053e14c8e342403bcfcd4c9dd56c702bfb6413409528f1da824a909e7a416cf2",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20130101-de-xml-6.xml",
+                "target_regulation": "SR 843",
+                "target_unit": "art_55",
+                "source_in_force_from": "2003-10-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2008-08-01",
+                "coverage_from": "2009-03-21",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2013-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498",
+                "their_class": "target_repealed",
+                "their_ctx": "transitional_final",
+                "their_reason": "attached_name:WEG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 28285,
+                "language": "de"
+            },
+            {
+                "id": "jsl-225",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 955.23 art_1/para_2/lbl_a/lbl_10",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2004/626/de#art_1",
+                "target_citation": "SR 955.0 art_22_b",
+                "explanation": "The target is printed in none of the versions read (2020-02-18 2026-10-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 955.23",
+                "source_unit": "art_1/para_2/lbl_a/lbl_10",
+                "source_fingerprint": "sha256:0613de14bf2678b891817f66c8ab1a68f838b5288110d16fb12062a545858adf",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml",
+                "target_regulation": "SR 955.0",
+                "target_unit": "art_22_b",
+                "source_in_force_from": "2026-10-01",
+                "resolution": "dangling",
+                "coverage_from": "2020-02-18",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:GwG;;missing_level=art",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 30493,
+                "language": "de"
+            },
+            {
+                "id": "jsl-226",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 955.23 art_2/para/lbl_d_quater",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2004/626/de#art_2",
+                "target_citation": "SR 955.0 art_22_b",
+                "explanation": "The target is printed in none of the versions read (2020-02-18 2026-10-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 955.23",
+                "source_unit": "art_2/para/lbl_d_quater",
+                "source_fingerprint": "sha256:0613de14bf2678b891817f66c8ab1a68f838b5288110d16fb12062a545858adf",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml",
+                "target_regulation": "SR 955.0",
+                "target_unit": "art_22_b",
+                "source_in_force_from": "2026-10-01",
+                "resolution": "dangling",
+                "coverage_from": "2020-02-18",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:GwG;missing_level=art",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 30507,
+                "language": "de"
+            },
+            {
+                "id": "jsl-227",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 955.23 art_10/para_1/lbl_h",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2004/626/de#art_10",
+                "target_citation": "SR 955.0 art_22_b",
+                "explanation": "The target is printed in none of the versions read (2020-02-18 2026-10-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 955.23",
+                "source_unit": "art_10/para_1/lbl_h",
+                "source_fingerprint": "sha256:0613de14bf2678b891817f66c8ab1a68f838b5288110d16fb12062a545858adf",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml",
+                "target_regulation": "SR 955.0",
+                "target_unit": "art_22_b",
+                "source_in_force_from": "2026-10-01",
+                "resolution": "dangling",
+                "coverage_from": "2020-02-18",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:GwG:;missing_level=art",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 30566,
+                "language": "de"
+            },
+            {
+                "id": "jsl-241",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.513 art_16",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2006/303/de#art_16",
+                "target_citation": "SR 142.51 art_5/para_2",
+                "explanation": "The target is not printed in the version of 2026-11-01; a note there says it was repealed from 2006-05-29. S is 2026-11-01. Also: the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.513",
+                "source_unit": "art_16",
+                "source_fingerprint": "sha256:69d6d82e44cf17fd0049ffdb7b9721c74f48d5bdf6bd108edc7124e972f51841",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2006-301-20261101-de-xml.xml",
+                "target_regulation": "SR 142.51",
+                "target_unit": "art_5/para_2",
+                "source_in_force_from": "2026-11-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2006-05-29",
+                "coverage_from": "2020-04-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_before_source",
+                "source_version_on_d": "2026-11-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2006/301",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BGIAA)",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 35057,
+                "language": "de"
+            },
+            {
+                "id": "jsl-243",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 152.31 art_12_a",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2006/356/de#art_12_a",
+                "target_citation": "SR 152.3 art_10/para_14",
+                "explanation": "The target is printed in none of the versions read (2014-08-19 2023-09-01 2023-11-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 152.31",
+                "source_unit": "art_12_a",
+                "source_fingerprint": "sha256:d0c6dae451b525f928d6f8a3215a3e504e00381e5be287d44d7f99da654220e6",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-de-xml-7.xml",
+                "target_regulation": "SR 152.3",
+                "target_unit": "art_10/para_14",
+                "source_in_force_from": "2023-09-01",
+                "resolution": "dangling",
+                "coverage_from": "2014-08-19",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2023-11-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2006/355",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BGÖ);missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 35151,
+                "language": "de"
+            },
+            {
+                "id": "jsl-261",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 784.101.1 art_39_b/para_1",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2007/166/de#art_39_b",
+                "target_citation": "SR 784.104 art_54",
+                "explanation": "The target is printed on S (2021-01-01) and not from 2026-07-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 784.101.1",
+                "source_unit": "art_39_b/para_1",
+                "source_fingerprint": "sha256:c2567fd707f438eb57947d6dd5a0070b6052438af4bd97e9126fc07f36847944",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20260701-de-xml.xml",
+                "target_regulation": "SR 784.104",
+                "target_unit": "art_54",
+                "source_in_force_from": "2021-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-07-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2023-09-01",
+                "source_version_on_d": "2026-07-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AEFV",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 37703,
+                "language": "de"
+            },
+            {
+                "id": "jsl-262",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 784.101.1 art_39_b/para_2",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2007/166/de#art_39_b",
+                "target_citation": "SR 784.104 art_54",
+                "explanation": "The target is printed on S (2021-01-01) and not from 2026-07-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 784.101.1",
+                "source_unit": "art_39_b/para_2",
+                "source_fingerprint": "sha256:c2567fd707f438eb57947d6dd5a0070b6052438af4bd97e9126fc07f36847944",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20260701-de-xml.xml",
+                "target_regulation": "SR 784.104",
+                "target_unit": "art_54",
+                "source_in_force_from": "2021-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-07-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2023-09-01",
+                "source_version_on_d": "2026-07-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AEFV",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 37709,
+                "language": "de"
+            },
+            {
+                "id": "jsl-316",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 120.52 art_6/para_1",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2009/847/de#art_6",
+                "target_citation": "SR 120 art_11_13",
+                "explanation": "The target is not printed in the version of 2021-01-01; a note there says it was repealed from 2017-09-01. S is 2010-01-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 120.52",
+                "source_unit": "art_6/para_1",
+                "source_fingerprint": "sha256:f908a233329fcc6c4473ddbb3698069c8fd808a970f0f3204b01616f208cd1b4",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20240101-de-xml-5.xml",
+                "target_regulation": "SR 120",
+                "target_unit": "art_11_13",
+                "source_in_force_from": "2010-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2017-09-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2024-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:BWIS",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 47986,
+                "language": "de"
+            },
+            {
+                "id": "jsl-326",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 831.435.1 art_9/para_1",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2011/460/de#art_9",
+                "target_citation": "SR 831.441.1 art_48_f/para_5_7",
+                "explanation": "The target is printed in none of the versions read (2021-01-01 2024-01-01 2026-08-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 831.435.1",
+                "source_unit": "art_9/para_1",
+                "source_fingerprint": "sha256:166e46bbe7f9dfd4f8511dcce03c72639497adad8ac99427bcc1b47281960127",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20240101-de-xml-4.xml",
+                "target_regulation": "SR 831.441.1",
+                "target_unit": "art_48_f/para_5_7",
+                "source_in_force_from": "2024-01-01",
+                "resolution": "dangling",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2024-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:der Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 50872,
+                "language": "de"
+            },
+            {
+                "id": "jsl-359",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 211.432.11 art_10/para_1/lbl_b",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2013/3/de#art_10",
+                "target_citation": "SR 211.432.1 art_27/para_3",
+                "explanation": "The target is not printed in the version of 2024-01-01; a note there says it was repealed from 2020-07-01. S is 2024-01-01. Also: the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 211.432.11",
+                "source_unit": "art_10/para_1/lbl_b",
+                "source_fingerprint": "sha256:ff3dc0a303871ca4fe3d12101ce969ddf9564ea2b6913aaa998f0695eb100235",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2011-667-20240101-de-xml-7.xml",
+                "target_regulation": "SR 211.432.1",
+                "target_unit": "art_27/para_3",
+                "source_in_force_from": "2024-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2020-07-01",
+                "coverage_from": "2020-07-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_before_source",
+                "source_version_on_d": "2024-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2011/667",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:GBV;",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 56536,
+                "language": "de"
+            },
+            {
+                "id": "jsl-372",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.512 art_30/para_3",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2014/2/de#art_30",
+                "target_citation": "SR 142.20 art_105_107",
+                "explanation": "Fedlex holds no version of the target act on S (2014-01-20); its first is 2020-04-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.512",
+                "source_unit": "art_30/para_3",
+                "source_fingerprint": "sha256:cd31acb12d973286b7a96224962350dfd79a8972a39fdd52d0c579a255e60242",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20261101-de-xml-2.xml",
+                "target_regulation": "SR 142.20",
+                "target_unit": "art_105_107",
+                "source_in_force_from": "2014-01-20",
+                "undetermined_because": "source_before_coverage",
+                "coverage_from": "2020-04-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    },
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2020-04-01"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "undetermined",
+                "run_case": "target_before_coverage",
+                "source_version_on_d": "2026-11-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2007/758",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:AIG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 59250,
+                "language": "de"
+            },
+            {
+                "id": "jsl-379",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 955.01 art_1/para/lbl_a_ter/lbl_2",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2015/791/de#art_1",
+                "target_citation": "SR 955.0 art_2/para_3_quater",
+                "explanation": "The target is printed in none of the versions read (2020-02-18 2026-10-01). Also: a dangling result rests on the versions read: S, D and the steps of the search (checked_dates_only).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 955.01",
+                "source_unit": "art_1/para/lbl_a_ter/lbl_2",
+                "source_fingerprint": "sha256:a406dc93b18940b1e2f68a32f9e7a46a582f214a716aa20a61f15e94f69583f5",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml",
+                "target_regulation": "SR 955.0",
+                "target_unit": "art_2/para_3_quater",
+                "source_in_force_from": "2026-10-01",
+                "resolution": "dangling",
+                "coverage_from": "2020-02-18",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "dangling",
+                "run_case": "not_printed",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:GwG;;missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 62542,
+                "language": "de"
+            },
+            {
+                "id": "jsl-380",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 955.01 art_20/para_3",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2015/791/de#art_20",
+                "target_citation": "SR 955.23 art_3_a/para_3",
+                "explanation": "The target is printed on S (2020-01-01) and not from 2026-10-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 955.01",
+                "source_unit": "art_20/para_3",
+                "source_fingerprint": "sha256:a406dc93b18940b1e2f68a32f9e7a46a582f214a716aa20a61f15e94f69583f5",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20261001-de-xml.xml",
+                "target_regulation": "SR 955.23",
+                "target_unit": "art_3_a/para_3",
+                "source_in_force_from": "2020-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-10-01",
+                "coverage_from": "2020-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2024-01-01",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2004/626",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:der Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei.;missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 62619,
+                "language": "de"
+            },
+            {
+                "id": "jsl-387",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 415.11 art_6/para",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2016/597/de#art_6",
+                "target_citation": "SR 415.1 art_4",
+                "explanation": "The target is printed on S (2016-11-01) and not from 2023-09-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 415.11",
+                "source_unit": "art_6/para",
+                "source_fingerprint": "sha256:51b83ae59eb83d848e526ccf73f703cce8ea730458dedf0c8ce75fafb2df727b",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-596-20250101-de-xml-1.xml",
+                "target_regulation": "SR 415.1",
+                "target_unit": "art_4",
+                "source_in_force_from": "2016-11-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2023-09-01",
+                "coverage_from": "2016-11-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2022-01-01",
+                "source_version_on_d": "2025-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2016/596",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:IBSG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 65851,
+                "language": "de"
+            },
+            {
+                "id": "jsl-388",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 415.11 art_8/para",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2016/597/de#art_8",
+                "target_citation": "SR 415.1 art_4",
+                "explanation": "The target is printed on S (2016-11-01) and not from 2023-09-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 415.11",
+                "source_unit": "art_8/para",
+                "source_fingerprint": "sha256:51b83ae59eb83d848e526ccf73f703cce8ea730458dedf0c8ce75fafb2df727b",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-596-20250101-de-xml-1.xml",
+                "target_regulation": "SR 415.1",
+                "target_unit": "art_4",
+                "source_in_force_from": "2016-11-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2023-09-01",
+                "coverage_from": "2016-11-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2022-01-01",
+                "source_version_on_d": "2025-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2016/596",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:IBSG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 65852,
+                "language": "de"
+            },
+            {
+                "id": "jsl-389",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 415.11 art_14/para",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2016/597/de#art_14",
+                "target_citation": "SR 415.1 art_4",
+                "explanation": "The target is printed on S (2016-11-01) and not from 2023-09-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 415.11",
+                "source_unit": "art_14/para",
+                "source_fingerprint": "sha256:51b83ae59eb83d848e526ccf73f703cce8ea730458dedf0c8ce75fafb2df727b",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-596-20250101-de-xml-1.xml",
+                "target_regulation": "SR 415.1",
+                "target_unit": "art_4",
+                "source_in_force_from": "2016-11-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2023-09-01",
+                "coverage_from": "2016-11-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2022-01-01",
+                "source_version_on_d": "2025-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2016/596",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:IBSG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 65854,
+                "language": "de"
+            },
+            {
+                "id": "jsl-404",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 824.012.2 art_14_a/para_3",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2017/745/de#art_14_a",
+                "target_citation": "SR 910.13 art_63_64",
+                "explanation": "The target is not printed in the version of 2026-01-01; a note there says it was repealed from 2026-01-01. S is 2026-01-01. Also: the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 824.012.2",
+                "source_unit": "art_14_a/para_3",
+                "source_fingerprint": "sha256:731e109f85166603775acbad69dc9c104b0c189325517cdf44b926515c807c14",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20260101-de-xml-14.xml",
+                "target_regulation": "SR 910.13",
+                "target_unit": "art_63_64",
+                "source_in_force_from": "2026-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_on_source_date",
+                "target_ended_on": "2026-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_on_source_date",
+                "source_version_on_d": "2026-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2013/765",
+                "their_class": "target_repealed",
+                "their_ctx": "transitional_final",
+                "their_reason": "attached_name:DZV",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 70016,
+                "language": "de"
+            },
+            {
+                "id": "jsl-410",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 730.010.1 art_5/para_1",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2017/764/de#art_5",
+                "target_citation": "SR 734.71 art_8_a_sexies/para_5",
+                "explanation": "The target is printed on S (2025-01-01) and not from 2026-01-01.",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 730.010.1",
+                "source_unit": "art_5/para_1",
+                "source_fingerprint": "sha256:fa1e9b45ef518ee2d46ac4d18e4ee1183a79b98ebd2fb0c3af3b80338ff09cb8",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-226-20250101-de-xml-1.xml",
+                "target_regulation": "SR 734.71",
+                "target_unit": "art_8_a_sexies/para_5",
+                "source_in_force_from": "2025-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2026-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "target_last_printed": "2025-03-01",
+                "source_version_on_d": "2025-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+                "their_class": "target_missing",
+                "their_ctx": "body",
+                "their_reason": "attached_name:der Stromversorgungsverordnung;missing_level=abs",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 70535,
+                "language": "de"
+            },
+            {
+                "id": "jsl-479",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 952.0 art_39/para",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/de#art_39",
+                "target_citation": "SR 220 art_752..art_760",
+                "explanation": "Fedlex prints the target on D. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes). For a range of articles, the reference counts as printed when any article in the range is printed.",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 952.0",
+                "source_unit": "art_39/para",
+                "source_fingerprint": "sha256:7f1c17e0f2bbf754ce629109fd696b8449c8922df7250b4c4bb376ee877ea584",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/de/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-de-xml-5.xml",
+                "target_regulation": "SR 220",
+                "target_unit": "art_752..art_760",
+                "source_in_force_from": "2015-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved",
+                "run_case": "printed_on_d",
+                "source_version_on_d": "2026-10-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:des Obligationenrechts).",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 81946,
+                "language": "de"
+            },
+            {
+                "id": "jsl-484",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 311.0 art_264_n/para/lbl_f",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_264_n",
+                "target_citation": "SR 173.32 art_12",
+                "explanation": "The target is not printed in the version of 2021-01-01; a note there says it was repealed from 2011-12-05. S is 2011-01-01. Also: S comes from an amendment note on the heading that holds the citing unit (s_from_container_note); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 311.0",
+                "source_unit": "art_264_n/para/lbl_f",
+                "source_fingerprint": "sha256:1bcc8bd6d5654c53d3392e922a9f8f657ecd12e44d17a3d14d686f17cd90010b",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2006-352-20261101-de-xml.xml",
+                "target_regulation": "SR 173.32",
+                "target_unit": "art_12",
+                "source_in_force_from": "2011-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "target_ended_on": "2011-12-05",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_after_source",
+                "source_version_on_d": "2026-11-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2006/352",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:des Verwaltungsgerichtsgesetzes",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 82510,
+                "language": "de"
+            },
+            {
+                "id": "jsl-492",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 831.10 art_33_bis/para_3",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_33_bis",
+                "target_citation": "SR 831.20 art_39/para_2",
+                "explanation": "The target is not printed in the version of 2021-01-01; a note there says it was repealed from 1997-01-01. S is 1997-01-01. Also: S comes from the amendment notes of the citing unit, because Fedlex holds no earlier version (s_from_notes); the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 831.10",
+                "source_unit": "art_33_bis/para_3",
+                "source_fingerprint": "sha256:92acf599e5ad9b43b2e31e01527a907d2c763795e7d61e6e323593bf56ab415c",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20260101-de-xml-8.xml",
+                "target_regulation": "SR 831.20",
+                "target_unit": "art_39/para_2",
+                "source_in_force_from": "1997-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_on_source_date",
+                "target_ended_on": "1997-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_on_source_date",
+                "source_version_on_d": "2026-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "attached_name:des IVG",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 83127,
+                "language": "de"
+            }
+        ],
+        "fails": [
+            1
+        ]
+    }
+}

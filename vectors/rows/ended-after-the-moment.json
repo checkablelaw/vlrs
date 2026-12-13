@@ -1,0 +1,86 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "ended-after-the-moment",
+    "description": "Row nl-ldl-0005 of the Dutch run, seeded with D moved to 1 January 2024. Its target_ended_on, 1 July 2024, then lies after D, so the target was still printed on D. It breaks rule 2.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-13",
+    "taken_from": "seeded from row nl-ldl-0005 of checkablelaw/vlrs at e574f66, runs/nl/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "nl-ldl-0005",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "Wetboek van Militair Strafrecht (BWBR0001869), artikel 54",
+                "official_url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001869&artikel=54&g=2026-12-09",
+                "words": "248a",
+                "target_citation": "Wetboek van Strafrecht (BWBR0001854), artikel 248a",
+                "explanation": "on 2013-07-01 the target rendition 2005-01-01_0..2019-01-01_0 has it printed. last printed in 2024-01-01_0, absent from 2024-07-01_0. broken_by: candidates inferred from commencement on that day (2024-07-01); the register does not state which act ended the unit. the source unit text has not changed since 2013-07-01",
+                "lean_decl": "r_BWBR0001869_ext_law_0_nodes",
+                "as_of": "2024-01-01",
+                "as_known_on": "2024-01-01",
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "source_regulation": "BWBR0001869",
+                "source_rendition": "2020-01-01_0",
+                "source_unit": "artikel 54",
+                "source_fingerprint": "sha256:d1f5d4c31761f857583e73d31db96222d2ea2b35f64340f6152a0650dd7d2772",
+                "source_span_start": 137742,
+                "source_span_end": 140131,
+                "reference_span_start": 138344,
+                "reference_span_end": 138473,
+                "source_in_force_from": "2013-07-01",
+                "target_regulation": "BWBR0001854",
+                "target_unit": "artikel 248a",
+                "target_last_rendition": "2024-01-01_0",
+                "target_ended_on": "2024-07-01",
+                "coverage_from": "2002-04-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_after_source",
+                "held_from": "2013-07-01",
+                "held_until": "2024-06-30",
+                "broken_by": [
+                    "stb-2024-59",
+                    "stb-2024-162"
+                ],
+                "broken_by_basis": "inferred",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    },
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "act_inferred",
+                        "acts": [
+                            "stb-2024-59",
+                            "stb-2024-162"
+                        ]
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "tag_number_in_words": true,
+                "outcome": "resolved_at_other_date",
+                "rule_agrees": "true",
+                "source_predates_coverage": "false",
+                "source_amended_by": "stb-2013-25",
+                "target_first_missing_rendition": "2024-07-01_0",
+                "target_marker_only": "false",
+                "target_ended_on_depends_on_k": "false"
+            }
+        ],
+        "fails": [
+            2
+        ]
+    }
+}

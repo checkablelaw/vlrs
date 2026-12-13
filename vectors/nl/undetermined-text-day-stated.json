@@ -1,5 +1,5 @@
 {
-    "standard": "0.1.0-beta.1",
+    "standard": "0.1.0-beta.2",
     "name": "undetermined-text-day-stated",
     "description": "Article II of the act amending the Environmental Management Act on waste water cites article 10.16c of the Environmental Management Act, by a reference the register marks in the text. The source's text applies from 1 March 1996. The register's coverage of the target starts on 1 April 2002, and its first rendition prints article 10.16c with an in-force day of 1 March 1996 stated on the article itself. The result stays undetermined: the printed days come from held renditions only, and the stated day is reported beside them as target_text_in_force_from.",
     "register": "bwb",
