@@ -125,7 +125,7 @@ def german_date(s):
 
 
 def designation(num):
-    n = plain(num).replace('Art.', '').strip().rstrip('.').strip()
+    n = re.sub(r'^Art\s*\.', '', plain(num).strip()).strip().rstrip('.').strip()
     return re.sub(r'\s+', '', n).lower()
 
 

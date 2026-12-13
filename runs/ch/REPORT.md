@@ -6,7 +6,7 @@ This is a trial run under no annex, not reviewed. VLRS 0.1.0-beta.1 has an annex
 
 This is the notice that Art. 49 para. 1 let. c of the Swiss Publications Ordinance (PublV) asks of anyone who reuses Fedlex's data: this is not an official publication, and only the Federal Chancellery's publication is authoritative.
 
-lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snapshot of 11 December 2026. This run reads every one of them against Fedlex's dated consolidations, in German, and asks when the reference broke. **172 cite a unit that was in force when the citing text took its words and ended later. 46 cite a unit that had already ended before that day (37) or ended on it (9). 33 cite a unit or act that no version read prints. 53 can't be dated**, 52 of them because Fedlex's versions of the cited act start after the citing text took its words. lean-ch-law's data states none of these four. The results are mechanical: a program computed them from Fedlex's versions, notes and act dates. Every comparison with lean-ch-law's own verdicts and notes below is reading.
+lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snapshot of 11 December 2026. This run reads every one of them against Fedlex's dated consolidations, in German, and asks when the reference broke. **172 cite a unit that was in force when the citing text took its words and ended later. 48 cite a unit that had already ended before that day (37) or ended on it (11). 31 cite a unit or act that no version read prints. 53 can't be dated**, 52 of them because Fedlex's versions of the cited act start after the citing text took its words. lean-ch-law's data states none of these four. The results are mechanical: a program computed them from Fedlex's versions, notes and act dates. Every comparison with lean-ch-law's own verdicts and notes below is reading.
 
 ## What was checked
 
@@ -30,8 +30,8 @@ Every row's requests are in `results/rows.jsonl`. The program is in `src/`.
 |---|---|---:|
 | resolved at another date | ended after the source | 172 |
 | | ended before the source | 37 |
-| | ended on the source's date | 9 |
-| dangling | not printed in any version read | 27 |
+| | ended on the source's date | 11 |
+| dangling | not printed in any version read | 25 |
 | | no act under the SR number | 6 |
 | undetermined | the cited act's versions start after S | 52 |
 | | the citing unit's notes give no date | 1 |
@@ -40,15 +40,17 @@ By lean-ch-law's verdict, counted:
 
 | Their verdict | Ended after | Ended before or on | Dangling | Undetermined | Rows |
 |---|---:|---:|---:|---:|---:|
-| confirmed | 133 | 30 | 20 | 28 | 211 |
+| confirmed | 133 | 32 | 18 | 28 | 211 |
 | known | 21 | 6 | 4 | 17 | 48 |
 | not an error | 18 | 6 | 6 | 3 | 33 |
 | false positive | 0 | 4 | 3 | 5 | 12 |
-| all | 172 | 46 | 33 | 53 | 304 |
+| all | 172 | 48 | 31 | 53 | 304 |
+
+These counts are corrected. Some Fedlex files split an article's number over two elements, as in 'Art' and '. 31a', and the program didn't find those articles. 3 rows change. Rows 194 and 203 move from dangling to ended on the source's date, 1 January 2025: Art. 31a para. 3 of the PBG was last printed in the version of 1 September 2023. Row 037's end moves from 1 July 2021 to 1 January 2023, the day Fedlex notes Art. 663b<sup>bis</sup> OR as repealed. Mechanical.
 
 ## Against lean-ch-law's notes and verdicts (reading)
 
-**Where his notes give an end date, most agree with ours.** Of the 218 rows with an end, lean-ch-law's note gives a date or year for the end in 162. In 130 the date matches ours, such as Art. 61a RVOG, Art. 12 VGG and Art. 50 StBOG, all repealed on 5 December 2011 (rows 074, 076 and 090). Of the other 32, 8 match a date of another event, such as the year the cited act was adopted, and 1 (row 093) falls inside our window: the German XML versions of the ZGB jump from 2011 to 2021, so our end is 'between 2011 and 2021', and his 2013 fits.
+**Where his notes give an end date, most agree with ours.** Of the 220 rows with an end, lean-ch-law's note gives a date or year for the end in 164. In 132 the date matches ours, such as Art. 61a RVOG, Art. 12 VGG and Art. 50 StBOG, all repealed on 5 December 2011 (rows 074, 076 and 090). Of the other 32, 8 match a date of another event, such as the year the cited act was adopted, and 1 (row 093) falls inside our window: the German XML versions of the ZGB jump from 2011 to 2021, so our end is 'between 2011 and 2021', and his 2013 fits.
 
 **Three clusters differ.**
 
@@ -72,7 +74,7 @@ Before this run, a pilot read 60 of the same rows, drawn with `random.Random(202
 
 ## Does the method hold
 
-It holds, with two changes from the Dutch method, both because Fedlex's German XML starts late. For 187 of the 304 rows, the citing unit already has its present words in the first version Fedlex holds, so S comes from its notes. And where the XML skips years, an end found between two versions is a window: 91 ends are, 26 of them wider than a year and 7 wider than three years. The notes are regular enough for a program to read, but a date read from a note is weaker than a version boundary, so each such row says so in its caveats.
+It holds, with two changes from the Dutch method, both because Fedlex's German XML starts late. For 187 of the 304 rows, the citing unit already has its present words in the first version Fedlex holds, so S comes from its notes. And where the XML skips years, an end found between two versions is a window: 93 ends are, 28 of them wider than a year and 7 wider than three years. The notes are regular enough for a program to read, but a date read from a note is weaker than a version boundary, so each such row says so in its caveats.
 
 ## Limits
 
