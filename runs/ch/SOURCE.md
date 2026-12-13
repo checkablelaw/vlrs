@@ -1,6 +1,6 @@
 # Source: lean-ch-law
 
-`swissspidy/lean-ch-law`, <https://github.com/swissspidy/lean-ch-law>, Apache-2.0 (its `LICENSE`). I read it and didn't change or run it.
+`swissspidy/lean-ch-law`, <https://github.com/swissspidy/lean-ch-law>, Apache-2.0 (its `LICENSE`). The run read it and didn't change or run it.
 
 - The run read commit `1891a1c3f0ce0a71ee5aaf1029f02d84462d35bf`, head of `main` on 11 December 2026, 20:52 UTC by `git ls-remote`. Its tarball came from codeload.github.com with GET only (sha256 `fa4bb93c84870fcc232bd4c0e2042274c25c7fa8064dfec52f39f72d273a8030`), unpacked read-only.
 - The pilot read the earlier head, commit `e852623d667b84da550221ce950f7663da3ec2a5`, fetched the same way at 15:05 UTC (sha256 `ef5094150cdc3d2cf6d64188a9047ae0a4af1c17a70296f814bcd5bd5ee0c95a`).
@@ -37,7 +37,7 @@ The pilot, in `pilot/`, drew 60 of the same 304 with `random.Random(20261211).sa
 
 ## Two more Swiss lists, read and not used
 
-Both are MIT ('Copyright (c) 2026 lean-swiss-law contributors'), which GitHub reports as `NOASSERTION`. I read their licence, their file list and the first 2 KB of one results file each, on 11 December 2026, 15:16 UTC, and ran nothing on them.
+Both are MIT ('Copyright (c) 2026 lean-swiss-law contributors'), which GitHub reports as `NOASSERTION`. The run read their licence, their file list and the first 2 KB of one results file each, on 11 December 2026, 15:16 UTC, and ran nothing on them.
 
 - `johnb8005/lean-swiss-law`, tree `7e4ed5b97739d59c21a83ffd03b03b24d14c8549`. `results/faults-cites.csv` (738 711 bytes) has the columns `lang, sr, eli, version, site, cited_article, class, context`. A row names the citing act by SR number and ELI, the version as a date (`20160721`), the site (`body:1`), the cited article and a class such as `international-beyondRange`. It names no target act beside the citing one.
 - `jessems/lean-swiss-law`, tree `4a90f959106a69e9a1cebd9beb8e156c5c239f6b`. `results/anomalies.csv` (2 248 665 bytes) has the columns `actid, sr, lang, source, type, eid, detail`, with types such as `ref_without_target`. It also covers cantonal law under `results/cantons/`.

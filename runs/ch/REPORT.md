@@ -92,7 +92,11 @@ It holds, with two changes from the Dutch method, both because Fedlex's German X
 - A dangling row rests on the versions read: S, D and the steps of the search (`checked_dates_only`).
 - S from a note assumes Fedlex notes every change to the unit. A unit unchanged since the act entered into force gets that date.
 - A footnote link is the publisher's pointer today. The run follows it only when the linked act was in force on S.
-- The comparison with lean-ch-law's verdicts and notes is my reading of its `review`, `significance` and `review_note` fields.
+- The comparison with lean-ch-law's verdicts and notes is a model's reading of its `review`, `significance` and `review_note` fields.
+
+## Who read
+
+No person read a unit, a note or a row for this run. An AI model working as an agent for Steddle did every reading in it: the comparison with lean-ch-law's notes and verdicts above, and the checks of single rows against Fedlex's texts and notes, such as rows 243, 272 and 274. The sessions that worked on the run on 13 December ran Anthropic's Claude Opus 5.5. Which model ran the earlier sessions isn't recorded. No record shows that Mischa Sigtermans, who drafts VLRS, read any of these units or rows.
 
 ## Files
 
