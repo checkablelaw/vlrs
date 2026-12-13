@@ -1,0 +1,172 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "resolved",
+    "description": "Article 54 of the Military Criminal Code cites article 248a of the Criminal Code, by a reference the register marks in the text. On 1 January 2020 the rendition of the Criminal Code in force prints article 248a.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001854",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/manifest.xml",
+            "fingerprint": "sha256:0aea5a918e8c1378a8cd9c1ca7f26de3be36eb1074cb9e051cd6b1676ada1090",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001854",
+            "rendition": "2020-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2020-01-01_0/xml/BWBR0001854_2020-01-01_0.xml",
+            "fingerprint": "sha256:a3ebca0a138f59cad1af3c9847e4478dd110ba369065488b1a65dff2ae6791ca"
+        },
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001869",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001869/manifest.xml",
+            "fingerprint": "sha256:cf1c5b5a0dc4f0fbdd003b74fd6f90f8c4d1b05cf2c57ec73d74418a602bc299",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001869",
+            "rendition": "2020-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001869/2020-01-01_0/xml/BWBR0001869_2020-01-01_0.xml",
+            "fingerprint": "sha256:d1f5d4c31761f857583e73d31db96222d2ea2b35f64340f6152a0650dd7d2772"
+        }
+    ],
+    "expected": {
+        "reference": {
+            "source": {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0001869",
+                "rendition": "2020-01-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "54"
+                },
+                "fingerprint": "sha256:d1f5d4c31761f857583e73d31db96222d2ea2b35f64340f6152a0650dd7d2772",
+                "span": {
+                    "start": 137742,
+                    "end": 140131,
+                    "fingerprint": "sha256:d0558899c450a7ef8d1a7d783404a0f824702aa4ddce31847d15a06fc968b839"
+                },
+                "in_force": {
+                    "from": "2020-01-01"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001869/2020-01-01_0/xml/BWBR0001869_2020-01-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "421b400977dc082bf2489fa40355036bfb327104ae90b23d42dcbaeaae03a24ab5e42a8a8144e9d85ef395cf4535999a4d5a2bb346ec50f0c8e491235a01ed4e"
+                },
+                "shown": {
+                    "from": "2020-01-01"
+                },
+                "as_of": "2020-01-01",
+                "as_known_on": "2020-01-01",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            "reference_span": {
+                "start": 138344,
+                "end": 138473
+            },
+            "target": {
+                "register": "bwb",
+                "regulation": "BWBR0001854",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "248a"
+                },
+                "identifier": "jci1.3:c:BWBR0001854&artikel=248a"
+            },
+            "asserted": "register",
+            "tag_check": {
+                "number_in_words": true,
+                "basis": "mechanical",
+                "on": "2026-12-11"
+            },
+            "resolution": {
+                "result": "resolved",
+                "as_of": "2020-01-01",
+                "as_known_on": "2020-01-01",
+                "source_in_force_from": "2013-07-01",
+                "coverage": {
+                    "from": "2002-04-01",
+                    "held": 126,
+                    "named": 126
+                },
+                "printed": [
+                    {
+                        "from": "2002-04-01",
+                        "until": "2024-06-30"
+                    }
+                ],
+                "held": {
+                    "from": "2013-07-01",
+                    "until": "2024-06-30"
+                },
+                "basis": "mechanical",
+                "target_citation": {
+                    "register": "bwb",
+                    "jurisdiction": "nl",
+                    "regulation": "BWBR0001854",
+                    "rendition": "2020-01-01_0",
+                    "unit": {
+                        "kind": "artikel",
+                        "number": "248a"
+                    },
+                    "fingerprint": "sha256:a3ebca0a138f59cad1af3c9847e4478dd110ba369065488b1a65dff2ae6791ca",
+                    "span": {
+                        "start": 1581036,
+                        "end": 1583333,
+                        "fingerprint": "sha256:52e7769373de4636c76821900b982c71de5bf91b799596b784786b5790acaed3"
+                    },
+                    "in_force": {
+                        "from": "2020-01-01",
+                        "until": "2020-06-30"
+                    },
+                    "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2020-01-01_0/xml/BWBR0001854_2020-01-01_0.xml",
+                    "publisher_hash": {
+                        "algorithm": "sha512",
+                        "value": "3e2ca33a5f54ab2c3e34bf123f90525097f8b92dd5b5910b209fea4ca5892c0ae807cd1885e5329944f4944f3dcbc20dacfbb6daa92831e63455554aebfe57a1"
+                    },
+                    "shown": {
+                        "from": "2020-01-01"
+                    },
+                    "as_of": "2020-01-01",
+                    "as_known_on": "2020-01-01",
+                    "caveats": [
+                        {
+                            "kind": "windows_as_stated_now",
+                            "manifest_read_on": "2026-12-10"
+                        },
+                        {
+                            "kind": "not_authentic",
+                            "authentic_in": [
+                                "Staatsblad",
+                                "Staatscourant",
+                                "Tractatenblad"
+                            ]
+                        }
+                    ],
+                    "basis": "mechanical"
+                }
+            }
+        }
+    }
+}

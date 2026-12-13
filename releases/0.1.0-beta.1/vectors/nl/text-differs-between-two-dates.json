@@ -1,0 +1,137 @@
+{
+    "standard": "0.1.0-beta.1",
+    "name": "text-differs-between-two-dates",
+    "description": "Article 248a of the Criminal Code on 1 January 2018 and on 1 January 2020, each as the register showed it on the same day. The two dates resolve to two renditions, and the words of the article differ: the text in force from 1 March 2019 replaced the one in force from 1 January 2005.",
+    "register": "bwb",
+    "jurisdiction": "nl",
+    "taken_on": "2026-12-10",
+    "sources": [
+        {
+            "role": "manifest",
+            "regulation": "BWBR0001854",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/manifest.xml",
+            "fingerprint": "sha256:0aea5a918e8c1378a8cd9c1ca7f26de3be36eb1074cb9e051cd6b1676ada1090",
+            "retrieved": "2026-12-10"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001854",
+            "rendition": "2018-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2018-01-01_0/xml/BWBR0001854_2018-01-01_0.xml",
+            "fingerprint": "sha256:b7be7873b4c6daa0eaf274de33db34cdeb8064476a4eb1de7fe7855d76f50be4"
+        },
+        {
+            "role": "document",
+            "regulation": "BWBR0001854",
+            "rendition": "2020-01-01_0",
+            "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2020-01-01_0/xml/BWBR0001854_2020-01-01_0.xml",
+            "fingerprint": "sha256:a3ebca0a138f59cad1af3c9847e4478dd110ba369065488b1a65dff2ae6791ca"
+        }
+    ],
+    "expected": {
+        "citations": [
+            {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0001854",
+                "rendition": "2018-01-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "248a"
+                },
+                "fingerprint": "sha256:b7be7873b4c6daa0eaf274de33db34cdeb8064476a4eb1de7fe7855d76f50be4",
+                "span": {
+                    "start": 1854849,
+                    "end": 1856952,
+                    "fingerprint": "sha256:25d9b4e73fdfda7663951b85cdd517a931949ed5148bc31f5b75dd9136d64d0c"
+                },
+                "in_force": {
+                    "from": "2018-01-01",
+                    "until": "2018-04-30"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2018-01-01_0/xml/BWBR0001854_2018-01-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "fbf893accfdfe15cc4abb7ee3f0d270b89729b98cd8d2fc532de13f77dc1b40501e9c9a5d52d6cbf1d81611902804d7423197ef8e3326b5c30e5a6793726b4ef"
+                },
+                "shown": {
+                    "from": "2018-01-01"
+                },
+                "as_of": "2018-01-01",
+                "as_known_on": "2018-01-01",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            },
+            {
+                "register": "bwb",
+                "jurisdiction": "nl",
+                "regulation": "BWBR0001854",
+                "rendition": "2020-01-01_0",
+                "unit": {
+                    "kind": "artikel",
+                    "number": "248a"
+                },
+                "fingerprint": "sha256:a3ebca0a138f59cad1af3c9847e4478dd110ba369065488b1a65dff2ae6791ca",
+                "span": {
+                    "start": 1581036,
+                    "end": 1583333,
+                    "fingerprint": "sha256:52e7769373de4636c76821900b982c71de5bf91b799596b784786b5790acaed3"
+                },
+                "in_force": {
+                    "from": "2020-01-01",
+                    "until": "2020-06-30"
+                },
+                "publisher_url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001854/2020-01-01_0/xml/BWBR0001854_2020-01-01_0.xml",
+                "publisher_hash": {
+                    "algorithm": "sha512",
+                    "value": "3e2ca33a5f54ab2c3e34bf123f90525097f8b92dd5b5910b209fea4ca5892c0ae807cd1885e5329944f4944f3dcbc20dacfbb6daa92831e63455554aebfe57a1"
+                },
+                "shown": {
+                    "from": "2020-01-01"
+                },
+                "as_of": "2020-01-01",
+                "as_known_on": "2020-01-01",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-10"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Staatsblad",
+                            "Staatscourant",
+                            "Tractatenblad"
+                        ]
+                    }
+                ],
+                "basis": "mechanical"
+            }
+        ],
+        "same_words": false,
+        "words": [
+            {
+                "fingerprint": "sha256:237496d0f8db01bf9dd3b4a6dd4bb96049e685e38e27d520f190b13d6461b8c9"
+            },
+            {
+                "fingerprint": "sha256:63706583e915b98033029b0e7614c8c94561d4aedb5e80c3008ac4d8a7d6c67d"
+            }
+        ]
+    },
+    "notes": [
+        "words follow Annex NL section 9: the text of the unit's element without its meta-data elements, tags removed and white space folded to one space, hashed with SHA-256."
+    ]
+}
