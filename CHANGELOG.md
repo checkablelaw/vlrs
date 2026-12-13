@@ -28,6 +28,7 @@
 - The EU trial run gave the source act's own day as S in 11 rows whose S is unknown; they now state no S. 17 rows settled by reading the repealing act also said that no reading settled them; their explanation now says what the row says. The register pilot is replayed with the full run's rule and agrees with it on all 60 rows. The report counts the 25 ended rows its table left out, corrects 543 to 542, and says who read: AI models, no person. No case or end changes.
 - The Swiss trial run's report says who read: AI models, no person. Rows 064 and 273, which lean-swiss-law called dangling, stay as they are: Fedlex's versions print both targets until a later repeal. No row changes.
 - Every row of the Italian trial run now has an explanation, which a program writes from the row's own fields; 661 of 682 had none. The report says who read: an AI model, no person. No result or case changes.
+- The EU trial run now applies readings of repealing acts that were made for lean-eu-law. Regulation 2018/1046 ended on 30 September 2024, so 6 rows move from undetermined to ended after the source. Regulation 73/2009 ended on 1 January 2015, not on 1 January 2014 as the register states, so 8 rows move their end and keep their case. Ended rows go from 829 to 835 and undetermined rows from 50 to 44; rows with no clause stay at 390. The report, the pilot and the comparison with the hand check now match the rows.
 
 ## [0.1.0-beta.1]
 

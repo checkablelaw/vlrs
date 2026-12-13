@@ -148,21 +148,32 @@ def decide(o, t, s_meta, adopted):
 
 
 READINGS = {
-    '32008L0048': ('32023L2225', 'Article 47', 'Directive 2008/48/EC is repealed with effect from 20 November 2026', '2026-11-20'),
-    '32013R1271': ('32019R0715', 'Article 113', 'Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019',
+    '32008L0048': ('32023L2225', 'Article 47', ('Directive 2008/48/EC is repealed with effect from 20 November 2026',), '2026-11-20'),
+    '32013R1271': ('32019R0715', 'Article 113', ('Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019',),
                    '2019-01-01'),
+    '32018R1046': ('32024R2509', 'Articles 279 and 280',
+                   ('Regulation (EU, Euratom) 2018/1046 is repealed.', 'It shall apply from 30 September 2024.'), '2024-09-30'),
+    '32009R0073': ('32013R1307', 'Articles 72(2) and 74',
+                   ('Regulation (EC) No 73/2009 is repealed.', 'It shall apply from 1 January 2015.'), '2015-01-01'),
+    '31972R0574': ('32009R0987', 'Article 96(1)', ('Regulation (EEC) No 574/72 is repealed with effect from 1 May 2010.',), '2010-05-01'),
 }
 
 
-def read_repeal(o, t, s):
-    """Where the register's stated ends disagree, the repealing act's own words decide. Basis reading."""
-    act, art, words, ended = READINGS[o['target']]
-    r, tt = text(act)
-    if words not in tt:
-        return None
-    cs = 'ended_after_source' if ended > s else 'ended_on_source_date' if ended == s else 'ended_before_source'
-    return ('resolved_at_other_date', cs, ended,
-            f"{art} of {act} reads '{words}'. Read in the register's English text ({r['final_url']}) on 2026-12-11. S is {s}.", r['url'])
+def apply_reading(reading, res, case, ended, why, s, has):
+    """The repealing act's own words decide the end where the register states several ends or an end the words contradict.
+    Basis reading. A reading that gives the register's end keeps the mechanical basis and is noted. has(words) tells whether
+    the act's text holds those words."""
+    act, art, quotes, end = reading
+    if s is None or case not in ('several_ends_stated', 'ended_after_source', 'ended_on_source_date', 'ended_before_source') \
+            or not all(has(q) for q in quotes):
+        return res, case, ended, 'mechanical', why
+    read = f"{art} of {act} {'read' if art.startswith('Articles') else 'reads'} {' and '.join(repr(q) for q in quotes)}"
+    if end == ended:
+        return res, case, ended, 'mechanical', f'{why} A model\'s reading agrees: {read}.'
+    cs = 'ended_after_source' if end > s else 'ended_on_source_date' if end == s else 'ended_before_source'
+    stated = why.partition(', and no reading')[0] if case == 'several_ends_stated' else why.partition(', so the act ended')[0]
+    instead = f', not on {ended}' if ended else ''
+    return 'resolved_at_other_date', cs, end, 'reading', f'Mechanical: {stated}. Reading: {read}, so the target ended on {end}{instead}. S is {s}.'
 
 
 def main():
@@ -173,11 +184,11 @@ def main():
         s_meta, adopted, scall = source_s(o['source'], o['target_number_forms'])
         res, case, ended, why = decide(o, t, s_meta, adopted)
         basis, extra = 'mechanical', []
-        if case == 'several_ends_stated' and o['target'] in READINGS:
-            got = read_repeal(o, t, source_day(s_meta))
-            if got:
-                why = f"Mechanical: {why.partition(', and no reading')[0]}. Reading: {got[3]}"
-                res, case, ended, basis, extra = got[0], got[1], got[2], 'reading', [got[4]]
+        if o['target'] in READINGS:
+            r, tt = text(READINGS[o['target']][0])
+            res, case, ended, basis, why = apply_reading(READINGS[o['target']], res, case, ended, why, source_day(s_meta),
+                                                         lambda q: q in tt)
+            extra = [r['url']]
         unit = None
         if o['target_unit'] and t['known']:
             if o['target'] not in texts:

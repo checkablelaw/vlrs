@@ -12,7 +12,7 @@ What Bron's API couldn't read for the 60-row pilot, with the call and the answer
   - `app/Sources/Cellar/CellarRepository.php` lines 97-116 select acts with `cdm:resource_legal_in-force "true"`.
   - An act repealed before Bron first held it is never held.
 - Why it matters: eu-law-lean reports only targets that its data marks not in force (`isDangling`, `EuLawLean/CrossRef/Basic.lean`). So Bron can hold none of its targets, except where Bron and eu-law-lean read Cellar's in-force flag differently (gap 3). No core result past 'undetermined' is reachable for these rows.
-- The message also reads as 'the EU has no such act', and VLRS would then map it to `target_regulation_unknown`. eu-law-lean's data names each act with its title and repeal, read from Cellar. So the run classed these rows as `target_regulation_unread` (Decided without Mischa).
+- The message also reads as 'the EU has no such act', and VLRS would then map it to `target_regulation_unknown`. eu-law-lean's data names each act with its title and repeal, read from Cellar. So the run classed these rows as `target_regulation_unread`, a choice the model working on the run made.
 
 ## 2. The rendition Bron picks on D has no Dutch text; a held one with the same day is passed over
 

@@ -56,7 +56,7 @@ Our cases are mechanical, except 0049 and 0601, where Cellar states two ends. Th
   - eu-ell-0769, Recommendation 2003/311/EC: no end of validity stated. Undetermined, `end_not_stated`.
   - eu-ell-0422, Decision 2004/9/EC, and eu-ell-0470, Decision 2004/10/EC: the only end stated is 9999-12-31. Undetermined, `end_not_stated`. In the first full run these two came out 'resolved', not 'ended'. The run fixed the date rule for that before REPORT.md was written.
 - **The reverse flag:** 2 ended rows (0061, 0078) have a target Cellar still flags in force, 2008/48/EC. Both rest on a model's reading of Art. 47 of 2023/2225, which his override agrees with.
-- **1271/2013:** 15 rows. Of those, 3 are class A case 2, 2 are his row 18 (0049, 0601), and the rest are from the bulk and domain lists. Every one is `ended_before_source` with no clause (Art. 113 of 2019/715), on a model's reading of that article. Mechanical count.
+- **1271/2013:** 15 rows. Of those, 3 are class A case 2, 2 are his row 18 (0049, 0601), and the rest are from the bulk and domain lists. Every one has no clause (Art. 113 of 2019/715) and ended on 1 January 2019, on a model's reading of that article. 9 are `ended_before_source`; 6 are `ended_after_source`, because their source took effect earlier: eu-ell-0548, 0549, 0583, 0586, 0587 and 0588. Mechanical count.
 - **97/13/EC:** 1 row, 0015, which is his row 2. It's in the table above.
 
 ## Recitals
@@ -72,18 +72,18 @@ The run's `unit_kind` column says where in the source act the target's number st
 | Only the title or citations | 4 | 2 |
 | Unread (no number form, or no English text) | 22 | 2 |
 
-So **at least 120 of the 851 cite the target only in a recital, and 20 of the 399**. 'At least', because an article that names the target can still be spent or transitional, as in his row 17. The scan reads the act as adopted, so an article amended away later still counts as an article (see 0083 and 0095 below). Of eu-law-lean's 486 operative candidates, the scan puts 8 only in a recital and 18 only after 'Done at'. That contradicts his own 'operative' label on 26 rows, and I didn't read them.
+So **at least 120 of the 851 cite the target only in a recital, and 20 of the 399**. 'At least', because an article that names the target can still be spent or transitional, as in his row 17. The scan reads the act as adopted, so an article amended away later still counts as an article (see 0083 and 0095 below). Of eu-law-lean's 486 operative candidates, the scan puts 8 only in a recital and 18 only after 'Done at'. That contradicts his own 'operative' label on 26 rows, and nobody read them.
 
 ## Consumer and passenger rights
 
 He reports 14 consumer acts and 9 passenger-rights acts, 23 in all, with no genuine stale reference in operative text: 6 consumer rows uncovered (5 B, 1 C) and 3 transport rows uncovered (1 B, 2 C). His reading.
 
-Ours: 35 consumer rows and 20 transport rows, and **9 of them are ended with no clause on the chain**. Mechanical. None of the 9 is a genuine operative stale reference by his reading, and each has a reason we can name:
+Ours: 35 consumer rows and 20 transport rows, and **7 of them are ended with no clause on the chain**. Mechanical. Two more, 0083 and 0095, were ended with no clause in the run this comparison read, and are undetermined now, because the register states two ends for their target. None of the 9 is a genuine operative stale reference by his reading, and each has a reason we can name:
 
 | Ours | Source, target | His reading | Why our run flags it |
 |---|---|---|---|
 | 0064, 0065, 0071, 0079, 0108, 0113 | Source amended the target (98/6 and 79/581 or 88/314; 2005/29, 2015/2302, 1177/2010 and 1181/2011, each with 2004/2006) | spent amendment: the reference did its work when the target was amended | Our run reads every row as a citation. It carries eu-law-lean's `spentAmendment` in `spent_amendment` and counts the 'no clause' rows with and without it. |
-| 0083, 0095 | 2015/2302 Art. 7(2)(g) and 2019/2161 Art. 5(b), both citing 524/2013 | B: stale from July 2025 to January 2026, then replaced by Dir. 2025/2647 | Our run checks the source as adopted, not as it stands on D, so it can't see the amendment |
+| 0083, 0095 | 2015/2302 Art. 7(2)(g) and 2019/2161 Art. 5(b), both citing 524/2013 | B: stale from July 2025 to January 2026, then replaced by Dir. 2025/2647 | Our run checks the source as adopted, not as it stands on D, so it can't see the amendment. Undetermined now (`several_ends_stated`) |
 | 0109 | 1177/2010, recital 3, citing 4056/86 | B: recital | Our run counts a recital as a citation; `unit_kind` says `recital_only` |
 
 His other uncovered rows: the 1981 Resolution (0063, 0066), the 2003 interinstitutional agreement (0076) and the Charter (0073, 0107) are ended with the clause unread on our side. The comitology row (0103, 785/2004 citing 1999/468) is carried over on our side by Art. 13 of 182/2011, which matches his C. Mechanical for ours, reading for his.

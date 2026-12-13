@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import D, MARK, READINGS, decide, meta, source_day, title_day, unit_present  # noqa: E402
+from register_pilot import D, MARK, READINGS, apply_reading, decide, meta, source_day, title_day, unit_present  # noqa: E402
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
 REVIEW = 'Not reviewed. Nine rows compared with Valentin Strach\'s hand check of EU digital law; see COMPARE-HANDCHECK.md.'
@@ -192,16 +192,13 @@ def main():
         adopted = (any(cites(p, forms) for _, p in sps) if sps and forms else None)
         res, case, ended, why = decide(o, t, s, adopted)
         basis, extra = 'mechanical', []
-        if case == 'several_ends_stated' and o['target'] in READINGS:
-            act, art, words, end = READINGS[o['target']]
+        if o['target'] in READINGS:
+            act = READINGS[o['target']][0]
             if act not in texts:
                 texts[act] = paragraphs(act)
-            if any(words in p for _, p in texts[act][1]):
-                sday = source_day(s)
-                case = 'ended_after_source' if end > sday else 'ended_on_source_date' if end == sday else 'ended_before_source'
-                res, ended, basis = 'resolved_at_other_date', end, 'reading'
-                why = f"Mechanical: {why.partition(', and no reading')[0]}. Reading: {art} of {act} reads '{words}', so the target ended on {end}. S is {sday}."
-                extra = [texts[act][0]['url']]
+            res, case, ended, basis, why = apply_reading(READINGS[o['target']], res, case, ended, why, source_day(s),
+                                                         lambda q: any(q in p for _, p in texts[act][1]))
+            extra = [texts[act][0]['url']]
         co, act, art, rwords, cwords, cont, ccalls = carry_over(o['target'], t['repealed_by'], texts)
         whole, path, chcalls = chain(o['target'], (co, act), metas, texts)
         unit = None

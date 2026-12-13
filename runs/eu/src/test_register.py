@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from register_pilot import decide, source_day, title_day  # noqa: E402
+from register_pilot import apply_reading, decide, source_day, title_day  # noqa: E402
 
 TARGET = {'known': True, 'in_force': ['0'], 'end_of_validity': ['2005-06-30'], 'document': ['1999-03-01']}
 
@@ -65,6 +65,40 @@ class Target(unittest.TestCase):
         res, case, ended, why = decide({}, TARGET, src(['2009-12-23']), True)
         self.assertEqual((res, case, ended), ('resolved_at_other_date', 'ended_before_source', '2005-07-01'))
         self.assertNotIn('latest', why)
+
+
+class Reading(unittest.TestCase):
+    READ = ('32013R1307', 'Articles 72(2) and 74', ('Regulation (EC) No 73/2009 is repealed.', 'It shall apply from 1 January 2015.'),
+            '2015-01-01')
+
+    def test_a_reading_overrides_a_single_stated_end(self):
+        t = {**TARGET, 'end_of_validity': ['2013-12-31']}
+        got = apply_reading(self.READ, *decide({}, t, src(['2014-06-01']), True), '2014-06-01', lambda q: True)
+        res, case, ended, basis, why = got
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_after_source', '2015-01-01', 'reading'))
+        self.assertIn('2013-12-31', why)
+        self.assertIn("'It shall apply from 1 January 2015.'", why)
+
+    def test_a_reading_that_agrees_keeps_the_mechanical_basis(self):
+        t = {**TARGET, 'end_of_validity': ['2014-12-31']}
+        res, case, ended, basis, why = apply_reading(self.READ, *decide({}, t, src(['2014-06-01']), True), '2014-06-01',
+                                                     lambda q: True)
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_after_source', '2015-01-01', 'mechanical'))
+        self.assertIn('agrees', why)
+
+    def test_a_reading_settles_several_ends(self):
+        t = {**TARGET, 'end_of_validity': ['2013-12-31', '2016-06-30']}
+        res, case, ended, basis, why = apply_reading(self.READ, *decide({}, t, src(['2015-06-01']), True), '2015-06-01',
+                                                     lambda q: True)
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_before_source', '2015-01-01', 'reading'))
+        self.assertNotIn('no reading', why)
+
+    def test_no_reading_without_its_words_or_without_s(self):
+        t = {**TARGET, 'end_of_validity': ['2013-12-31']}
+        mech = decide({}, t, src(['2014-06-01']), True)
+        self.assertEqual(apply_reading(self.READ, *mech, '2014-06-01', lambda q: 'repealed' in q), (*mech[:3], 'mechanical', mech[3]))
+        unknown = decide({}, t, src(['1002-02-02']), True)
+        self.assertEqual(apply_reading(self.READ, *unknown, None, lambda q: True)[:4], (*unknown[:3], 'mechanical'))
 
 
 if __name__ == '__main__':
