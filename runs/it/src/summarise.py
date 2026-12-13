@@ -49,9 +49,11 @@ def group(r):
 other = [r for r in rows if r.get('result') == 'resolved_at_other_date']
 summary = {
     'what': 'a trial run under no annex, not reviewed',
-    'review': 'Not reviewed. No person and no second model has read these results. The model that wrote the run '
-              '(Claude Opus 5.5, Amp) read the five worked examples in REPORT.md, the rows the four reader fixes '
-              'changed, the printed_after_source and ended_on_source_date rows, and E00726.',
+    'review': 'Not reviewed. No person and no second model has read these results. An AI model working as an agent '
+              'for Steddle read the five worked examples in REPORT.md, the start days of E00064, E00070 and E00318, '
+              'the 14 rows checked against their pages after the reader fixes, and E00726, as REPORT.md says under '
+              "'Who read'. The session that worked on the run on 13 December ran Claude Opus 5.5; which model ran "
+              'its turns of 11 December is not recorded.',
     'source': {'repository': 'https://github.com/dg996/dvns-law', 'commit': HEAD,
                'list': 'risultati/errori.csv, blocco statale_vigente, the three reference categories'},
     'as_of': '2026-12-08',

@@ -91,7 +91,7 @@ The check of a run's folder reads `formalisation.json`, every fault row, every s
 | [`runs/uk/`](runs/uk/REPORT.md) | A trial run under no annex, a pilot: the 11 reference faults that welsh-law-lean reports in the Acts and Measures of the Senedd, on 2026-12-09 | 6 resolved at another date, 5 dangling | Not reviewed | Neither checker reads it. `src/README.md` says how to replay it |
 | [`runs/ch/`](runs/ch/REPORT.md) | A trial run under no annex: the 304 reference faults that lean-ch-law reports in Swiss federal law, read in German, on 2026-12-11 | 225 resolved at another date, 31 dangling, 48 undetermined | Not reviewed | Neither checker reads it. `src/README.md` says how to replay it |
 
-A program computed every result from the register's identifiers, dates and bytes. The word checks and the result checks are reading, and the report names the models that read. Nothing in a run is proved, and a run claims no level of conformance. Its report says what it shows and what it does not.
+A program computed every result from the register's identifiers, dates and bytes. The word checks and the result checks are reading. The Dutch report names each model that read. The EU, Italian and Swiss reports say under 'Who read' that AI models read and no person did, and name the model for the sessions whose model is recorded. The Canadian and Welsh reports mark which findings are reading and name no reader. Nothing in a run is proved, and a run claims no level of conformance. Its report says what it shows and what it does not.
 
 ### The publisher's bytes
 
