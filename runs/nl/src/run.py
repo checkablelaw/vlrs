@@ -319,6 +319,7 @@ def main():
     write_table([r for r in out if r['rule_agrees'] == 'false'], os.path.join(res_dir, 'rule-differences'))
     s = summary(out, [ref['row']['class'] for ref in refs], 1079, commit)
     s['partial'] = bool(args.limit)
+    s['review'] = "Every tag's words read by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results read by both against the publisher's pages."
     write_formalisation(commit, out)
     with open(os.path.join(res_dir, 'summary.json'), 'w') as f:
         json.dump(s, f, indent=2, ensure_ascii=False)

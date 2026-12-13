@@ -15,7 +15,7 @@ JURISDICTION = 'nl'
 NOT_AUTHENTIC = {'kind': 'not_authentic', 'authentic_in': ['Staatsblad', 'Staatscourant', 'Tractatenblad']}
 FAULT = {'dangling': 'danglingRef', 'resolved_at_other_date': 'refToInactive'}
 ENDED = ('ended_after_source', 'ended_on_source_date', 'ended_before_source')
-RUN_DAY = datetime.date.today().isoformat()
+RUN_DAY = '2026-12-11'
 
 
 def _after(day):

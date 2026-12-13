@@ -20,6 +20,7 @@
 - The governance and the README's 'Licence' use the same words as VCRS's: the opening sentence, 'test vectors', and CC BY 4.0 named in full. The governance and CONTRIBUTORS name Mischa Sigtermans as drafter of the core and the Dutch annex. The README opens with VLRS's banner, and `art/NOTICE.md` says who holds the names in it.
 - `checker/run` refuses a folder without `formalisation.json` that holds anything but its own cache files, with exit 2. Before, it took such a folder for its cache, checked the test vectors, fetched the publisher's files into it and passed, without checking the folder at all.
 - The README follows the form every Checkable Law README shares: What it is, What it asks, Apply it, Contents, Annexes, Check it with a table of runs, Citing, Changelog, Contributing, Part of Checkable Law, Licence.
+- The Dutch run's program rebuilds its files byte for byte on any day: `tag_check.on` is the run's day, 2026-12-11, not the day of the rebuild, and the program writes the review line of `summary.json`. No result changed.
 
 ## [0.1.0-beta.1]
 
