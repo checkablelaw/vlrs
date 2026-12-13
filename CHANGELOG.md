@@ -21,6 +21,7 @@
 - `checker/run` refuses a folder without `formalisation.json` that holds anything but its own cache files, with exit 2. Before, it took such a folder for its cache, checked the test vectors, fetched the publisher's files into it and passed, without checking the folder at all.
 - The README follows the form every Checkable Law README shares: What it is, What it asks, Apply it, Contents, Annexes, Check it with a table of runs, Citing, Changelog, Contributing, Part of Checkable Law, Licence.
 - The Dutch run's program rebuilds its files byte for byte on any day: `tag_check.on` is the run's day, 2026-12-11, not the day of the rebuild, and the program writes the review line of `summary.json`. No result changed.
+- The Italian trial run read Normattiva's notes to an article as the article's own text, so words quoted only in a note gave 8 rows a words' day they don't have. It now reads the article without its notes. No result or case changes; the rows that ended before both S and the words' day go from 12 to 11. It also stamped `tag_check.on` with the day it ran, not the run's day.
 
 ## [0.1.0-beta.1]
 

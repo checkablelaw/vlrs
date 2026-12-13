@@ -17,6 +17,7 @@ import fetch  # noqa: E402
 OUT = os.path.join(fetch.ROOT, 'runs', 'it', 'results')
 BASE = 'https://www.normattiva.it/uri-res/N2Ls?'
 D = dt.date(2026, 12, 8)
+RUN_DAY = '2026-12-11'
 MAX_STEPS = 10
 reads = []
 unlocated = []
@@ -53,6 +54,9 @@ def read(urn, article, when, why):
     j = t.find('<div class="bodyTesto">')
     k = t.find('<div class="d-flex justify-content-between', j)
     seg = t[j:k] if j >= 0 else ''
+    # Normattiva's notes (note-akn) quote other texts: l. 349/1989 art. 2 has one comma, its notes quote a '2.'.
+    n = seg.find('class="note-akn"')
+    seg = seg[:seg.rfind('<', 0, n)] if n > 0 else seg
     head = re.search(r'<h2 class="article-num-akn" id="([^"]*)">([^<]*)</h2>', seg)
     text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', seg))).strip()
     fr = re.search(r'id="artInizio"[^>]*>\s*(?:&nbsp;)?\s*([0-9]{1,2}-[0-9]{1,2}-[0-9]{4})', t)
@@ -218,7 +222,7 @@ def resolve(row):
     if t['state'] in ('printed', 'marker') and t['heading']:
         num = re.sub(r'^Art(?:icolo)?\.?\s*', '', t['heading']).strip() or ta
     r['tag_check'] = {'number': num, 'number_in_words': number_in_words(row['words'], num),
-                      'basis': 'mechanical', 'on': dt.date.today().isoformat()}
+                      'basis': 'mechanical', 'on': RUN_DAY}
     if tc:
         r['tag_check_comma'] = {'number': tc, 'number_in_words': number_in_words(row['words'], tc)}
     st = comma_state(t, tc)

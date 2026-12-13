@@ -47,23 +47,23 @@ S moves whenever any comma of the citing article changes, because Normattiva dat
 
 | Case on S | Case on the words' day | Rows |
 |---|---|---:|
-| ended after the source | ended after the source | 585 |
+| ended after the source | ended after the source | 578 |
 | | printed after the source | 1 |
 | | words walk stopped at 10 versions | 1 |
-| | words not found on D | 6 |
+| | words not found on D | 13 |
 | ended before the source | ended after the source | 45 |
-| | ended before the source | 12 |
+| | ended before the source | 11 |
 | | ended on the source's date | 1 |
 | | printed after the source | 1 |
 | | words walk stopped at 10 versions | 9 |
-| | words not found on D | 3 |
+| | words not found on D | 4 |
 | ended on the source's date | ended after the source | 3 |
 | printed after the source | printed after the source | 3 |
 | **Repealed provision, all** | | **670** |
 
-On the words' day 633 of 670 targets were printed, against 593 on S. Of the 71 rows that ended before S, 45 were printed on the day the words came in: the reference worked when written, and a later change to another comma of the article moved S past the target's end. In 12 the target had ended before the words came in, so the reference never worked in Normattiva's record (E00023, E00060, E00087, E00101, E00158, E00228, E00300, E00314, E00333, E00437, E00534, E00645).
+On the words' day 626 of 670 targets were printed, against 593 on S. Of the 71 rows that ended before S, 45 were printed on the day the words came in: the reference worked when written, and a later change to another comma of the article moved S past the target's end. In 11 the target had ended before the words came in, so the reference never worked in Normattiva's record (E00023, E00060, E00087, E00101, E00158, E00228, E00300, E00333, E00437, E00534, E00645).
 
-In 9 rows the words aren't found in the citing article on D (whitespace removed), so they get no words' day. They keep their case on S, with an explanation.
+In 17 rows the words aren't found in the citing article on D (whitespace removed), so they get no words' day. They keep their case on S, with an explanation. In 8 of them the words stand only in Normattiva's notes to the article, which quote other texts (E00124, E00314, E00322, E00429, E00430, E00482, E00506, E00632).
 
 ## Where this reading and theirs agree and differ
 
@@ -104,6 +104,8 @@ Reading the odd rows of the first full pass showed four faults in how the progra
 - **Commas the markup misses.** An inserted comma prints as '((1. …))' outside the comma markup (E00303), and art. 3 of L. 537/1993 is tagged only to comma 56 while comma 57 follows in plain text (E00176, E00527). The program now looks for the number in the text when the markup lacks it. E00303 and E00527 move from `printed_after_source` to `ended_after_source`, and art. 60, comma 4 of L. 289/2002 now ends on 2016-01-01 (E00328, E00642, E00745). From 2014-07-31 Normattiva prints that comma as '((4. A decorrere dal 2014, …))', a new text under the same number.
 - **Older texts carry no comma numbers.** For E00100, E00283, E00284 and E00491, no version of the target prints comma numbers at all, so the comma was never found and the rows came out `ended_before_coverage`. Where a page has no comma markup and no number for the comma in its text, the program now decides on the article and adds the caveat `comma_not_located`. All 4 are now `ended_after_source`.
 
+On 13 December one more fault was fixed, found while building a second Italian run and replayed from the cache with no new request. **The program read Normattiva's notes as the article's text.** The notes to an article (`note-akn`) quote other texts, so a comma number, a repeal marker or the cited words could be found in a note. Art. 2 of l. 349/1989 has one comma, and its notes quote a text that opens '2.'. The program now reads the article without its notes. No result or case changes. 8 rows lose a words' day that came from words found only in a note, so the rows that ended before both S and the words' day go from 12 to 11. 29 rows lose a `register_link` that pointed from a note, not from the article's words. The replay reads 3,697 pages, 2,427 of them distinct. The program also writes the run's day, 2026-12-11, as `tag_check.on`, where it wrote the day it ran.
+
 ## The words check, core 6.2
 
 The `number_in_words` rule (mechanical) is false for 57 article numbers and 4 comma numbers, in 60 rows. Every one is hyphenated ('61-bis', '29-quater', comma '9-bis'), and the rule splits tokens on '-'. The words carry the number in 60 of the 61 (mechanical, spaces removed). E00726 writes '61 bis', which cites art. 61-bis (reading). `ANNEX-QUESTIONS.md` keeps this as a question for an annex. The standard is unchanged.
@@ -122,10 +124,10 @@ The `number_in_words` rule (mechanical) is false for 57 article numbers and 4 co
 - `...2003-06-30;196~art13!vig=2018-09-18`: `sha256:9b7d9ca2562b4bbfad2eaeb53b65a7ce7fa241246efd232d6bb9e9bcbfe5702e`
 - `...2003-06-30;196~art13!vig=2006-01-01`: `sha256:4fac4784b128006b824358c4d830873c6da1e75ee3fd99daca60a28674ac844d`
 
-**E00314. ended_before_source on both days.** D.P.R. 275/2007 art. 1, in force from 2008-03-05, the day the act took effect, cites 'art. 7 del decreto legislativo 29 ottobre 1999, n. 419'. That article is printed until 2008-02-08 and marked '(( ARTICOLO ABROGATO DALLA L. 9 GENNAIO 2008, N. 2 ))' from 2008-02-09. The reference named a unit already gone when the decree came into force.
-- `...2007-12-29;275~art1!vig=2026-12-08`: `sha256:5499ee0601efe4829a23a024e0615f7d1c14bd0af48dfaae87889505742b7a40`
-- `...1999-10-29;419~art7!vig=2026-12-08`: `sha256:d0b32b92e54d4ad6ac1de5538fd7e775b490ff04f459c2a51b728c284994476a`
-- `...1999-10-29;419~art7!vig=2008-02-08`: `sha256:3d2bc05cd1caaed3f42ad23e3cb2da5403bcabfa16785111dcdcb1ca2f8a8a49`
+**E00023. ended_before_source on both days.** L. 7/2018 art. 4, in force from 2018-02-25, the first version Normattiva gives it, cites 'articolo 3 del decreto legislativo 31 dicembre 2009, n. 213'. The words stand from that day. That article is printed until 2016-12-09 and marked '((ARTICOLO SOPPRESSO DAL D.LGS. 25 NOVEMBRE 2016, N. 218 ))' from 2016-12-10. The reference named a unit already gone when the law came into force.
+- `...2018-01-11;7~art4!vig=2026-12-08`: `sha256:c5299fb04e6e4aa0785e74a0022210e434aaf12ebe92630aff87703523964b5f`
+- `...2009-12-31;213~art3!vig=2026-12-08`: `sha256:3725c61296d9779f3eb28adcea53b3b48ba34a50a8c5b86cef37c2d3f7a1bd7b`
+- `...2009-12-31;213~art3!vig=2016-12-09`: `sha256:da58eb250196f5668dd822a6383760c06ab65a15fe7c43b50de1ac74896e99c1`
 
 **E00064. printed_after_source on both days.** D.l. 67/1997 art. 20, in force from 1997-03-27, cites 'articolo 20 della legge 15 marzo 1997, n. 59'. Normattiva answers that article on 1997-03-27 with 'NON ANCORA ESISTENTE O VIGENTE'; the law is in force from 1997-04-01. It's printed until 2025-11-28 and marked '((ARTICOLO ABROGATO DALLA L. 10 NOVEMBRE 2025, N. 167))' from 2025-11-29.
 - `...decreto.legge:1997-03-25;67~art20!vig=2026-12-08`: `sha256:21a5f5a11bcadccd2d8dde2a634650753845424f02b69a0c7cbf67f78a4d8d02`

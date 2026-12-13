@@ -22,4 +22,4 @@ python3 -I -B runs/it/src/summarise.py
 
 ## What a check from an empty cache costs
 
-It fetches about as many pages as `results/reads.csv` has distinct addresses: 2,433 for this run (`distinct_pages` in `summary.json`). Each is a Normattiva article page of 80 to 250 kB, fetched at one request every 2 seconds. A check from an empty cache can differ from the published run: Normattiva states each version's dates as it states them now (`windows_as_stated_now`), and its pages carry session markup, so a fingerprint names the bytes received that day.
+It fetches about as many pages as `results/reads.csv` has distinct addresses: 2,427 for this run (`distinct_pages` in `summary.json`). Each is a Normattiva article page of 80 to 250 kB, fetched at one request every 2 seconds. A check from an empty cache can differ from the published run: Normattiva states each version's dates as it states them now (`windows_as_stated_now`), and its pages carry session markup, so a fingerprint names the bytes received that day.
