@@ -22,6 +22,6 @@ RECHECK_WORK=$PWD/work python3 -I -B runs/ch/src/run.py --pilot
 
 ## What a check from an empty cache costs
 
-The 304 rows name 1 509 distinct GET requests to Fedlex: SPARQL queries and German XML files, 232 MB of answers. The pilot's 446 are among them. The program waits at least 0.6 seconds between two requests, and its User-Agent starts with `steddle-lean-law-poc`.
+The 304 rows name 1 507 distinct GET requests to Fedlex: SPARQL queries and German XML files, 232 MB of answers. The pilot's 443 are among them. The program waits at least 0.6 seconds between two requests, and its User-Agent starts with `steddle-lean-law-poc`.
 
 A check from an empty cache can differ from the published run. Fedlex adds manifestations of a consolidation and states each version's dates as it knows them now (`windows_as_stated_now`).
