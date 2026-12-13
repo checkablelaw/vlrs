@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import D, MARK, READINGS, apply_reading, decide, meta, source_day, title_day, unit_present  # noqa: E402
+from register_pilot import D, MARK, decide, meta, reading_act, reading_for, source_day, title_day, unit_present  # noqa: E402
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
 REVIEW = 'Not reviewed. Nine rows compared with Valentin Strach\'s hand check of EU digital law; see COMPARE-HANDCHECK.md.'
@@ -192,12 +192,12 @@ def main():
         adopted = (any(cites(p, forms) for _, p in sps) if sps and forms else None)
         res, case, ended, why = decide(o, t, s, adopted)
         basis, extra = 'mechanical', []
-        if o['target'] in READINGS:
-            act = READINGS[o['target']][0]
+        act = reading_act(o['target'])
+        if act:
             if act not in texts:
                 texts[act] = paragraphs(act)
-            res, case, ended, basis, why = apply_reading(READINGS[o['target']], res, case, ended, why, source_day(s),
-                                                         lambda q: any(q in p for _, p in texts[act][1]))
+            whole = ' '.join(p for _, p in texts[act][1])
+            res, case, ended, basis, why = reading_for(o['target'], res, case, ended, why, source_day(s), lambda q: q in whole)
             extra = [texts[act][0]['url']]
         co, act, art, rwords, cwords, cont, ccalls = carry_over(o['target'], t['repealed_by'], texts)
         whole, path, chcalls = chain(o['target'], (co, act), metas, texts)

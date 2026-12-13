@@ -147,33 +147,59 @@ def decide(o, t, s_meta, adopted):
     return res, cs, ended, f'The register states an end of validity of {eov[0]}, so the act ended {ended}; S is {s}.'
 
 
-READINGS = {
-    '32008L0048': ('32023L2225', 'Article 47', ('Directive 2008/48/EC is repealed with effect from 20 November 2026',), '2026-11-20'),
-    '32013R1271': ('32019R0715', 'Article 113', ('Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019',),
-                   '2019-01-01'),
-    '32018R1046': ('32024R2509', 'Articles 279 and 280',
-                   ('Regulation (EU, Euratom) 2018/1046 is repealed.', 'It shall apply from 30 September 2024.'), '2024-09-30'),
-    '32009R0073': ('32013R1307', 'Articles 72(2) and 74',
-                   ('Regulation (EC) No 73/2009 is repealed.', 'It shall apply from 1 January 2015.'), '2015-01-01'),
-    '31972R0574': ('32009R0987', 'Article 96(1)', ('Regulation (EEC) No 574/72 is repealed with effect from 1 May 2010.',), '2010-05-01'),
-}
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'readings.json'), encoding='utf-8') as _f:
+    READINGS = json.load(_f)
+
+
+def cite(reading):
+    """The repealing act's words a reading rests on, as a clause of an explanation."""
+    act, parts = reading['act'], reading['parts']
+    if all(p['article'].startswith('Article ') for p in parts):
+        if len(parts) == 1:
+            return f"{parts[0]['article']} of {act} reads '{parts[0]['words']}'"
+        arts = ' and '.join(p['article'].removeprefix('Article ') for p in parts)
+        return f"Articles {arts} of {act} read " + ' and '.join(f"'{p['words']}'" for p in parts)
+    return f'In {act}, ' + '; '.join(f"{p['article']} reads '{p['words']}'" for p in parts)
 
 
 def apply_reading(reading, res, case, ended, why, s, has):
     """The repealing act's own words decide the end where the register states several ends or an end the words contradict.
     Basis reading. A reading that gives the register's end keeps the mechanical basis and is noted. has(words) tells whether
     the act's text holds those words."""
-    act, art, quotes, end = reading
+    end = reading['end']
     if s is None or case not in ('several_ends_stated', 'ended_after_source', 'ended_on_source_date', 'ended_before_source') \
-            or not all(has(q) for q in quotes):
+            or not all(has(p['words']) for p in reading['parts']):
         return res, case, ended, 'mechanical', why
-    read = f"{art} of {act} {'read' if art.startswith('Articles') else 'reads'} {' and '.join(repr(q) for q in quotes)}"
+    read = cite(reading)
     if end == ended:
         return res, case, ended, 'mechanical', f'{why} A model\'s reading agrees: {read}.'
+    if end > D:
+        return 'resolved', 'act_level', '', 'reading', f'Mechanical: {why.partition(", so the act ended")[0]}. Reading: {read}, so the target is in force on D.'
     cs = 'ended_after_source' if end > s else 'ended_on_source_date' if end == s else 'ended_before_source'
     stated = why.partition(', and no reading')[0] if case == 'several_ends_stated' else why.partition(', so the act ended')[0]
     instead = f', not on {ended}' if ended else ''
     return 'resolved_at_other_date', cs, end, 'reading', f'Mechanical: {stated}. Reading: {read}, so the target ended on {end}{instead}. S is {s}.'
+
+
+def apply_note(note, why, has):
+    """A reading of the repealing act that settles no one end changes no result; the explanation quotes it in place of
+    saying that no reading settles the end."""
+    if not all(has(p['words']) for p in note['parts']):
+        return why
+    return f"{why.replace(', and no reading of the repealing act settles which holds:', ':')} Reading: {cite(note)}. So {note['note']}."
+
+
+def reading_for(target, res, case, ended, why, s, has):
+    """Applies whichever reading the readings file holds for the target."""
+    if target in READINGS['ends']:
+        return apply_reading(READINGS['ends'][target], res, case, ended, why, s, has)
+    if target in READINGS['notes']:
+        return res, case, ended, 'mechanical', apply_note(READINGS['notes'][target], why, has)
+    return res, case, ended, 'mechanical', why
+
+
+def reading_act(target):
+    return (READINGS['ends'].get(target) or READINGS['notes'].get(target) or {}).get('act')
 
 
 def main():
@@ -184,10 +210,9 @@ def main():
         s_meta, adopted, scall = source_s(o['source'], o['target_number_forms'])
         res, case, ended, why = decide(o, t, s_meta, adopted)
         basis, extra = 'mechanical', []
-        if o['target'] in READINGS:
-            r, tt = text(READINGS[o['target']][0])
-            res, case, ended, basis, why = apply_reading(READINGS[o['target']], res, case, ended, why, source_day(s_meta),
-                                                         lambda q: q in tt)
+        if reading_act(o['target']):
+            r, tt = text(reading_act(o['target']))
+            res, case, ended, basis, why = reading_for(o['target'], res, case, ended, why, source_day(s_meta), lambda q: q in tt)
             extra = [r['url']]
         unit = None
         if o['target_unit'] and t['known']:

@@ -31,6 +31,7 @@
 - The EU trial run now applies readings of repealing acts that were made for lean-eu-law. Regulation 2018/1046 ended on 30 September 2024, so 6 rows move from undetermined to ended after the source. Regulation 73/2009 ended on 1 January 2015, not on 1 January 2014 as the register states, so 8 rows move their end and keep their case. Ended rows go from 829 to 835 and undetermined rows from 50 to 44; rows with no clause stay at 390. The report, the pilot and the comparison with the hand check now match the rows.
 - The Italian trial run's report gave 569 of 602 on the words' day where the rows give 562, and 362 linked pages where 333 rows carry a link. Its summary named a model for the whole run and readings the report doesn't; both now say the same. The README says what each run's report says about who read.
 - The Swiss trial run's replay notes gave 1 509 requests and 446 for the pilot, where the rows name 1 507 and 443.
+- The EU trial run takes every reading of a repealing act from one file, `runs/eu/src/readings.json`, which the rows proposed to eu-law-lean and lean-eu-law build from too. 4 rows end one day earlier: the register gives the day the repeal took effect as the act's end of validity, and the run added a day. No case and no count changes. The report now says that an end no reading checked may be one day late, as it was for 26 of the 62 acts read that have one stated end.
 
 ## [0.1.0-beta.1]
 

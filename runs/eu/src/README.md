@@ -28,6 +28,12 @@ The other programs:
 
 S is the earliest date Cellar lists as an entry into force (`resource_legal_date_entry-into-force`) that falls on or after the act's own date: its `work_date_document`, the date its title prints, and 18 April 1951 at the earliest. Cellar lists application dates under the same property, some before the act, and placeholders such as 1001-01-01 and 1002-02-02; where no listed date is on or after the act's own date, the row is undetermined (`source_date_unknown`) and lists the dates it set aside.
 
+## How the end is read
+
+The end is the day after the last day Cellar gives as the target's end of validity (`resource_legal_date_end-of-validity`). Where an AI model read the repealing act, `readings.json` holds the act, the articles and their words, and the day they give as the first day the target is out, and the run takes that day. A reading applies only where every quoted part is in the act's English text. This run, the rows proposed to eu-law-lean and the `vlrs/` folder proposed to lean-eu-law all take their readings from this one file; a new reading goes here.
+
+Of the 62 acts read for which Cellar states one end, the day after it was right for 30, one day late for 26 and wrong by more than a day for 6. The 26 were late because the repeal took effect on the day Cellar gives as the end. So where no repealing act was read, the end may be one day late, or further off.
+
 ## What a check from an empty cache costs
 
 The full run's rows name 3 026 distinct GET requests to Cellar, the register's SPARQL endpoint and its content negotiation for English texts (742 MB of answers with the pilot's). The program waits at least 0.55 seconds between two requests, and its User-Agent starts with `steddle-lean-law-poc`.

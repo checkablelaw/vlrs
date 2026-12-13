@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from register_pilot import apply_reading, decide, source_day, title_day  # noqa: E402
+from register_pilot import READINGS, apply_note, apply_reading, decide, source_day, title_day  # noqa: E402
 
 TARGET = {'known': True, 'in_force': ['0'], 'end_of_validity': ['2005-06-30'], 'document': ['1999-03-01']}
 
@@ -68,8 +68,9 @@ class Target(unittest.TestCase):
 
 
 class Reading(unittest.TestCase):
-    READ = ('32013R1307', 'Articles 72(2) and 74', ('Regulation (EC) No 73/2009 is repealed.', 'It shall apply from 1 January 2015.'),
-            '2015-01-01')
+    READ = {'act': '32013R1307', 'end': '2015-01-01',
+            'parts': [{'article': 'Article 72(2)', 'words': 'Regulation (EC) No 73/2009 is repealed.'},
+                      {'article': 'Article 74', 'words': 'It shall apply from 1 January 2015.'}]}
 
     def test_a_reading_overrides_a_single_stated_end(self):
         t = {**TARGET, 'end_of_validity': ['2013-12-31']}
@@ -99,6 +100,38 @@ class Reading(unittest.TestCase):
         self.assertEqual(apply_reading(self.READ, *mech, '2014-06-01', lambda q: 'repealed' in q), (*mech[:3], 'mechanical', mech[3]))
         unknown = decide({}, t, src(['1002-02-02']), True)
         self.assertEqual(apply_reading(self.READ, *unknown, None, lambda q: True)[:4], (*unknown[:3], 'mechanical'))
+
+    def test_a_stated_end_that_is_the_repeal_day_moves_one_day_earlier(self):
+        t = {**TARGET, 'end_of_validity': ['2013-07-11']}
+        read = {'act': '32009R1223', 'end': '2013-07-11',
+                'parts': [{'article': 'Article 38', 'words': 'Directive 76/768/EEC is repealed with effect from 11 July 2013'}]}
+        mech = decide({}, t, src(['2010-01-01']), True)
+        self.assertEqual(mech[2], '2013-07-12')
+        res, case, ended, basis, why = apply_reading(read, *mech, '2010-01-01', lambda q: True)
+        self.assertEqual((ended, basis), ('2013-07-11', 'reading'))
+        self.assertIn('not on 2013-07-12', why)
+
+    def test_a_note_replaces_the_claim_that_no_reading_settles(self):
+        t = {**TARGET, 'end_of_validity': ['2013-12-31', '2016-06-30']}
+        note = {'act': '32013R1308', 'note': 'listed provisions keep applying, so no one day ends the whole act',
+                'parts': [{'article': 'Article 230(1)', 'words': 'Regulation (EC) No 1234/2007 is repealed.'}]}
+        why = decide({}, t, src(['2015-06-01']), True)[3]
+        got = apply_note(note, why, lambda q: True)
+        self.assertNotIn('no reading', got)
+        self.assertIn("Article 230(1) of 32013R1308 reads 'Regulation (EC) No 1234/2007 is repealed.'", got)
+        self.assertTrue(got.endswith('So listed provisions keep applying, so no one day ends the whole act.'))
+        self.assertEqual(apply_note(note, why, lambda q: False), why)
+
+
+class ReadingsFile(unittest.TestCase):
+    def test_every_reading_names_an_act_quotes_its_words_and_gives_an_end_or_a_note(self):
+        for kind, key in (('ends', 'end'), ('notes', 'note')):
+            for target, r in READINGS[kind].items():
+                self.assertRegex(target, r'^[0-9]{5}[A-Z][0-9]{4}$')
+                self.assertRegex(r['act'], r'^[0-9]{5}[A-Z][0-9]{4}$')
+                self.assertTrue(r['parts'] and all(p['article'] and p['words'] for p in r['parts']), target)
+                self.assertTrue(r[key], target)
+        self.assertFalse(set(READINGS['ends']) & set(READINGS['notes']))
 
 
 if __name__ == '__main__':

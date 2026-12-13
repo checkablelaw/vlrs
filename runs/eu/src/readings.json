@@ -1,0 +1,1041 @@
+{
+ "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048 and 32013R1271, read by an AI model in an earlier session whose model is not recorded. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text",
+ "ends": {
+  "31972R0574": {
+   "act": "32009R0987",
+   "end": "2010-05-01",
+   "parts": [
+    {
+     "article": "Article 96(1)",
+     "words": "Regulation (EEC) No 574/72 is repealed with effect from 1 May 2010."
+    }
+   ]
+  },
+  "31975R0532": {
+   "act": "31985R0462",
+   "end": "1985-03-04",
+   "parts": [
+    {
+     "article": "Article 1",
+     "words": "Regulation (EEC) No 532/75 is hereby repealed."
+    },
+    {
+     "article": "Article 4",
+     "words": "This Regulation shall enter into force on 4 March 1985."
+    }
+   ]
+  },
+  "31976L0403": {
+   "act": "31996L0059",
+   "end": "1996-09-16",
+   "parts": [
+    {
+     "article": "Article 13(1)",
+     "words": "This Directive shall enter into force on the date of its adoption and Directive 76/403/EEC shall be repealed with effect from that date."
+    },
+    {
+     "article": "The closing formula",
+     "words": "Done at Brussels, 16 September 1996."
+    }
+   ]
+  },
+  "31976L0768": {
+   "act": "32009R1223",
+   "end": "2013-07-11",
+   "parts": [
+    {
+     "article": "Article 38",
+     "words": "Directive 76/768/EEC is repealed with effect from 11 July 2013, with the exception of Article 4b which is repealed with effect from 1 December 2010."
+    }
+   ]
+  },
+  "31978L0025": {
+   "act": "32009L0035",
+   "end": "2009-05-20",
+   "parts": [
+    {
+     "article": "Article 7",
+     "words": "Directive 78/25/EEC, as amended by the acts listed in Annex I, Part A is repealed"
+    },
+    {
+     "article": "Article 8",
+     "words": "This Directive shall enter into force on the 20th day following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "30.4.2009 EN Official Journal of the European Union L 109/10"
+    }
+   ]
+  },
+  "31983R0787": {
+   "act": "31996R0779",
+   "end": "1996-07-01",
+   "parts": [
+    {
+     "article": "Article 18",
+     "words": "Regulation (EEC) No 787/83 is hereby repealed."
+    },
+    {
+     "article": "Article 19",
+     "words": "This Regulation shall enter into force on 1 July 1996."
+    }
+   ]
+  },
+  "31985L0611": {
+   "act": "32009L0065",
+   "end": "2011-07-01",
+   "parts": [
+    {
+     "article": "Article 117",
+     "words": "Directive 85/611/EEC, as amended by the Directives listed in Annex III, Part A, is repealed with effect from 1 July 2011"
+    }
+   ]
+  },
+  "31988D0389": {
+   "act": "32008R1334",
+   "end": "2011-01-20",
+   "parts": [
+    {
+     "article": "Article 24(1)",
+     "words": "Directive 88/388/EEC, Decision 88/389/EEC and Directive 91/71/EEC shall be repealed from 20 January 2011."
+    }
+   ]
+  },
+  "31988L0388": {
+   "act": "32008R1334",
+   "end": "2011-01-20",
+   "parts": [
+    {
+     "article": "Article 24(1)",
+     "words": "Directive 88/388/EEC, Decision 88/389/EEC and Directive 91/71/EEC shall be repealed from 20 January 2011."
+    }
+   ]
+  },
+  "31989R1576": {
+   "act": "32008R0110",
+   "end": "2008-05-20",
+   "parts": [
+    {
+     "article": "Article 29(1)",
+     "words": "Regulation (EEC) No 1576/89 is hereby repealed."
+    },
+    {
+     "article": "Article 30",
+     "words": "It shall apply from 20 May 2008."
+    }
+   ]
+  },
+  "31990R3677": {
+   "act": "32005R0111",
+   "end": "2005-08-18",
+   "parts": [
+    {
+     "article": "Article 34",
+     "words": "Regulation (EEC) No 3677/90 is repealed with effect from 18 August 2005."
+    }
+   ]
+  },
+  "31991L0630": {
+   "act": "32008L0120",
+   "end": "2009-03-10",
+   "parts": [
+    {
+     "article": "Article 13",
+     "words": "Directive 91/630/EEC, as amended by the Acts listed in Annex II, Part A, is repealed"
+    },
+    {
+     "article": "Article 14",
+     "words": "This Directive shall enter into force on the 20th day following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "18.2.2009 EN Official Journal of the European Union L 47/5"
+    }
+   ]
+  },
+  "31991R1382": {
+   "act": "32006R1921",
+   "end": "2007-01-19",
+   "parts": [
+    {
+     "article": "Article 12",
+     "words": "Regulation (EEC) No 1382/91 is hereby repealed."
+    },
+    {
+     "article": "Article 13",
+     "words": "This Regulation shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "30.12.2006 EN Official Journal of the European Union L 403/1"
+    }
+   ]
+  },
+  "31992L0003": {
+   "act": "32006L0117",
+   "end": "2008-12-25",
+   "parts": [
+    {
+     "article": "Article 23(1)",
+     "words": "Directive 92/3/Euratom shall be repealed with effect from 25 December 2008"
+    }
+   ]
+  },
+  "31992L0075": {
+   "act": "32010L0030",
+   "end": "2011-07-21",
+   "parts": [
+    {
+     "article": "Article 17",
+     "words": "Directive 92/75/EEC, as amended by the Regulation indicated in Annex I, Part A, is repealed with effect from 21 July 2011"
+    }
+   ]
+  },
+  "31992R3911": {
+   "act": "32009R0116",
+   "end": "2009-03-02",
+   "parts": [
+    {
+     "article": "Article 11",
+     "words": "Regulation (EEC) No 3911/92, as amended by the Regulations listed in Annex II, is repealed."
+    },
+    {
+     "article": "Article 12",
+     "words": "This Regulation shall enter into force on the 20th day following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "10.2.2009 EN Official Journal of the European Union L 39/1"
+    }
+   ]
+  },
+  "31993L0015": {
+   "act": "32014L0028",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 53",
+     "words": "Directive 93/15/EEC as amended by the Regulations listed in Annex V, Part A, and Directive 2004/57/EC are repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "31994L0009": {
+   "act": "32014L0034",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 43",
+     "words": "Directive 94/9/EC, as amended by the Regulations listed in Annex XI, Part A, is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "31994L0045": {
+   "act": "32009L0038",
+   "end": "2011-06-06",
+   "parts": [
+    {
+     "article": "Article 17",
+     "words": "Directive 94/45/EC, as amended by the Directives listed in Annex II, Part A, is repealed with effect from 6 June 2011"
+    }
+   ]
+  },
+  "31994L0047": {
+   "act": "32008L0122",
+   "end": "2009-02-23",
+   "parts": [
+    {
+     "article": "Article 18",
+     "words": "Directive 94/47/EC shall be repealed."
+    },
+    {
+     "article": "Article 19",
+     "words": "This Directive shall enter into force on the 20th day following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "3.2.2009 EN Official Journal of the European Union L 33/10"
+    }
+   ]
+  },
+  "31994R0517": {
+   "act": "32015R0936",
+   "end": "2015-07-15",
+   "parts": [
+    {
+     "article": "Article 36",
+     "words": "Regulation (EC) No 517/94 is repealed."
+    },
+    {
+     "article": "Article 37",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "25.6.2015 EN Official Journal of the European Union L 160/1"
+    }
+   ]
+  },
+  "31996D0629": {
+   "act": "31998D0542",
+   "end": "1998-12-04",
+   "parts": [
+    {
+     "article": "Article 4(1)",
+     "words": "Decision 96/629/EC shall be repealed with effect from 4 December 1998."
+    }
+   ]
+  },
+  "31997D0527": {
+   "act": "31998D0542",
+   "end": "1998-10-24",
+   "parts": [
+    {
+     "article": "Article 4(3)",
+     "words": "Decision 97/527/EC shall be repealed with effect from 24 October 1998."
+    }
+   ]
+  },
+  "31998L0018": {
+   "act": "32009L0045",
+   "end": "2009-07-15",
+   "parts": [
+    {
+     "article": "Article 17",
+     "words": "Directive 98/18/EC, as amended by the Directives listed in Annex IV, Part A, is repealed"
+    },
+    {
+     "article": "Article 18",
+     "words": "shall enter into force on the twentieth day following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "25.6.2009 EN Official Journal of the European Union L 163/1"
+    }
+   ]
+  },
+  "31998L0027": {
+   "act": "32009L0022",
+   "end": "2009-12-29",
+   "parts": [
+    {
+     "article": "Article 9",
+     "words": "Directive 98/27/EC, as amended by the Directives set out in Annex II, Part A, is repealed"
+    },
+    {
+     "article": "Article 10",
+     "words": "This Directive shall enter into force on 29 December 2009."
+    }
+   ]
+  },
+  "31998R0994": {
+   "act": "32015R1588",
+   "end": "2015-10-14",
+   "parts": [
+    {
+     "article": "Article 9",
+     "words": "Regulation (EC) No 994/98 is repealed."
+    },
+    {
+     "article": "Article 10",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "24.9.2015 EN Official Journal of the European Union L 248/1"
+    }
+   ]
+  },
+  "31999R1073": {
+   "act": "32013R0883",
+   "end": "2013-10-01",
+   "parts": [
+    {
+     "article": "Article 20",
+     "words": "Regulation (EC) No 1073/1999 and Regulation (Euratom) No 1074/1999 are hereby repealed."
+    },
+    {
+     "article": "Article 21(1)",
+     "words": "shall enter into force on the first day of the month following its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "18.9.2013 EN Official Journal of the European Union L 248/1"
+    }
+   ]
+  },
+  "32000L0046": {
+   "act": "32009L0110",
+   "end": "2011-04-30",
+   "parts": [
+    {
+     "article": "Article 21",
+     "words": "Directive 2000/46/EC shall be repealed with effect from 30 April 2011"
+    }
+   ]
+  },
+  "32001R0539": {
+   "act": "32018R1806",
+   "end": "2018-12-18",
+   "parts": [
+    {
+     "article": "Article 14",
+     "words": "Regulation (EC) No 539/2001 is repealed."
+    },
+    {
+     "article": "Article 15",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "28.11.2018 EN Official Journal of the European Union L 303/39"
+    }
+   ]
+  },
+  "32002R2371": {
+   "act": "32013R1380",
+   "end": "2014-01-01",
+   "parts": [
+    {
+     "article": "Article 48(1)",
+     "words": "Regulation (EC) No 2371/2002 is repealed."
+    },
+    {
+     "article": "Article 51",
+     "words": "It shall apply from 1 January 2014."
+    }
+   ]
+  },
+  "32003D0213": {
+   "act": "32005D0053",
+   "end": "2005-07-26",
+   "parts": [
+    {
+     "article": "Article 2",
+     "words": "Decision 2003/213/EC is repealed with effect from the date referred to in Article 3."
+    },
+    {
+     "article": "Article 3",
+     "words": "This Decision shall apply as from 26 July 2005"
+    }
+   ]
+  },
+  "32004L0022": {
+   "act": "32014L0032",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 52",
+     "words": "Directive 2004/22/EC as amended by the acts listed in Annex XIV, Part A, is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32004L0057": {
+   "act": "32014L0028",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 53",
+     "words": "Directive 93/15/EEC as amended by the Regulations listed in Annex V, Part A, and Directive 2004/57/EC are repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32004L0108": {
+   "act": "32014L0030",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 45",
+     "words": "Directive 2004/108/EC is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32004R0850": {
+   "act": "32019R1021",
+   "end": "2019-07-15",
+   "parts": [
+    {
+     "article": "Article 21",
+     "words": "Regulation (EC) No 850/2004 is repealed."
+    },
+    {
+     "article": "Article 22",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "25.6.2019 EN Official Journal of the European Union L 169/45"
+    }
+   ]
+  },
+  "32005D0681": {
+   "act": "32015R2219",
+   "end": "2016-07-01",
+   "parts": [
+    {
+     "article": "Article 40(1)",
+     "words": "is hereby replaced with regard to the Member States bound by this Regulation with effect from 1 July 2016. Therefore, Decision 2005/681/JHA is repealed."
+    }
+   ]
+  },
+  "32005R1698": {
+   "act": "32013R1305",
+   "end": "2014-01-01",
+   "parts": [
+    {
+     "article": "Article 88",
+     "words": "Regulation (EC) No 1698/2005 is repealed."
+    },
+    {
+     "article": "Article 90",
+     "words": "It shall apply from 1 January 2014."
+    }
+   ]
+  },
+  "32006L0095": {
+   "act": "32014L0035",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 27",
+     "words": "Directive 2006/95/EC is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32006R1781": {
+   "act": "32015R0847",
+   "end": "2017-06-26",
+   "parts": [
+    {
+     "article": "Article 26",
+     "words": "Regulation (EC) No 1781/2006 is repealed."
+    },
+    {
+     "article": "Article 27",
+     "words": "It shall apply from 26 June 2017."
+    }
+   ]
+  },
+  "32006R1881": {
+   "act": "32023R0915",
+   "end": "2023-05-25",
+   "parts": [
+    {
+     "article": "Article 9",
+     "words": "Regulation (EC) No 1881/2006 is repealed."
+    },
+    {
+     "article": "Article 11",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "5.5.2023 EN Official Journal of the European Union L 119/103"
+    }
+   ]
+  },
+  "32007R1098": {
+   "act": "32016R1139",
+   "end": "2016-07-20",
+   "parts": [
+    {
+     "article": "Article 19",
+     "words": "Regulation (EC) No 1098/2007 is repealed."
+    },
+    {
+     "article": "Article 20",
+     "words": "shall enter into force on the fifth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "15.7.2016 EN Official Journal of the European Union L 191/1"
+    }
+   ]
+  },
+  "32007R1451": {
+   "act": "32014R1062",
+   "end": "2014-10-30",
+   "parts": [
+    {
+     "article": "Article 23",
+     "words": "Regulation (EC) No 1451/2007 is repealed."
+    },
+    {
+     "article": "Article 24",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "10.10.2014 EN Official Journal of the European Union L 294/1"
+    }
+   ]
+  },
+  "32008L0048": {
+   "act": "32023L2225",
+   "end": "2026-11-20",
+   "parts": [
+    {
+     "article": "Article 47",
+     "words": "Directive 2008/48/EC is repealed with effect from 20 November 2026"
+    }
+   ]
+  },
+  "32008R1126": {
+   "act": "32023R1803",
+   "end": "2023-10-16",
+   "parts": [
+    {
+     "article": "Article 4",
+     "words": "Regulation (EC) No 1126/2008 is repealed."
+    },
+    {
+     "article": "Article 5",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "26.9.2023 EN Official Journal of the European Union L 237/1"
+    }
+   ]
+  },
+  "32009L0023": {
+   "act": "32014L0031",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 45",
+     "words": "Directive 2009/23/EC, as amended by the Regulation listed in Annex V, Part A, is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32009L0105": {
+   "act": "32014L0029",
+   "end": "2016-04-20",
+   "parts": [
+    {
+     "article": "Article 43",
+     "words": "Directive 2009/105/EC, as amended by the Regulation listed in Annex V, Part A, is repealed with effect from 20 April 2016"
+    }
+   ]
+  },
+  "32009R0073": {
+   "act": "32013R1307",
+   "end": "2015-01-01",
+   "parts": [
+    {
+     "article": "Article 72(2)",
+     "words": "Regulation (EC) No 73/2009 is repealed."
+    },
+    {
+     "article": "Article 74",
+     "words": "It shall apply from 1 January 2015."
+    }
+   ]
+  },
+  "32009R0428": {
+   "act": "32021R0821",
+   "end": "2021-09-09",
+   "parts": [
+    {
+     "article": "Article 31",
+     "words": "Regulation (EC) No 428/2009 is repealed."
+    },
+    {
+     "article": "Article 32",
+     "words": "shall enter into force on the ninetieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "11.6.2021 EN Official Journal of the European Union L 206/1"
+    }
+   ]
+  },
+  "32009R0597": {
+   "act": "32016R1037",
+   "end": "2016-07-20",
+   "parts": [
+    {
+     "article": "Article 35",
+     "words": "Regulation (EC) No 597/2009 is repealed."
+    },
+    {
+     "article": "Article 36",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "30.6.2016 EN Official Journal of the European Union L 176/55"
+    }
+   ]
+  },
+  "32009R0606": {
+   "act": "32019R0934",
+   "end": "2019-12-07",
+   "parts": [
+    {
+     "article": "Article 16",
+     "words": "Regulation (EC) No 606/2009 is repealed."
+    },
+    {
+     "article": "Article 17(2)",
+     "words": "It shall apply from 7 December 2019."
+    }
+   ]
+  },
+  "32009R0714": {
+   "act": "32019R0943",
+   "end": "2020-01-01",
+   "parts": [
+    {
+     "article": "Article 70",
+     "words": "Regulation (EC) No 714/2009 is repealed."
+    },
+    {
+     "article": "Article 71(2)",
+     "words": "It shall apply from 1 January 2020."
+    }
+   ]
+  },
+  "32009R0715": {
+   "act": "32024R1789",
+   "end": "2025-02-05",
+   "parts": [
+    {
+     "article": "Article 88",
+     "words": "Regulation (EC) No 715/2009 is repealed."
+    },
+    {
+     "article": "Article 89(1)",
+     "words": "It shall apply from 5 February 2025."
+    }
+   ]
+  },
+  "32009R1225": {
+   "act": "32016R1036",
+   "end": "2016-07-20",
+   "parts": [
+    {
+     "article": "Article 24",
+     "words": "Regulation (EC) No 1225/2009 is repealed."
+    },
+    {
+     "article": "Article 25",
+     "words": "shall enter into force on the twentieth day following that of its publication"
+    },
+    {
+     "article": "The Official Journal heading",
+     "words": "30.6.2016 EN Official Journal of the European Union L 176/21"
+    }
+   ]
+  },
+  "32011D0163": {
+   "act": "32022R2293",
+   "end": "2022-12-15",
+   "parts": [
+    {
+     "article": "Article 2",
+     "words": "Decision 2011/163/EU is repealed."
+    },
+    {
+     "article": "Article 3",
+     "words": "It shall apply from 15 December 2022."
+    }
+   ]
+  },
+  "32012R0258": {
+   "act": "32025R0041",
+   "end": "2029-02-12",
+   "parts": [
+    {
+     "article": "Article 45",
+     "words": "Regulation (EU) No 258/2012 is repealed."
+    },
+    {
+     "article": "Article 46",
+     "words": "It shall apply from 12 February 2029."
+    }
+   ]
+  },
+  "32012R1151": {
+   "act": "32024R1143",
+   "end": "2024-05-13",
+   "parts": [
+    {
+     "article": "Article 94",
+     "words": "Regulation (EU) No 1151/2012 is repealed."
+    },
+    {
+     "article": "Article 97",
+     "words": "It shall apply from 13 May 2024."
+    }
+   ]
+  },
+  "32013R0952": {
+   "act": "32026R2108",
+   "end": "2027-09-21",
+   "parts": [
+    {
+     "article": "Article 284(1)",
+     "words": "Regulation (EU) No 952/2013 is repealed."
+    },
+    {
+     "article": "Article 287(2)",
+     "words": "This Regulation shall apply from 21 September 2027."
+    }
+   ]
+  },
+  "32013R1271": {
+   "act": "32019R0715",
+   "end": "2019-01-01",
+   "parts": [
+    {
+     "article": "Article 113",
+     "words": "Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019"
+    }
+   ]
+  },
+  "32014R0680": {
+   "act": "32021R0451",
+   "end": "2021-06-28",
+   "parts": [
+    {
+     "article": "Article 22",
+     "words": "Implementing Regulation (EU) No 680/2014 is repealed."
+    },
+    {
+     "article": "Article 23",
+     "words": "It shall apply from 28 June 2021."
+    }
+   ]
+  },
+  "32018R1046": {
+   "act": "32024R2509",
+   "end": "2024-09-30",
+   "parts": [
+    {
+     "article": "Article 279",
+     "words": "Regulation (EU, Euratom) 2018/1046 is repealed."
+    },
+    {
+     "article": "Article 280",
+     "words": "It shall apply from 30 September 2024."
+    }
+   ]
+  },
+  "32019R0625": {
+   "act": "32022R2292",
+   "end": "2022-12-15",
+   "parts": [
+    {
+     "article": "Article 24",
+     "words": "Delegated Regulation (EU) 2019/625 is repealed."
+    },
+    {
+     "article": "Article 25",
+     "words": "It shall apply from 15 December 2022."
+    }
+   ]
+  },
+  "32019R0626": {
+   "act": "32021R0405",
+   "end": "2021-04-21",
+   "parts": [
+    {
+     "article": "Article 27",
+     "words": "Implementing Regulation (EU) 2019/626 is repealed."
+    },
+    {
+     "article": "Article 28",
+     "words": "It shall apply from 21 April 2021."
+    }
+   ]
+  },
+  "32020R0595": {
+   "act": "32020R1029",
+   "end": "2020-07-17",
+   "parts": [
+    {
+     "article": "Article 2",
+     "words": "Implementing Regulation (EU) 2020/595 is repealed with effect from 17 July 2020."
+    }
+   ]
+  },
+  "32020R0596": {
+   "act": "32020R1028",
+   "end": "2020-07-17",
+   "parts": [
+    {
+     "article": "Article 2",
+     "words": "Implementing Regulation (EU) 2020/596 is repealed with effect from 17 July 2020."
+    }
+   ]
+  }
+ },
+ "notes": {
+  "31970L0524": {
+   "act": "32009R0767",
+   "note": "Regulation (EC) No 1831/2003 repealed the rest of the directive earlier, so the register's end is that of Article 16 only",
+   "parts": [
+    {
+     "article": "Article 30",
+     "words": "Article 16 of Directive 70/524/EEC and Directives 79/373/EEC, 80/511/EEC, 82/471/EEC, 83/228/EEC, 93/74/EEC, 93/113/EC and 96/25/EC, and Decision 2004/217/EC are repealed with effect from 1 September 2010."
+    }
+   ]
+  },
+  "31971R1408": {
+   "act": "32004R0883",
+   "note": "the act keeps legal effect for listed purposes, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 90(1)",
+     "words": "Council Regulation (EEC) No 1408/71 shall be repealed from the date of application of this Regulation. However, Regulation (EEC) No 1408/71 shall remain in force"
+    }
+   ]
+  },
+  "31980L1266": {
+   "act": "31994L0056",
+   "note": "the repealing act states no day of its own entry into force, so its text gives no end",
+   "parts": [
+    {
+     "article": "Article 11",
+     "words": "Council Directive 80/1266/EEC of 16 December 1980 on future cooperation and mutual assistance between the Member States, in the field of air accident investigation ( 4 ) is hereby repealed."
+    }
+   ]
+  },
+  "31988D0566": {
+   "act": "32010D0791",
+   "note": "the repealing decision states no day from which it applies, so its text gives no end",
+   "parts": [
+    {
+     "article": "Article 2",
+     "words": "Decision 88/566/EEC is repealed."
+    }
+   ]
+  },
+  "31992R2913": {
+   "act": "32013R0952",
+   "note": "the text as served dates that from 1 June 2016 and the register from 1 May 2016; a corrigendum may explain it and wasn't read",
+   "parts": [
+    {
+     "article": "Article 286(2)",
+     "words": "Regulation (EEC) No 3925/91, Regulation (EEC) No 2913/92 and Regulation (EC) No 1207/2001 are repealed from the date referred to in Article 288(2)."
+    }
+   ]
+  },
+  "32000L0029": {
+   "act": "32016R2031",
+   "note": "a partial repeal, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 109(1)",
+     "words": "Directive 2000/29/EC is repealed, with the exception of the following provisions"
+    }
+   ]
+  },
+  "32000R0104": {
+   "act": "32013R1379",
+   "note": "a recital keeps its Article 4 applying until 12 December 2014, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 46",
+     "words": "Regulation (EC) No 104/2000 is hereby repealed."
+    },
+    {
+     "article": "Article 49",
+     "words": "It shall apply from 1 January 2014"
+    }
+   ]
+  },
+  "32001L0081": {
+   "act": "32016L2284",
+   "note": "parts of the act end on different days, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 21(1)",
+     "words": "Directive 2001/81/EC is repealed with effect from 1 July 2018. By way of derogation from the first subparagraph: (a) Articles 1 and 4 of and Annex I to Directive 2001/81/EC shall continue to apply until 31 December 2019"
+    }
+   ]
+  },
+  "32002L0065": {
+   "act": "32009L0022",
+   "note": "the act the register names as repealing it repeals only Article 19 of it, so it gives no end for the whole act",
+   "parts": [
+    {
+     "article": "Annex II",
+     "words": "Directive 2002/65/EC of the European Parliament and of the Council ( OJ L 271, 9.10.2002, p. 16 ). Article 19 only"
+    }
+   ]
+  },
+  "32006R1013": {
+   "act": "32024R1157",
+   "note": "listed provisions keep applying to different days, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 85(1)",
+     "words": "Regulation (EC) No 1013/2006 is repealed with effect from 20 May 2024."
+    },
+    {
+     "article": "Article 85(2)",
+     "words": "However, the provisions of Regulation (EC) No 1013/2006 shall continue to apply until 21 May 2026 except for"
+    }
+   ]
+  },
+  "32007R0834": {
+   "act": "32018R0848",
+   "note": "the register's end of 31 December 2021 suggests an amending act moved this date; none was read, so the text as adopted settles nothing",
+   "parts": [
+    {
+     "article": "Article 56",
+     "words": "Regulation (EC) No 834/2007 is repealed."
+    },
+    {
+     "article": "Article 61",
+     "words": "It shall apply from 1 January 2021."
+    }
+   ]
+  },
+  "32007R1234": {
+   "act": "32013R1308",
+   "note": "listed provisions keep applying to different days, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 230(1)",
+     "words": "Regulation (EC) No 1234/2007 is repealed. However, the following provisions of Regulation (EC) No 1234/2007 shall continue to apply"
+    }
+   ]
+  },
+  "32010R0995": {
+   "act": "32023R1115",
+   "note": "the register's later end suggests an amending act moved this date; none was read, so the text as adopted settles nothing",
+   "parts": [
+    {
+     "article": "Article 37(1)",
+     "words": "Regulation (EU) No 995/2010 is repealed with effect from 30 December 2024."
+    }
+   ]
+  },
+  "32013R1306": {
+   "act": "32021R2116",
+   "note": "listed articles keep applying, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 104(1)",
+     "words": "Regulation (EU) No 1306/2013 is repealed. However:"
+    }
+   ]
+  },
+  "32014L0061": {
+   "act": "32024R1309",
+   "note": "parts of the act end on different days, so no one day ends the whole act",
+   "parts": [
+    {
+     "article": "Article 18(1)",
+     "words": "Directive 2014/61/EU is repealed with effect from 11 May 2024."
+    },
+    {
+     "article": "Article 18(2)",
+     "words": "of that Directive shall remain in force until 12 May 2026"
+    }
+   ]
+  }
+ }
+}
