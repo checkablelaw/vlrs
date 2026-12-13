@@ -167,6 +167,12 @@ def head_notes(text, art_start, containers=True, article=True):
     return out
 
 
+def last_note(part):
+    """The note that closes part, followed only by closing tags: Fedlex puts the note of an inserted or reworded paragraph at its end."""
+    found = list(re.finditer(r'<authorialNote\b.*?</authorialNote>', part or '', re.S))
+    return [found[-1].group(0)] if found and re.fullmatch(r'(?:\s|</[^>]+>)*', part[found[-1].end():]) else []
+
+
 def article_by_eid(text, eid):
     m = re.search(r'<article\b[^>]*\beId="%s"[^>]*>' % re.escape(eid), text)
     return element(text, m.start()) if m else None
@@ -306,6 +312,12 @@ def decide(row, calls):
         above = [german_date(d) for n in head_notes(t['text'], m.start(), article=False) if re.search(r'Eingefügt durch|Fassung gemäss', n)
                  for d in re.findall(r'in Kraft seit (\d{1,2}\. \S+ \d{4})', n)]
         above = [d for d in above if d and d <= earliest]
+        undated_above = [n for n in head_notes(t['text'], m.start(), article=False)
+                         if re.search(r'Eingefügt durch|Fassung gemäss', n) and not re.search(r'in Kraft seit', n)]
+        if not amending and undated_above:
+            out.pop('source_in_force_from')
+            return {**out, 'result': 'undetermined', 'case': 'source_before_coverage',
+                    'explanation': f'The source unit has its words in the first version Fedlex holds ({S}), and a note on a heading above it inserts or amends it without a date.'}
         if not amending and above and max(above) <= S:
             S = out['source_in_force_from'] = max(above)
             out['caveat'] = 's_from_container_note'
@@ -320,6 +332,14 @@ def decide(row, calls):
             return {**out, 'result': 'undetermined', 'case': 'source_before_coverage',
                     'explanation': f'The source unit has its words in the first version Fedlex holds ({S}), the act entered into force on {entry}, '
                                    'and a note that amends the unit states no date.'}
+        later = [d for o in outer for n in last_note(o) if n not in words and re.search(r'Eingefügt durch|Fassung gemäss', notes(n)[0])
+                 for d in [german_date(x) for x in re.findall(r'in Kraft seit (\d{1,2}\. \S+ \d{4})', notes(n)[0])] if d and d > S]
+        if later:
+            out.pop('source_in_force_from')
+            out.pop('caveat', None)
+            return {**out, 'result': 'undetermined', 'case': 'source_before_coverage',
+                    'explanation': f'The source unit has its words in the first version Fedlex holds ({svs[i][0]}). A note at the end of a unit that holds it '
+                                   f'inserts or amends text from {max(later)}, and its place does not show whether that text is the source unit.'}
     q, tacts = acts(tgt['sr'])
     calls.append(q)
     if not tacts:
@@ -356,6 +376,12 @@ def decide(row, calls):
     out['target_act'] = t_act
     checked = {}
 
+    def through(i):
+        if i == len(tvs) - 1 and tvs[i][1] and tvs[i][1] < D and p(i):
+            out['target_last_printed'] = tvs[i][0]
+            return (datetime.date.fromisoformat(tvs[i][1]) + datetime.timedelta(days=1)).isoformat()
+        return ''
+
     def p(idx):
         if idx not in checked:
             checked[idx] = printed(unit(text_at(tvs, idx, calls), tgt))
@@ -378,6 +404,25 @@ def decide(row, calls):
     if jD is not None and p(jD):
         out['target_checked'] = ' '.join(tvs[k][0] for k in sorted(checked))
         return {**out, 'result': 'resolved', 'case': 'printed_on_d', 'explanation': 'Fedlex prints the target on D.'}
+    entry = next((en for a, en, _ in tacts if a == t_act), '')
+    if entry and entry > S:
+        cover = next((a for a, en, e in tacts if en and en <= S and (not e or e > S)), None)
+        if cover is None:
+            out['target_checked'] = ' '.join(tvs[k][0] for k in sorted(checked))
+            return {**out, 'result': 'undetermined', 'case': 'target_act_entered_after_source',
+                    'explanation': f'No act Fedlex files under SR {tgt["sr"]} was in force on S ({S}); {t_act} entered into force on {entry}.'}
+        q, cvs = versions(cover)
+        calls.append(q)
+        if not cvs:
+            for k in ('target_first_version', 'target_checked'):
+                out.pop(k, None)
+            return {**out, 'target_act': cover, 'result': 'undetermined', 'case': 'target_act_unread',
+                    'explanation': f'The act in force under SR {tgt["sr"]} on S ({S}) is {cover}, and Fedlex holds no German XML version of it.'}
+        t_act, tvs = cover, cvs
+        out['target_act'] = t_act
+        checked.clear()
+        jS, jD = on(tvs, S), on(tvs, D)
+        out['target_first_version'] = tvs[0][0]
     if jS is not None and p(jS):
         top = jD if jD is not None else len(tvs) - 1
         lo, hi = jS + 1, top
@@ -387,7 +432,7 @@ def decide(row, calls):
                 lo = mid + 1
             else:
                 hi = mid
-        end = refine(lo)
+        end = through(lo) or refine(lo)
         out.update(target_ended_on=end, target_checked=' '.join(tvs[k][0] for k in sorted(checked)))
         return {**out, 'result': 'resolved_at_other_date', 'case': case_of(end),
                 'explanation': f'The target is printed on S ({S}) and not from {end}.'}
@@ -400,7 +445,7 @@ def decide(row, calls):
                 lo = mid
             else:
                 hi = mid - 1
-        end = refine(lo + 1) if lo + 1 < len(tvs) else ''
+        end = refine(lo + 1) if lo + 1 < len(tvs) else through(lo)
         out.update(target_ended_on=end, target_checked=' '.join(tvs[k][0] for k in sorted(checked)))
         return {**out, 'result': 'resolved_at_other_date', 'case': case_of(end), 'explanation': f'The target was last printed before {end}; S is {S}.'}
     if upto < 0 and p(0):
@@ -422,7 +467,7 @@ def decide(row, calls):
                 lo = mid + 1
             else:
                 hi = mid
-        end = refine(lo)
+        end = through(lo) or refine(lo)
         out.update(target_ended_on=end, target_checked=' '.join(tvs[k][0] for k in sorted(checked)))
         return {**out, 'result': 'resolved_at_other_date', 'case': case_of(end), 'caveat': caveat(out, 'target_dates_from_notes'),
                 'explanation': f'S ({S}) is before the first version Fedlex holds of the target act ({tvs[0][0]}); the target is printed there, '
@@ -448,7 +493,7 @@ def decide(row, calls):
         break
     if upto < 0:
         return {**out, 'result': 'undetermined', 'case': 'target_before_coverage',
-                'explanation': f'Fedlex holds no version of the target act on S ({S}); its first is {tvs[0][0]}.'}
+                'explanation': f'Fedlex holds no version of the target act on S ({S}); its first is {tvs[0][0]}, and the versions read ({out["target_checked"]}) don\'t print the target.'}
     return {**out, 'result': 'dangling', 'case': 'not_printed', 'caveat': caveat(out, 'checked_dates_only'),
             'explanation': f'The target is printed in none of the versions read ({out["target_checked"]}).'}
 

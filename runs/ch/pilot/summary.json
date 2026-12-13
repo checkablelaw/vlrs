@@ -7,16 +7,17 @@
  "annex": null,
  "results": {
   "dangling": 5,
-  "resolved_at_other_date": 40,
-  "undetermined": 15
+  "resolved_at_other_date": 41,
+  "undetermined": 14
  },
  "results_by_case": {
   "dangling / no_act_under_sr": 1,
   "dangling / not_printed": 4,
-  "resolved_at_other_date / ended_after_source": 30,
+  "resolved_at_other_date / ended_after_source": 31,
   "resolved_at_other_date / ended_before_source": 7,
   "resolved_at_other_date / ended_on_source_date": 3,
-  "undetermined / target_before_coverage": 15
+  "undetermined / source_before_coverage": 1,
+  "undetermined / target_before_coverage": 13
  },
  "review": "Not reviewed. A trial run under no annex."
 }

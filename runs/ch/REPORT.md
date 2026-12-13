@@ -6,7 +6,7 @@ This is a trial run under no annex, not reviewed. VLRS 0.1.0-beta.1 has an annex
 
 This is the notice that Art. 49 para. 1 let. c of the Swiss Publications Ordinance (PublV) asks of anyone who reuses Fedlex's data: this is not an official publication, and only the Federal Chancellery's publication is authoritative.
 
-lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snapshot of 11 December 2026. This run reads every one of them against Fedlex's dated consolidations, in German, and asks when the reference broke. **172 cite a unit that was in force when the citing text took its words and ended later. 48 cite a unit that had already ended before that day (37) or ended on it (11). 31 cite a unit or act that no version read prints. 53 can't be dated**, 52 of them because Fedlex's versions of the cited act start after the citing text took its words. lean-ch-law's data states none of these four. The results are mechanical: a program computed them from Fedlex's versions, notes and act dates. Every comparison with lean-ch-law's own verdicts and notes below is reading.
+lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snapshot of 11 December 2026. This run reads every one of them against Fedlex's dated consolidations, in German, and asks when the reference broke. **177 cite a unit that was in force when the citing text took its words and ended later. 48 cite a unit that had already ended before that day (37) or ended on it (11). 31 cite a unit or act that no version read prints. 48 can't be dated**, 45 of them because Fedlex holds no version of the cited act from the day the citing text took its words. lean-ch-law's data states none of these four. The results are mechanical: a program computed them from Fedlex's versions, notes and act dates. Every comparison with lean-ch-law's own verdicts and notes below is reading.
 
 ## What was checked
 
@@ -18,8 +18,8 @@ The run asks of each row: on the day the citing unit took the words it has now (
 
 1. D is lean-ch-law's snapshot date, 2026-12-11. K, the day Fedlex was read, is also 2026-12-11.
 2. Fedlex's SPARQL endpoint lists each act's consolidations with the dates they apply from and to, and serves each as Akoma Ntoso XML. The run reads the German XML with the highest manifestation number for each date. A unit is printed in a version when its element holds words other than its number, heading and notes. A repealed unit is printed as '...' or 'Aufgehoben', with a note.
-3. S is the first version date from which the citing unit has, without a break, the words it has on D. Where the citing unit already has those words in the first version Fedlex holds, S comes from the notes instead: the latest 'in Kraft seit' date of a note that changed the unit, or the act's entry into force when no note did (`s_from_notes`, 165 rows). 22 rows take S from a note on the title or chapter that holds the article (`s_from_container_note`).
-4. The cited unit is read on S and on D, and its end is found by binary search between them. Printed on S and not on D: ended after the source. Printed only before S: ended before the source, or on its date. The end is the first version that doesn't print the unit, or the date of a repeal note in that version where the note falls between the two versions (`end_from_note`). `target_last_printed` gives the last version that prints it, so each such end is a window. Where the unit isn't printed in any version read but carries an 'Aufgehoben ... mit Wirkung seit' note, the note gives the end (`target_dates_from_notes`). Printed in no version read and with no such note: dangling.
+3. S is the first version date from which the citing unit has, without a break, the words it has on D. Where the citing unit already has those words in the first version Fedlex holds, S comes from the notes instead: the latest 'in Kraft seit' date of a note that changed the unit, or the act's entry into force when no note did (`s_from_notes`, 163 rows). 22 rows take S from a note on the title or chapter that holds the article (`s_from_container_note`).
+4. The cited unit is read on S and on D, and its end is found by binary search between them. Printed on S and not on D: ended after the source. Printed only before S: ended before the source, or on its date. The end is the first version that doesn't print the unit, or the date of a repeal note in that version where the note falls between the two versions (`end_from_note`). Where the last version of an act that has ended still prints the unit, the end is the day after that version stops applying. `target_last_printed` gives the last version that prints it, so each such end is a window. Where the unit isn't printed in any version read but carries an 'Aufgehoben ... mit Wirkung seit' note, the note gives the end (`target_dates_from_notes`). Printed in no version read and with no such note: dangling.
 5. A cited act ends on its `dateNoLongerInForce`. Where Fedlex states none, it ends the day after its `dateEndApplicability` (`act_end_from_applicability`). Where the citing unit's footnote links an act under the cited SR number that was in force on S, the run reads that act (`target_act_from`: `footnote_link`); otherwise the act in force on S (`sr_number`).
 
 Every row's requests are in `results/rows.jsonl`. The program is in `src/`.
@@ -28,29 +28,36 @@ Every row's requests are in `results/rows.jsonl`. The program is in `src/`.
 
 | Result | Case | Rows |
 |---|---|---:|
-| resolved at another date | ended after the source | 172 |
+| resolved at another date | ended after the source | 177 |
 | | ended before the source | 37 |
 | | ended on the source's date | 11 |
 | dangling | not printed in any version read | 25 |
 | | no act under the SR number | 6 |
-| undetermined | the cited act's versions start after S | 52 |
-| | the citing unit's notes give no date | 1 |
+| undetermined | the cited act's versions start after S | 43 |
+| | Fedlex holds no German version of the act in force on S | 2 |
+| | the notes on or around the citing unit don't date its words | 3 |
 
 By lean-ch-law's verdict, counted:
 
 | Their verdict | Ended after | Ended before or on | Dangling | Undetermined | Rows |
 |---|---:|---:|---:|---:|---:|
-| confirmed | 133 | 32 | 18 | 28 | 211 |
-| known | 21 | 6 | 4 | 17 | 48 |
+| confirmed | 134 | 32 | 18 | 27 | 211 |
+| known | 25 | 6 | 4 | 13 | 48 |
 | not an error | 18 | 6 | 6 | 3 | 33 |
 | false positive | 0 | 4 | 3 | 5 | 12 |
-| all | 172 | 48 | 31 | 53 | 304 |
+| all | 177 | 48 | 31 | 48 | 304 |
 
-These counts are corrected. Some Fedlex files split an article's number over two elements, as in 'Art' and '. 31a', and the program didn't find those articles. 3 rows change. Rows 194 and 203 move from dangling to ended on the source's date, 1 January 2025: Art. 31a para. 3 of the PBG was last printed in the version of 1 September 2023. Row 037's end moves from 1 July 2021 to 1 January 2023, the day Fedlex notes Art. 663b<sup>bis</sup> OR as repealed. Mechanical.
+These counts are corrected for five faults in the program: 9 rows change their result, 2 their end and 3 their reason. Mechanical.
+
+- Some Fedlex files split an article's number over two elements, as in 'Art' and '. 31a', and the program didn't find those articles. Rows 194 and 203 move from dangling to ended on the source's date, 1 January 2025: Art. 31a para. 3 of the PBG was last printed in the version of 1 September 2023. Row 037's end moves from 1 July 2021 to 1 January 2023, the day Fedlex notes Art. 663b<sup>bis</sup> OR as repealed.
+- The program passed over an undated note, on a heading above the citing unit, that inserts or amends the unit, and took the act's entry into force as S. Row 243, IVG Art. 3b citing KVG Art. 11 to 15, got S 15 October 1959, before the KVG existed. It's now undetermined.
+- Where Fedlex files several acts under the cited SR number, the program read the one in force on D, even when it came into force after S. Now it reads the act in force on S. 6 rows (042, 043, 218, 219, 279, 280) cite Art. 3 of the old DSG, which Fedlex prints until that act ended on 1 September 2023, so they move from undetermined to ended after the source. In rows 107 and 214, Fedlex holds no German version of the act in force on S (`target_act_unread`).
+- Where the cited unit was still printed in the last version of an act that has since ended, the program gave that version's first day as the end. The end is now the day after that version stops applying. Row 274's end moves from 1 July 2025 to 1 December 2025, the day Fedlex states SR 916.161's act of 2010 no longer in force.
+- The program read amendment notes only from a unit's number and heading. Fedlex puts the note of an inserted paragraph at its end. Row 272's citing paragraph, Art. 2 para. 1<sup>bis</sup> of SR 916.407, was inserted from 1 January 2020, but the program took S from an older note on the article, 1 January 2014. Where a unit around the citing unit ends with such a note dated after S, the row is now undetermined, because the note's place doesn't show which text it dates.
 
 ## Against lean-ch-law's notes and verdicts (reading)
 
-**Where his notes give an end date, most agree with ours.** Of the 220 rows with an end, lean-ch-law's note gives a date or year for the end in 164. In 132 the date matches ours, such as Art. 61a RVOG, Art. 12 VGG and Art. 50 StBOG, all repealed on 5 December 2011 (rows 074, 076 and 090). Of the other 32, 8 match a date of another event, such as the year the cited act was adopted, and 1 (row 093) falls inside our window: the German XML versions of the ZGB jump from 2011 to 2021, so our end is 'between 2011 and 2021', and his 2013 fits.
+**Where his notes give an end date, most agree with ours.** Of the 225 rows with an end, lean-ch-law's note gives a date or year for the end in 165. In 133 the date matches ours, such as Art. 61a RVOG, Art. 12 VGG and Art. 50 StBOG, all repealed on 5 December 2011 (rows 074, 076 and 090). Of the other 32, 8 match a date of another event, such as the year the cited act was adopted, and 1 (row 093) falls inside our window: the German XML versions of the ZGB jump from 2011 to 2021, so our end is 'between 2011 and 2021', and his 2013 fits.
 
 **Three clusters differ.**
 
@@ -60,7 +67,7 @@ These counts are corrected. Some Fedlex files split an article's number over two
 
 **lean-ch-law has since taken Fedlex's dates for all three.** Its pull request 53 changed the notes of the 24 rows they concern. Its pull request 68 gives each finding a stable id, which `their_id` holds here. A program matched 302 of the 304 rows to exactly one id at its commit dd69f8a. Pull request 67 removed the finding of row 045 and reported that of row 057 as a different finding, on a repealed range of articles, so those two have none.
 
-**'Confirmed' and 'not an error' look the same by date.** 133 of his 211 confirmed rows ended after the citing text took its words, and so did 18 of his 33 'not an error' rows. His verdict turns on intent, such as a spent transitional rule that keeps old law on purpose; the run dates a reference and makes no judgement on whether it was meant. 5 of the 6 dangling 'not an error' rows cite provisions of the Anti-Money Laundering Act adopted in AS 2026 322 and not yet in force, which no version read prints.
+**'Confirmed' and 'not an error' look the same by date.** 134 of his 211 confirmed rows ended after the citing text took its words, and so did 18 of his 33 'not an error' rows. His verdict turns on intent, such as a spent transitional rule that keeps old law on purpose; the run dates a reference and makes no judgement on whether it was meant. 5 of the 6 dangling 'not an error' rows cite provisions of the Anti-Money Laundering Act adopted in AS 2026 322 and not yet in force, which no version read prints.
 
 **The run can't test his false positives.** It reads the target lean-ch-law's row names, so it can't show that a citation was parsed wrongly. Of his 12 false positives, 3 dangle, 4 ended before or on S, and 5 can't be dated.
 
@@ -74,7 +81,7 @@ Before this run, a pilot read 60 of the same rows, drawn with `random.Random(202
 
 ## Does the method hold
 
-It holds, with two changes from the Dutch method, both because Fedlex's German XML starts late. For 187 of the 304 rows, the citing unit already has its present words in the first version Fedlex holds, so S comes from its notes. And where the XML skips years, an end found between two versions is a window: 93 ends are, 28 of them wider than a year and 7 wider than three years. The notes are regular enough for a program to read, but a date read from a note is weaker than a version boundary, so each such row says so in its caveats.
+It holds, with two changes from the Dutch method, both because Fedlex's German XML starts late. For 185 of the 304 rows, the citing unit already has its present words in the first version Fedlex holds, so S comes from its notes. And where the XML skips years, an end found between two versions is a window: 92 ends are, 28 of them wider than a year and 7 wider than three years. The notes are regular enough for a program to read, but a date read from a note is weaker than a version boundary, so each such row says so in its caveats.
 
 ## Limits
 

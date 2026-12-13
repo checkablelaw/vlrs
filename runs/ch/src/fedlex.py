@@ -31,7 +31,7 @@ def get(url, accept='*/*'):
         with open(fn) as f:
             return json.load(f)
     if os.environ.get('FEDLEX_OFFLINE'):
-        return {'status': 0, 'url': url, 'text': '', 'sha256': ''}
+        raise RuntimeError(f'FEDLEX_OFFLINE: {url} is not in the cache')
     os.makedirs(CACHE, exist_ok=True)
     for attempt in range(4):
         wait = _last[0] + MIN_GAP - time.time()
