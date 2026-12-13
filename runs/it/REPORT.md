@@ -141,6 +141,10 @@ The `number_in_words` rule (mechanical) is false for 57 article numbers and 4 co
 - `...1977-07-24;616~art82!vig=2008-04-23`: `sha256:4fe427a52f092cf095fd31e0481d63272e03262c971e00f2636733f14f30dccd`
 - `...1977-07-24;616~art82!vig=1986-07-30`: `sha256:63e89b6af81f93821733bd0e739de2a8720b5559677815980e73e9ab437fa5fb`
 
+## Who read
+
+No person read a page or a row for this run. An AI model working as an agent for Steddle did the readings this report names: the start days of E00064, E00070 and E00318, the 14 rows checked against their pages after the reader fixes (E00747, E00748, E00156, E00437, E00303, E00176, E00527, E00328, E00642, E00745, E00100, E00283, E00284, E00491), and E00726's '61 bis'. The model's session ran Anthropic's Claude; which version ran the turns of 11 December isn't recorded. Everything in `results/` is mechanical, the words check and each row's explanation included: a program writes the explanation from the row's own fields. No record shows that Mischa Sigtermans, who drafts VLRS, read any page or row. His recorded part is a decision on the method: S is the first day of the citing article's present version, and the words' day is a second column.
+
 ## Limits
 
 - Normattiva serves HTML pages with navigation and session markup, so a fingerprint names the bytes received that day, not a stable text. It states no hash of its own. Every row carries `publisher_hash_absent` and `windows_as_stated_now`.

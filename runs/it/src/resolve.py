@@ -169,6 +169,31 @@ def register_link(page, target_urn, target_article):
     return None
 
 
+CASE_TEXT = {'ended_after_source': 'the target was printed on S and ended after it',
+             'ended_on_source_date': 'the target ended on S',
+             'ended_before_source': 'the target had ended before S',
+             'printed_after_source': "the target wasn't printed on S and was printed later, though not on D"}
+
+
+def explain(r):
+    """The row's explanation, from its own fields, after any note the resolution already wrote."""
+    lp = r.get('target_last_printed') or {}
+    if r.get('result') == 'resolved':
+        own = f"Normattiva prints the target on D, in the version from {r['target_printed_on_D_from']}."
+    elif r.get('result') == 'resolved_at_other_date' and lp and r.get('case') in CASE_TEXT:
+        own = f"Normattiva last prints the target in the version from {lp['from']} to {lp['to']}, and not from {r['target_ended_on']}"
+        if r.get('marker_on_d_from'):
+            own += f". The version from {r['marker_on_d_from']} prints '{r['target_end_marker']}'."
+        else:
+            own += f", where it prints '{r['target_end_marker']}'." if r.get('target_end_marker') else '.'
+        own += f" S is {r['source_in_force_from']}, so {CASE_TEXT[r['case']]}."
+        if r.get('case_at_words_day'):
+            own += f" On the words' day, {r['words_in_source_from']}, the case is {r['case_at_words_day']}."
+    else:
+        return r.get('explanation')
+    return ' '.join(x for x in (r.get('explanation'), own) if x)
+
+
 def classify(S, E, last_printed_from, printed_on_S):
     if S is None:
         return None
@@ -258,7 +283,7 @@ def resolve(row):
         r['result'] = 'undetermined'
         r['because'] = 'renditions_unread'
         r['explanation'] = ('Normattiva shows neither text nor marker for the article on D or in the original text '
-                            '(reading of two pages). It lists no versions for an article it does not hold, so the '
+                            '(the program read two pages). It lists no versions for an article it does not hold, so the '
                             'versions in between were not read.')
         return r
 
@@ -350,6 +375,8 @@ def main():
         if unlocated and 'caveats' in res:
             res['caveats'].append('comma_not_located')
             res['comma_not_located_in'] = sorted(set(unlocated))
+        if explain(res):
+            res['explanation'] = explain(res)
         res['reads'] = [x for x in reads]
         reads.clear()
         unlocated.clear()
