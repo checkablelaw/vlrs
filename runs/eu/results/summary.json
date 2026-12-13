@@ -4,13 +4,15 @@
  "K": "2026-12-11",
  "annex": null,
  "results": {
-  "resolved_at_other_date": 835,
-  "undetermined": 44
+  "resolved_at_other_date": 830,
+  "undetermined": 49
  },
  "cases": {
+  "end_before_target": 2,
+  "end_disowned_by_reading": 3,
   "end_not_stated": 3,
-  "ended_after_source": 703,
-  "ended_before_source": 128,
+  "ended_after_source": 701,
+  "ended_before_source": 125,
   "ended_on_source_date": 4,
   "several_ends_stated": 28,
   "source_date_unknown": 13
@@ -18,15 +20,15 @@
  "ended": {
   "chain_carries_to_act_in_force": {
    "no": 390,
-   "unread": 168,
-   "yes": 277
+   "unread": 166,
+   "yes": 274
   },
   "no_clause_with_spent_amendments": 390,
   "no_clause_without_spent_amendments": 375,
   "unit_kind": {
    "after_done_at": 21,
    "annex": 49,
-   "article": 615,
+   "article": 610,
    "recital_only": 124,
    "title_or_citations": 4,
    "unread": 22
@@ -44,12 +46,12 @@
   "agriculture": {
    "no": 19,
    "unread": 3,
-   "yes": 69
+   "yes": 68
   },
   "all": {
    "no": 342,
-   "unread": 152,
-   "yes": 122
+   "unread": 150,
+   "yes": 120
   },
   "class_a": {
    "no": 19

@@ -32,6 +32,7 @@
 - The Italian trial run's report gave 569 of 602 on the words' day where the rows give 562, and 362 linked pages where 333 rows carry a link. Its summary named a model for the whole run and readings the report doesn't; both now say the same. The README says what each run's report says about who read.
 - The Swiss trial run's replay notes gave 1 509 requests and 446 for the pilot, where the rows name 1 507 and 443.
 - The EU trial run takes every reading of a repealing act from one file, `runs/eu/src/readings.json`, which the rows proposed to eu-law-lean and lean-eu-law build from too. 4 rows end one day earlier: the register gives the day the repeal took effect as the act's end of validity, and the run added a day. No case and no count changes. The report now says that an end no reading checked may be one day late, as it was for 26 of the 62 acts read that have one stated end.
+- The EU trial run gets three rules for the end of a cited act. Where the register states one end and the repeal clause the row quotes names that day or a later one, the clause's day is the end: 13 rows end one day earlier and 2 end on 1 January 2011, not 16 December 2010, with no case changing. A model's reading that says the register's end doesn't end the whole act takes the end away, and an end before the cited act's own date is no end: 5 rows become undetermined. Ended rows go from 835 to 830 and undetermined rows from 44 to 49; rows with no clause stay at 390. The Italian trial run's report and annex questions no longer say who decided how S is read.
 
 ## [0.1.0-beta.1]
 

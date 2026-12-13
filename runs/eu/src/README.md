@@ -20,7 +20,7 @@ The other programs:
 - `extract.py` rebuilds `input.csv` from eu-law-lean's generated lists and the class A cases of its report.
 - `pilot.py` and `register_pilot.py` replay the 60-row pilot in `pilot/`, through Bron (`BRON_OFFLINE=1`) and through the register.
 - `register.py` and `bron.py` are the two paced, cached clients; `register_pilot.py` holds the date rule the full run uses.
-- `test_register.py` tests how S is read: `python3 -I -B runs/eu/src/test_register.py`.
+- `test_register.py` tests how S and the end are read: `python3 -I -B runs/eu/src/test_register.py`.
 - `date_rows.py` dates the reference rows of [lean-eu-law](https://github.com/GustavFredrikson/lean-eu-law) at commit `b6e8ae52`, checked out as `sources/lean-eu-law/` in the work folder, by Cellar's metadata and this run's date rule. It writes `lean-eu-law/rows-all.jsonl` in the work folder: `python3 -I -B runs/eu/src/date_rows.py all`.
 - `to_vlrs.py` turns those rows into the `vlrs/` folder proposed to lean-eu-law: `python3 -I -B runs/eu/src/to_vlrs.py all <folder>`. Neither program writes in this run's folder.
 
@@ -32,7 +32,13 @@ S is the earliest date Cellar lists as an entry into force (`resource_legal_date
 
 The end is the day after the last day Cellar gives as the target's end of validity (`resource_legal_date_end-of-validity`). Where an AI model read the repealing act, `readings.json` holds the act, the articles and their words, and the day they give as the first day the target is out, and the run takes that day. A reading applies only where every quoted part is in the act's English text. This run, the rows proposed to eu-law-lean and the `vlrs/` folder proposed to lean-eu-law all take their readings from this one file; a new reading goes here.
 
-Of the 62 acts read for which Cellar states one end, the day after it was right for 30, one day late for 26 and wrong by more than a day for 6. The 26 were late because the repeal took effect on the day Cellar gives as the end. So where no repealing act was read, the end may be one day late, or further off.
+Three more rules apply. The first and the third are mechanical; a row the second makes undetermined has basis reading.
+
+- Where the register states one end and no model read the repealing act, the run looks in the repeal clause it quotes in `repeal_words` for the day of repeal ('repealed with effect from', 'as from', 'as of', 'from' or 'on' a date). Where the clause names the register's end or a later day, that day is the end. A clause that names an earlier day may have been moved by a later act, and one that names several days needs a reading, so in both the register's end stands and the row says which days the clause names. The run writes every such clause under `clauses` in `readings.json`, so the forks give the same end and the same sentence. A program found these clauses and no model read them.
+- A note in `readings.json` is a reading that gives no end. Most say that no one day ends the whole act. Where the register states one end, such a note takes it away and the row is undetermined (`end_disowned_by_reading`). A note with `register_end_stands` says only that the text gives no day, and the register's end stands.
+- An end before the cited act's own date is no end: the row is undetermined (`end_before_target`).
+
+Of the 62 acts read for which Cellar states one end, the day after it was right for 30, one day late for 26 and wrong by more than a day for 6. The 26 were late because the repeal took effect on the day Cellar gives as the end. So where no repealing act was read and its clause names no day, the end may be one day late, or further off.
 
 ## What a check from an empty cache costs
 

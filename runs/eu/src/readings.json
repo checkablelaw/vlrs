@@ -1,5 +1,5 @@
 {
- "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048 and 32013R1271, read by an AI model in an earlier session whose model is not recorded. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text",
+ "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048 and 32013R1271, read by an AI model in an earlier session whose model is not recorded. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
  "ends": {
   "31972R0574": {
    "act": "32009R0987",
@@ -894,6 +894,7 @@
   "31980L1266": {
    "act": "31994L0056",
    "note": "the repealing act states no day of its own entry into force, so its text gives no end",
+   "register_end_stands": true,
    "parts": [
     {
      "article": "Article 11",
@@ -904,6 +905,7 @@
   "31988D0566": {
    "act": "32010D0791",
    "note": "the repealing decision states no day from which it applies, so its text gives no end",
+   "register_end_stands": true,
    "parts": [
     {
      "article": "Article 2",
@@ -913,7 +915,7 @@
   },
   "31992R2913": {
    "act": "32013R0952",
-   "note": "the text as served dates that from 1 June 2016 and the register from 1 May 2016; a corrigendum may explain it and wasn't read",
+   "note": "the text as served dates the repeal from 1 June 2016 and the register from 1 May 2016; a corrigendum may explain it and wasn't read",
    "parts": [
     {
      "article": "Article 286(2)",
@@ -923,7 +925,7 @@
   },
   "32000L0029": {
    "act": "32016R2031",
-   "note": "a partial repeal, so no one day ends the whole act",
+   "note": "the repeal is partial, so no one day ends the whole act",
    "parts": [
     {
      "article": "Article 109(1)",
@@ -982,6 +984,7 @@
   "32007R0834": {
    "act": "32018R0848",
    "note": "the register's end of 31 December 2021 suggests an amending act moved this date; none was read, so the text as adopted settles nothing",
+   "register_end_stands": true,
    "parts": [
     {
      "article": "Article 56",
@@ -1006,6 +1009,7 @@
   "32010R0995": {
    "act": "32023R1115",
    "note": "the register's later end suggests an amending act moved this date; none was read, so the text as adopted settles nothing",
+   "register_end_stands": true,
    "parts": [
     {
      "article": "Article 37(1)",
@@ -1036,6 +1040,311 @@
      "words": "of that Directive shall remain in force until 12 May 2026"
     }
    ]
+  }
+ },
+ "clauses": {
+  "31971L0118": {
+   "act": "31996L0023",
+   "days": [
+    "1997-07-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 36",
+     "words": "Directives 85/358/EEC and 86/469/EEC and Decisions 89/187/EEC and 91/664/EEC are hereby repealed as from 1 July 1997."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "31980R3033": {
+   "act": "31993R3448",
+   "end": "1994-01-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 21",
+     "words": "Regulation (EEC) No 3033/80 shall be repealed on 1 January 1994."
+    }
+   ]
+  },
+  "31983R0171": {
+   "act": "31986R3094",
+   "end": "1987-01-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 16",
+     "words": "Regulation (EEC) No 171/83 is hereby repealed on the date of entry into force of this Regulation, with the exception of Articles 2 to 17 and Article 21, which shall be repealed on 1 January 1987."
+    }
+   ]
+  },
+  "31985L0358": {
+   "act": "31996L0023",
+   "end": "1997-07-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 36",
+     "words": "Directives 85/358/EEC and 86/469/EEC and Decisions 89/187/EEC and 91/664/EEC are hereby repealed as from 1 July 1997."
+    }
+   ]
+  },
+  "31986L0469": {
+   "act": "31996L0023",
+   "end": "1997-07-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 36",
+     "words": "Directives 85/358/EEC and 86/469/EEC and Decisions 89/187/EEC and 91/664/EEC are hereby repealed as from 1 July 1997."
+    }
+   ]
+  },
+  "31987L0102": {
+   "act": "32008L0048",
+   "days": [
+    "2010-05-12"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 29",
+     "words": "Directive 87/102/EEC shall be repealed with effect from 12 May 2010."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "31988R2776": {
+   "act": "31996R0296",
+   "end": "1995-10-16",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 9",
+     "words": "Regulation (EEC) No 2776/88 is hereby repealed with effect from 16 October 1995."
+    }
+   ]
+  },
+  "31990L0220": {
+   "act": "32001L0018",
+   "end": "2002-10-17",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 36",
+     "words": "Directive 90/220/EEC shall be repealed on 17 October 2002."
+    }
+   ]
+  },
+  "31990L0313": {
+   "act": "32003L0004",
+   "end": "2005-02-14",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 11",
+     "words": "Directive 90/313/EEC is hereby repealed with effect from 14 February 2005."
+    }
+   ]
+  },
+  "31990L0385": {
+   "act": "32017R0745",
+   "days": [
+    "2020-05-26"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 122",
+     "words": "Without prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2020, with the exception of:"
+    }
+   ],
+   "register_end_stands": true
+  },
+  "31993L0042": {
+   "act": "32017R0745",
+   "days": [
+    "2020-05-26"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 122",
+     "words": "Without prejudice to Articles 120(3) and (4) of this Regulation, and without prejudice to the obligations of the Member States and manufacturers as regards vigilance and to the obligations of manufacturers as regards the making available of documentation, under Directives 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2020, with the exception of:"
+    }
+   ],
+   "register_end_stands": true
+  },
+  "31997L0007": {
+   "act": "32011L0083",
+   "end": "2014-06-13",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 31",
+     "words": "Directive 85/577/EEC and Directive 97/7/EC, as amended by Directive 2002/65/EC of the European Parliament and of the Council of 23 September 2002 concerning the distance marketing of consumer financial services ( 21 ) and by Directives 2005/29/EC and 2007/64/EC, are repealed as of 13 June 2014."
+    }
+   ]
+  },
+  "31999R1257": {
+   "act": "32005R1698",
+   "days": [
+    "2007-01-01",
+    "2010-01-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 93",
+     "words": "Regulation (EC) No 1257/1999 shall be repealed with effect from 1 January 2007 with the exception of Articles 13(a), 14(1) and the first two indents of Article 14(2), 15, 17 to 20, 51(3) and 55(4) and the part of Annex I which specifies the amounts under Article 15(3). These provisions shall be repealed with effect from 1 January 2010, subject to an act of the Council adopted in accordance with the procedure laid down in Article 37 of the Treaty."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32002L0083": {
+   "act": "32009L0138",
+   "days": [
+    "2012-11-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 310",
+     "words": "Directives 64/225/EEC, 73/239/EEC, 73/240/EEC, 76/580/EEC, 78/473/EEC, 84/641/EEC, 87/344/EEC, 88/357/EEC, 92/49/EEC, 98/78/EC, 2001/17/EC, 2002/83/EC and 2005/68/EC, as amended by the acts listed in Part A of Annex VI, are repealed with effect from 1 November 2012, without prejudice to the obligations of the Member States relating to the time-limits for transposition into national law and application of the Directives set out in Part B of Annex VI."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32002L0095": {
+   "act": "32011L0065",
+   "end": "2013-01-03",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 26",
+     "words": "Directive 2002/95/EC as amended by the acts listed in Annex VII, Part A is repealed with effect from 3 January 2013 without prejudice to the obligations of the Member States relating to the time limits for transposition into national law and application of the Directive set out in Annex VII, Part B."
+    }
+   ]
+  },
+  "32002R1605": {
+   "act": "32012R0966",
+   "days": [
+    "2013-01-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 212",
+     "words": "Regulation (EC,Euratom) No 1605/2002 is repealed with effect from 1 January 2013, with the exception of:"
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32004L0018": {
+   "act": "32014L0024",
+   "end": "2016-04-18",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 91",
+     "words": "Directive 2004/18/EC is repealed with effect from 18 April 2016."
+    }
+   ]
+  },
+  "32008L0057": {
+   "act": "32016L0797",
+   "days": [
+    "2020-06-16"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 58",
+     "words": "Directive 2008/57/EC, as amended by the Directives listed in Annex V, Part A, is repealed with effect from 16 June 2020, without prejudice to the obligations of the Member States relating to the time limits for the transposition into national law of the Directives set out in Annex V, Part B."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32009D0077": {
+   "act": "32010R1095",
+   "end": "2011-01-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 80",
+     "words": "Commission Decision 2009/77/EC, establishing CESR, is hereby repealed with effect from 1 January 2011."
+    }
+   ]
+  },
+  "32009D0079": {
+   "act": "32010R1094",
+   "end": "2011-01-01",
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 80",
+     "words": "Commission Decision 2009/79/EC, establishing CEIOPS, is hereby repealed with effect from 1 January 2011."
+    }
+   ]
+  },
+  "32009R0480": {
+   "act": "32021R0947",
+   "days": [
+    "2021-08-01",
+    "2022-01-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 50",
+     "words": "Without prejudice to Article 31(8) of this Regulation, Regulations (EC, Euratom) No 480/2009 and (EU) 2017/1601 are repealed with effect from 1 August 2021 and Decision No 466/2014/EU is repealed with effect from 1 January 2022."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32010R1158": {
+   "act": "32018R0762",
+   "days": [
+    "2025-06-16"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 5",
+     "words": "Regulations (EU) No 1158/2010 and (EU) No 1169/2010 are repealed with effect from 16 June 2025."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32011R0445": {
+   "act": "32019R0779",
+   "days": [
+    "2020-06-16"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 16",
+     "words": "Regulation (EU) No 445/2011 is repealed with effect from 16 June 2020."
+    }
+   ],
+   "register_end_stands": true
+  },
+  "32017R1601": {
+   "act": "32021R0947",
+   "days": [
+    "2021-08-01",
+    "2022-01-01"
+   ],
+   "found_by": "program",
+   "parts": [
+    {
+     "article": "Article 50",
+     "words": "Without prejudice to Article 31(8) of this Regulation, Regulations (EC, Euratom) No 480/2009 and (EU) 2017/1601 are repealed with effect from 1 August 2021 and Decision No 466/2014/EU is repealed with effect from 1 January 2022."
+    }
+   ],
+   "register_end_stands": true
   }
  }
 }

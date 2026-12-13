@@ -118,6 +118,10 @@ def decide(o, t, s_meta, adopted):
         return 'undetermined', 'end_not_stated', '', 'The register flags the act not in force but states no end of validity.'
     if all(e >= D for e in eov):
         return 'resolved', 'act_level', '', f'The register states an end of validity of {", ".join(eov)}, after D.'
+    if any(e < '9999' and day_after(e) < floor(t) for e in eov):
+        return ('undetermined', 'end_before_target', '',
+                f'The register states an end of validity of {", ".join(eov)}, which would end the act before {floor(t)}, '
+                f'the date of the cited act itself. An end before the act\'s own date is no end.')
     s = source_day(s_meta)
     if s is None or adopted is False:
         why = ('the act as adopted does not name the target, so the reference came by amendment on a day this reading did not trace'
@@ -147,8 +151,10 @@ def decide(o, t, s_meta, adopted):
     return res, cs, ended, f'The register states an end of validity of {eov[0]}, so the act ended {ended}; S is {s}.'
 
 
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'readings.json'), encoding='utf-8') as _f:
+READINGS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'readings.json')
+with open(READINGS_FILE, encoding='utf-8') as _f:
     READINGS = json.load(_f)
+READINGS.setdefault('clauses', {})
 
 
 def cite(reading):
@@ -171,35 +177,64 @@ def apply_reading(reading, res, case, ended, why, s, has):
             or not all(has(p['words']) for p in reading['parts']):
         return res, case, ended, 'mechanical', why
     read = cite(reading)
+    found = reading.get('found_by') == 'program'
     if end == ended:
-        return res, case, ended, 'mechanical', f'{why} A model\'s reading agrees: {read}.'
+        return res, case, ended, 'mechanical', why if found else f'{why} A model\'s reading agrees: {read}.'
+    basis, head, said = ('mechanical', '', f'{read}, which a program found and no model read') if found else \
+        ('reading', 'Mechanical: ', f'Reading: {read}')
     if end > D:
-        return 'resolved', 'act_level', '', 'reading', f'Mechanical: {why.partition(", so the act ended")[0]}. Reading: {read}, so the target is in force on D.'
+        return 'resolved', 'act_level', '', basis, f'{head}{why.partition(", so the act ended")[0]}. {said}, so the target is in force on D.'
     cs = 'ended_after_source' if end > s else 'ended_on_source_date' if end == s else 'ended_before_source'
     stated = why.partition(', and no reading')[0] if case == 'several_ends_stated' else why.partition(', so the act ended')[0]
     instead = f', not on {ended}' if ended else ''
-    return 'resolved_at_other_date', cs, end, 'reading', f'Mechanical: {stated}. Reading: {read}, so the target ended on {end}{instead}. S is {s}.'
+    return 'resolved_at_other_date', cs, end, basis, f'{head}{stated}. {said}, so the target ended on {end}{instead}. S is {s}.'
 
 
-def apply_note(note, why, has):
-    """A reading of the repealing act that settles no one end changes no result; the explanation quotes it in place of
-    saying that no reading settles the end."""
+def apply_note(note, res, case, ended, why, has):
+    """A reading of the repealing act that settles no one end for the whole act. Where the register states several ends,
+    the explanation quotes it in place of saying that no reading settles the end. Where the row has an end, the reading
+    disowns it, so the row is undetermined."""
     if not all(has(p['words']) for p in note['parts']):
-        return why
-    return f"{why.replace(', and no reading of the repealing act settles which holds:', ':')} Reading: {cite(note)}. So {note['note']}."
+        return res, case, ended, 'mechanical', why
+    read = f"Reading: {cite(note)}. {note['note'][0].upper()}{note['note'][1:]}."
+    if not ended or note.get('register_end_stands'):
+        return res, case, ended, 'mechanical', f"{why.replace(', and no reading of the repealing act settles which holds:', ':')} {read}"
+    stated, _, s = why.partition(', so the act ended')
+    return ('undetermined', 'end_disowned_by_reading', '', 'reading',
+            f'Mechanical: {stated}, which would end the act on {ended}. {read} So the row gives no end. S is {s.partition("; S is ")[2]}')
+
+
+def clause_note(days, ended):
+    """A sentence for a row whose end is the register's while the repeal clause names another day, or several."""
+    named = ' and '.join([', '.join(days[:-1]), days[-1]] if len(days) > 1 else days)
+    if ended in days:
+        return f' The repeal clause names {named}; the end here is the register\'s, {ended}, and no model read which day ends the whole act.'
+    return f' The repeal clause names {named}, not {ended}. A later act may have moved the repeal; none was read, so the register\'s end stands.'
+
+
+def apply_clause(clause, res, case, ended, why, s, has):
+    """A repeal clause a program found: one that names the end is applied as a reading is; one that leaves the register's
+    end standing adds a sentence that says so."""
+    if 'end' in clause:
+        return apply_reading(clause, res, case, ended, why, s, has)
+    if not ended or not all(has(p['words']) for p in clause['parts']):
+        return res, case, ended, 'mechanical', why
+    return res, case, ended, 'mechanical', why + clause_note(clause['days'], ended)
 
 
 def reading_for(target, res, case, ended, why, s, has):
-    """Applies whichever reading the readings file holds for the target."""
+    """Applies whichever entry the readings file holds for the target: a model's reading first, else a clause a program found."""
     if target in READINGS['ends']:
         return apply_reading(READINGS['ends'][target], res, case, ended, why, s, has)
     if target in READINGS['notes']:
-        return res, case, ended, 'mechanical', apply_note(READINGS['notes'][target], why, has)
+        return apply_note(READINGS['notes'][target], res, case, ended, why, has)
+    if target in READINGS['clauses']:
+        return apply_clause(READINGS['clauses'][target], res, case, ended, why, s, has)
     return res, case, ended, 'mechanical', why
 
 
 def reading_act(target):
-    return (READINGS['ends'].get(target) or READINGS['notes'].get(target) or {}).get('act')
+    return (READINGS['ends'].get(target) or READINGS['notes'].get(target) or READINGS['clauses'].get(target) or {}).get('act')
 
 
 def main():

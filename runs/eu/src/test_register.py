@@ -4,7 +4,8 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from register_pilot import READINGS, apply_note, apply_reading, decide, source_day, title_day  # noqa: E402
+from register_pilot import READINGS, apply_clause, apply_note, apply_reading, clause_note, decide, source_day, title_day  # noqa: E402
+from register_run import clause_entry  # noqa: E402
 
 TARGET = {'known': True, 'in_force': ['0'], 'end_of_validity': ['2005-06-30'], 'document': ['1999-03-01']}
 
@@ -61,6 +62,12 @@ class Target(unittest.TestCase):
         t = {**TARGET, 'end_of_validity': ['2027-12-31', '9999-12-31']}
         self.assertEqual(decide({}, t, src(['1002-02-02']), True)[:2], ('resolved', 'act_level'))
 
+    def test_an_end_before_the_cited_act_is_no_end(self):
+        t = {**TARGET, 'end_of_validity': ['1987-12-31'], 'document': ['1988-07-18']}
+        res, case, ended, why = decide({}, t, src(['1998-01-01']), True)
+        self.assertEqual((res, case, ended), ('undetermined', 'end_before_target', ''))
+        self.assertIn('1988-07-18', why)
+
     def test_one_end(self):
         res, case, ended, why = decide({}, TARGET, src(['2009-12-23']), True)
         self.assertEqual((res, case, ended), ('resolved_at_other_date', 'ended_before_source', '2005-07-01'))
@@ -115,12 +122,68 @@ class Reading(unittest.TestCase):
         t = {**TARGET, 'end_of_validity': ['2013-12-31', '2016-06-30']}
         note = {'act': '32013R1308', 'note': 'listed provisions keep applying, so no one day ends the whole act',
                 'parts': [{'article': 'Article 230(1)', 'words': 'Regulation (EC) No 1234/2007 is repealed.'}]}
-        why = decide({}, t, src(['2015-06-01']), True)[3]
-        got = apply_note(note, why, lambda q: True)
+        mech = decide({}, t, src(['2015-06-01']), True)
+        res, case, ended, basis, got = apply_note(note, *mech, lambda q: True)
+        self.assertEqual((res, case, ended, basis), (*mech[:3], 'mechanical'))
         self.assertNotIn('no reading', got)
         self.assertIn("Article 230(1) of 32013R1308 reads 'Regulation (EC) No 1234/2007 is repealed.'", got)
-        self.assertTrue(got.endswith('So listed provisions keep applying, so no one day ends the whole act.'))
-        self.assertEqual(apply_note(note, why, lambda q: False), why)
+        self.assertTrue(got.endswith('Listed provisions keep applying, so no one day ends the whole act.'))
+        self.assertEqual(apply_note(note, *mech, lambda q: False), (*mech[:3], 'mechanical', mech[3]))
+
+    def test_a_note_takes_away_a_single_stated_end(self):
+        t = {**TARGET, 'end_of_validity': ['2010-08-31']}
+        note = {'act': '32003R1831', 'note': "the register's end is that of Article 16 only",
+                'parts': [{'article': 'Article 25', 'words': 'Directive 70/524/EEC is repealed.'}]}
+        res, case, ended, basis, why = apply_note(note, *decide({}, t, src(['2004-01-01'], ['2003-11-01']), True), lambda q: True)
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+        self.assertIn('2010-08-31', why)
+        self.assertIn("The register's end is that of Article 16 only", why)
+        kept = apply_note({**note, 'register_end_stands': True}, *decide({}, t, src(['2004-01-01'], ['2003-11-01']), True), lambda q: True)
+        self.assertEqual(kept[:4], ('resolved_at_other_date', 'ended_after_source', '2010-09-01', 'mechanical'))
+
+
+class Clause(unittest.TestCase):
+    def entry(self, target, words, eov, art='Article 9'):
+        return clause_entry(target, '32010R1095', art, words, eov)
+
+    def test_a_clause_date_after_the_stated_end_is_the_end(self):
+        got = self.entry('32009D0077', 'Commission Decision 2009/77/EC, establishing CESR, is hereby repealed with effect from 1 January 2011.',
+                         ['2010-12-15'], 'Article 77; clause in Article 76')
+        self.assertEqual(got, {'act': '32010R1095', 'end': '2011-01-01', 'found_by': 'program', 'parts': [
+            {'article': 'Article 77', 'words': 'Commission Decision 2009/77/EC, establishing CESR, is hereby repealed with effect from 1 January 2011.'}]})
+
+    def test_a_clause_that_names_the_stated_end_moves_it_one_day_earlier(self):
+        got = self.entry('31997L0007', 'Directives 97/7/EC and 2005/29/EC are repealed as of 13 June 2014.', ['2014-06-13'])
+        self.assertEqual(got['end'], '2014-06-13')
+
+    def test_no_entry_where_the_clause_agrees_or_names_no_day(self):
+        self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is repealed as of 13 June 2014.', ['2014-06-12']))
+        self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is hereby repealed.', ['2014-06-12']))
+
+    def test_no_entry_for_several_ends_or_an_act_named_only_as_amending(self):
+        self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is repealed as of 13 June 2014.', ['2014-06-13', '2015-01-01']))
+        self.assertIsNone(self.entry('32002L0065', 'Directive 97/7/EC, as amended by Directive 2002/65/EC of the European '
+                                     'Parliament and of the Council of 23 September 2002, is repealed as of 13 June 2014.', ['2014-06-13']))
+
+    def test_an_earlier_day_or_several_days_leave_the_register_end_and_say_so(self):
+        earlier = self.entry('31990L0385', 'Directives 90/385/EEC and 93/42/EEC are repealed with effect from 26 May 2020.', ['2021-05-25'])
+        self.assertEqual((earlier['days'], earlier['register_end_stands'], 'end' in earlier), (['2020-05-26'], True, False))
+        two = self.entry('31999R1257', 'Regulation (EC) No 1257/1999 shall be repealed with effect from 1 January 2007 with the exception '
+                         'of Article 15. These provisions shall be repealed with effect from 1 January 2010.', ['2009-12-31'])
+        self.assertEqual(two['days'], ['2007-01-01', '2010-01-01'])
+        t = {**TARGET, 'end_of_validity': ['2021-05-25']}
+        res, case, ended, basis, why = apply_clause(earlier, *decide({}, t, src(['2010-01-01']), True), '2010-01-01', lambda q: True)
+        self.assertEqual((ended, basis), ('2021-05-26', 'mechanical'))
+        self.assertIn('names 2020-05-26, not 2021-05-26', why)
+        self.assertIn('names 2007-01-01 and 2010-01-01; the end here is the register\'s, 2010-01-01', clause_note(two['days'], '2010-01-01'))
+
+    def test_a_clause_found_by_a_program_keeps_the_mechanical_basis(self):
+        read = self.entry('31997L0007', 'Directive 97/7/EC is repealed as of 13 June 2014.', ['2014-06-13'])
+        t = {**TARGET, 'end_of_validity': ['2014-06-13']}
+        res, case, ended, basis, why = apply_reading(read, *decide({}, t, src(['2010-01-01']), True), '2010-01-01', lambda q: True)
+        self.assertEqual((ended, basis), ('2014-06-13', 'mechanical'))
+        self.assertIn('a program found', why)
+        self.assertNotIn('Reading:', why)
 
 
 class ReadingsFile(unittest.TestCase):

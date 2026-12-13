@@ -19,7 +19,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import D, MARK, decide, meta, reading_act, reading_for, source_day, title_day, unit_present  # noqa: E402
+from register_pilot import (D, MARK, MONTHS, READINGS, READINGS_FILE, day_after, decide, meta, reading_act,  # noqa: E402
+                            reading_for, source_day, title_day, unit_present)
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
 REVIEW = 'Not reviewed. Nine rows compared with Valentin Strach\'s hand check of EU digital law; see COMPARE-HANDCHECK.md.'
@@ -44,6 +45,30 @@ OWN = re.compile(r'\breferences?\s+(?:made\s+)?in\s+this\s+(?:Regulation|Directi
                  r'|existing laws, regulations and administrative provisions', re.I)
 ACT_NO = re.compile(r'(?<![\d/])\d{1,4}/\d{2,4}(?![\d])')
 AMENDS = re.compile(r'\b(?:is|are)\s+(?:hereby\s+)?amended\b|\bis\s+deleted\b', re.I)
+REPEAL_DAY = re.compile(r'\brepealed\b[^.;]{0,120}?\b(?:with effect from|as from|as of|from|on)\s+(\d{1,2}) (%s) (\d{4})'
+                        % '|'.join(MONTHS))
+AMENDED_BY = re.compile(r'\bamended by\b[^,]*')
+
+
+def clause_entry(target, act, art, words, eov):
+    """An entry for the readings file from the repeal clause, where the register states one past end and the clause names
+    a day of repeal. A clause that names one day, the register's end or later, gives the end. The register's end is the
+    last day in force, so a clause that names the day after it agrees and needs no entry. A clause that names an earlier
+    day, which a later act may have moved, or several days, leaves the register's end standing and is noted."""
+    days = sorted({f'{m[3]}-{MONTHS.index(m[2]) + 1:02d}-{int(m[1]):02d}' for m in REPEAL_DAY.finditer(words or '')})
+    if len(eov) != 1 or not days or eov[0] >= D or eov[0].startswith('9999') or days == [day_after(eov[0])]:
+        return None
+    clause = words.split(' ... ')[-1]
+    forms = number_forms(target)
+    named = [s for s in re.split(r'(?<=[.;])\s+', clause) if REPEAL_DAY.search(s) and cites(AMENDED_BY.sub('', s), forms)]
+    if not cites(AMENDED_BY.sub('', clause), forms):
+        return None
+    article = art.split(';')[0]
+    if len(days) == 1 and len(named) == 1 and days[0] >= eov[0]:
+        return {'act': act, 'end': days[0], 'found_by': 'program', 'parts': [{'article': article, 'words': named[0]}]}
+    dated = [s for part in words.split(' ... ') for s in re.split(r'(?<=[.;])\s+', part) if REPEAL_DAY.search(s)]
+    return {'act': act, 'days': days, 'found_by': 'program', 'parts': [{'article': article, 'words': ' '.join(dated)}],
+            'register_end_stands': True}
 
 
 def paragraphs(celex):
@@ -182,6 +207,7 @@ def main():
     if len(sys.argv) > 1:
         rows = [r for r in rows if r['id'] in sys.argv[1:]]
     metas, texts, out = {}, {}, []
+    clauses = READINGS['clauses'] = {}
     for i, o in enumerate(rows):
         t = metas.setdefault(o['target'], {**meta(o['target']), 'title': title_day(o['target_title'])})
         s = metas.setdefault(o['source'], {**meta(o['source']), 'title': title_day(o['source_title'])})
@@ -191,15 +217,20 @@ def main():
         forms = number_forms(o['target'])
         adopted = (any(cites(p, forms) for _, p in sps) if sps and forms else None)
         res, case, ended, why = decide(o, t, s, adopted)
-        basis, extra = 'mechanical', []
-        act = reading_act(o['target'])
-        if act:
-            if act not in texts:
-                texts[act] = paragraphs(act)
-            whole = ' '.join(p for _, p in texts[act][1])
-            res, case, ended, basis, why = reading_for(o['target'], res, case, ended, why, source_day(s), lambda q: q in whole)
-            extra = [texts[act][0]['url']]
         co, act, art, rwords, cwords, cont, ccalls = carry_over(o['target'], t['repealed_by'], texts)
+        read = o['target'] in READINGS['ends'] or o['target'] in READINGS['notes']
+        if not read and o['target'] not in clauses:
+            entry = clause_entry(o['target'], act, art, rwords, t['end_of_validity'])
+            if entry:
+                clauses[o['target']] = entry
+        basis, extra = 'mechanical', []
+        ract = reading_act(o['target'])
+        if ract:
+            if ract not in texts:
+                texts[ract] = paragraphs(ract)
+            whole = ' '.join(p for _, p in texts[ract][1])
+            res, case, ended, basis, why = reading_for(o['target'], res, case, ended, why, source_day(s), lambda q: q in whole)
+            extra = [texts[ract][0]['url']] if read else []
         whole, path, chcalls = chain(o['target'], (co, act), metas, texts)
         unit = None
         if o['target_unit'] and t['known']:
@@ -250,6 +281,10 @@ def main():
                    'review': REVIEW}
         with open(os.path.join(OUT, 'summary.json'), 'w', encoding='utf-8') as f:
             json.dump(summary, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+        READINGS['clauses'] = dict(sorted(clauses.items()))
+        with open(READINGS_FILE, 'w', encoding='utf-8') as f:
+            json.dump(READINGS, f, ensure_ascii=False, indent=1)
             f.write('\n')
     print('register', R.stats)
 

@@ -43,7 +43,7 @@ No read failed. `results/rows.jsonl` holds every field and every read of every r
 
 ## S and the words' day
 
-S moves whenever any comma of the citing article changes, because Normattiva dates a version per article, not per comma. So every row also carries the words' day and the case on it. The report names S as the result, as Mischa decided on 11 December.
+S moves whenever any comma of the citing article changes, because Normattiva dates a version per article, not per comma. So every row also carries the words' day and the case on it. The report names S as the result, as core 6.3 reads.
 
 | Case on S | Case on the words' day | Rows |
 |---|---|---:|
