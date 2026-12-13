@@ -2,7 +2,7 @@
 
 This is a trial run under no annex, not reviewed. VLRS 0.1.0-beta.1 has an annex for the Netherlands only, so this isn't a VLRS run: it claims no conformance level, writes no `formalisation.json` and no fault rows under an annex. Nobody has reviewed these rows, so it makes no precision claim.
 
-Of the 879 references eu-law-lean lists between EU acts, read from the EU's register on 11 December 2026, **829 point at an act that had ended on that day, and 390 of those have no clause on the repeal chain that carries the reference to an act in force**. 15 of the 390 are amendments eu-law-lean calls spent, so the count is 375 without them; which one holds is a question for an annex. For 271 a clause carries the reference to an act in force, 168 couldn't be read, and 50 rows stay undetermined. A program computed every result from the register's dates, flags and English texts, so each is mechanical, except where a row's `basis` or `carried_over_basis` says a person read an article.
+Of the 879 references eu-law-lean lists between EU acts, read from the EU's register on 11 December 2026, **829 point at an act that had ended on that day, and 390 of those have no clause on the repeal chain that carries the reference to an act in force**. 15 of the 390 are amendments eu-law-lean calls spent, so the count is 375 without them; which one holds is a question for an annex. For 271 a clause carries the reference to an act in force, 168 couldn't be read, and 50 rows stay undetermined. A program computed every result from the register's dates, flags and English texts, so each is mechanical, except where a row's `basis` or `carried_over_basis` says a model read an article, as 'Who read' below sets out.
 
 ## What was checked
 
@@ -34,7 +34,7 @@ The register is read straight from its SPARQL endpoint and its content negotiati
 | Ended, chain unread | 0 | 16 | 152 | 168 |
 | Undetermined | 1 | 29 | 20 | 50 |
 
-With the 168 unread rows, the rows with no clause number between 390 and 558, or between 375 and 543 without spent amendments. On the first link alone, 334 have no clause, 331 have one and 164 are unread. Of the 486 operative candidates in the bulk list, 472 ended: 305 with no clause on the chain, 52 with one and 115 unread.
+With the 168 unread rows, the rows with no clause number between 390 and 558, or between 375 and 542 without spent amendments. On the first link alone, 334 have no clause, 331 have one and 164 are unread. Of the 486 operative candidates in the bulk list, 472 ended: 305 with no clause on the chain, 52 with one and 115 unread.
 
 ## What changed since the first full run
 
@@ -46,13 +46,15 @@ The first full run read the same 879 rows from the same cache. Valentin's hand c
 
 A fourth change came later, while the rows were written out for eu-law-lean, and it took no new request either. **S was the register's placeholder.** For 10 source acts the register states 1001-01-01 as an entry into force beside real days, and the program took the earliest day as S. That hit 45 rows; one was undetermined for another reason, so 44 changed. Now the program passes over the placeholder. 41 rows keep their case with a real S. 3 move from ended after the source to ended before it: Regulation 2026/467, in force from 27 February 2026, cites Regulations 2018/1092 and 2023/1525, which ended on 1 January 2021 and 1 July 2025; Regulation 178/2002, in force from 21 February 2002, cites Directive 89/622/EEC, which ended on 18 July 2001. No source has the placeholder alone. Mechanical, with a test in `src/`.
 
-A fifth change corrects published numbers, and it too took no new request. **S and the ends were read wrong in three ways.** An independent audit of the published rows found them. 39 rows change case and 28 change their end:
+A fifth change corrects published numbers, and it too took no new request. **S and the ends were read wrong in three ways.** A second review found them: we ran it ourselves, in a separate model session that hadn't seen the work. 39 rows change case and 28 change their end:
 
 - **S took application dates.** The register lists, under entry into force, dates from which an act applies, and some lie before the act was adopted. Regulation 2021/947, adopted in June 2021, lists 1 January 2021. The program took the earliest, so S came before the act existed. Now S is the earliest listed date on or after the act's own date. 16 rows move from ended on the day the source took effect to ended before it, and 1 (eu-ell-0731) from after to before.
 - **S took other placeholders.** 1002-02-02 is a placeholder like 1001-01-01. In 2 rows no listed date falls on or after the act's own date, so S is unknown and the row is undetermined (`source_date_unknown`): eu-ell-0233 and eu-ell-0579.
 - **Several stated ends were settled by the latest.** Where the register states several ends that gave the same case, the row took the latest end. That case rested on an end nobody had shown to hold. Now several ends leave the row undetermined unless a reading of the repealing act settles which holds. 20 rows move to `several_ends_stated`, among them class A case 9. In 6 rows citing Regulation 1271/2013 a reading does settle it: Article 113 of Delegated Regulation 2019/715 repeals it from 1 January 2019, so their end moves from 1 January 2020 to that day, basis reading.
 
 Rows now also give `source_in_force_from`, the S the program used, so a reader needn't recompute it. Mechanical, with 10 tests in `src/`.
+
+A sixth change corrects three more faults, and it took no new request. A further review of the published files found them: we ran it ourselves, in a separate model session that hadn't seen the work. 11 rows whose S is unknown still gave the source act's own day as S; now they state none. 17 rows settled by a reading kept the sentence 'no reading of the repealing act settles which holds' beside the reading that settles it; their explanation now gives the stated ends and the reading. And the register pilot in `pilot/` still showed the rule of 11 December; it's now replayed with the full run's rule. No case and no end changes in the full run.
 
 One blind spot stays a stated limit: the run reads the source as adopted, not as it stands on D, so a reference that a later amendment removed still counts (see Limits).
 
@@ -79,28 +81,31 @@ Ended rows only:
 | `covered` (190) | 0 | 186 | 4 |
 | `noSuccessor` (110) | 0 | 0 | 110 |
 | `spentAmendment` (40) | 15 | 24 | 1 |
+| `supersededBySource` (4) | 1 | 1 | 2 |
+| `invalidated` (2) | 0 | 0 | 2 |
+| no status: the class A rows of its report (19) | 19 | 0 | 0 |
 
-No row eu-law-lean calls covered comes out without a clause here. The 60 rows where eu-law-lean finds no clause and this run finds one sit on 37 first links. For 59 of them I read the clause the program found (basis reading). Most are plain: Article 30 of Regulation 1784/2003 reads 'References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex IV'. Three kinds aren't plain:
+No row eu-law-lean calls covered comes out without a clause here. The 60 rows where eu-law-lean finds no clause and this run finds one sit on 37 first links. For 59 of them a model read the clause the program found (basis reading). Most are plain: Article 30 of Regulation 1784/2003 reads 'References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex IV'. Three kinds aren't plain:
 
 - Four rows cite the comitology Decision 1999/468/EC. Article 13 of Regulation 182/2011 maps procedures rather than construing references, and eu-law-lean sets these aside on purpose as a horizontal rule.
 - Ten rows rest on Article 4 of Directive 2004/41/EC, which construes references 'as the context demands'.
-- In `eu-ell-0247`, Article 36 of Directive 96/23/EC repeals other directives and deletes only Article 4(3) of Directive 71/118/EEC, the target. Its paragraph 3 construes references to the acts it repealed, so on my reading it doesn't carry references to 71/118. The row keeps the program's mechanical result, and this line records my reading.
+- In `eu-ell-0247`, Article 36 of Directive 96/23/EC repeals other directives and deletes only Article 4(3) of Directive 71/118/EEC, the target. Its paragraph 3 construes references to the acts it repealed, so on the model's reading it doesn't carry references to 71/118. The row keeps the program's mechanical result, and this line records the model's reading.
 
 Why eu-law-lean missed the rest, this run can't tell. Its report says it fetched the text of 1 115 of 2 251 repealing acts, which may be part of it (a guess).
 
 ## Class A
 
-19 ended on D, and all 19 have no clause on the chain. In case 1 the first link carries (Article 72 of Regulation 1307/2013) and the second doesn't: Article 154 of Regulation 2021/2115 repeals 1307/2013, and its paragraph 3 covers only references in 2021/2115 itself. That's what eu-law-lean's report says. Case 9 (2021/2115 citing 702/2014) is undetermined: the register states two ends, 31 December 2022 and 31 December 2025, and names no act that ended it, so no reading settles which holds. In case 2 (2019/1149 citing 1271/2013) the target ended on 1 January 2019, before the source took effect, on my reading of Article 113 of Delegated Regulation 2019/715.
+19 ended on D, and all 19 have no clause on the chain. In case 1 the first link carries (Article 72 of Regulation 1307/2013) and the second doesn't: Article 154 of Regulation 2021/2115 repeals 1307/2013, and its paragraph 3 covers only references in 2021/2115 itself. That's what eu-law-lean's report says. Case 9 (2021/2115 citing 702/2014) is undetermined: the register states two ends, 31 December 2022 and 31 December 2025, and names no act that ended it, so no reading settles which holds. In case 2 (2019/1149 citing 1271/2013) the target ended on 1 January 2019, before the source took effect, on a model's reading of Article 113 of Delegated Regulation 2019/715.
 
 ## Undetermined and unread
 
-**Undetermined, 50.** 34 because the register states several ends and no reading settles which holds (`several_ends_stated`). 13 because S is unknown (`source_date_unknown`): in 11 the act as adopted doesn't name the target, so the reference came by an amendment this run didn't trace, and in 2 the register lists no entry into force on or after the act's own date. 3 because the register flags the target not in force and states no real end (`end_not_stated`): Recommendation 2003/311/EC, and Decisions 2004/9/EC and 2004/10/EC, whose only stated end is 9999-12-31.
+**Undetermined, 50.** 34 because the register states several ends and no reading settles which holds (`several_ends_stated`). 13 because S is unknown (`source_date_unknown`): in 11 the act as adopted doesn't name the target, so the reference came by an amendment this run didn't trace, and in 2 the register lists no entry into force on or after the act's own date. These 13 rows state no S; `source_entry_into_force` keeps every date the register lists for the source. 3 because the register flags the target not in force and states no real end (`end_not_stated`): Recommendation 2003/311/EC, and Decisions 2004/9/EC and 2004/10/EC, whose only stated end is 9999-12-31.
 
 **Unread, 168.** In 113 the register names no act that ended the target; eu-law-lean calls 110 of them `noSuccessor`, so the two agree. In 45 the program found no article in the repealing act that repeals the target. In 6 the target is named only in an annex of the repealing act, which may list it as an act that amended the one repealed. In 4 a later link on the chain wasn't read.
 
 ## Through Bron, the pilot stopped
 
-Before this run, a pilot of 60 rows (the 20 class A rows and 40 drawn with seed 20261211 from the domain lists) was read through Bron. All 60 came out undetermined: Bron holds only the EU acts the register flags in force, and eu-law-lean reports a reference only when its target is not in force, so Bron held no rendition of 59 targets. The 60th names an act, not a unit. The same 60 rows read from the register gave 55 resolved at another date and 5 undetermined, all 60 with the same case and date as the full run. The pilot's rows are in `pilot/`; `BRON-GAPS.md` lists what Bron lacks for EU acts.
+Before this run, a pilot of 60 rows (the 20 class A rows and 40 drawn with seed 20261211 from the domain lists) was read through Bron. All 60 came out undetermined: Bron holds only the EU acts the register flags in force, and eu-law-lean reports a reference only when its target is not in force, so Bron held no rendition of 59 targets. The 60th names an act, not a unit. The same 60 rows read from the register, with the full run's date rule, give 54 resolved at another date and 6 undetermined, all 60 with the same case, S and end as the full run. The pilot's rows are in `pilot/`; `BRON-GAPS.md` lists what Bron lacks for EU acts.
 
 **What a reader of the register lacks that Bron has.** The register gave every date this run needs, but none of what makes a Dutch row checkable:
 
@@ -108,6 +113,10 @@ Before this run, a pilot of 60 rows (the 20 class A rows and 40 drawn with seed 
 - spans that place the reference inside the source unit. The run finds the target's number in a unit's text, but can't point to where;
 - the day the register showed each answer. Cellar answers as it stands today, so every date here is `windows_as_stated_now`, read on 2026-12-11;
 - one in-force window per rendition. The register gives dates per act, so one act can have several ends and a flag that contradicts them.
+
+## Who read
+
+No person read an article or a row for this run. An AI model working as an agent for Steddle did every reading in it: the 59 first-link clauses and row eu-ell-0247 above, and the repeal clauses that settle rows with basis reading, such as Article 113 of Delegated Regulation 2019/715 and Article 47 of Directive 2023/2225. The sessions that worked on the run on 13 December ran Anthropic's Claude Opus 5.5. Which model ran the earlier sessions isn't recorded. No record shows that Mischa Sigtermans, who drafts VLRS, read any of these articles or rows.
 
 ## Limits
 

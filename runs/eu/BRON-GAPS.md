@@ -12,7 +12,7 @@ What Bron's API couldn't read for the 60-row pilot, with the call and the answer
   - `app/Sources/Cellar/CellarRepository.php` lines 97-116 select acts with `cdm:resource_legal_in-force "true"`.
   - An act repealed before Bron first held it is never held.
 - Why it matters: eu-law-lean reports only targets that its data marks not in force (`isDangling`, `EuLawLean/CrossRef/Basic.lean`). So Bron can hold none of its targets, except where Bron and eu-law-lean read Cellar's in-force flag differently (gap 3). No core result past 'undetermined' is reachable for these rows.
-- The message also reads as 'the EU has no such act', and VLRS would then map it to `target_regulation_unknown`. eu-law-lean's data names each act with its title and repeal, read from Cellar. So I classed these rows as `target_regulation_unread` (Decided without Mischa).
+- The message also reads as 'the EU has no such act', and VLRS would then map it to `target_regulation_unknown`. eu-law-lean's data names each act with its title and repeal, read from Cellar. So the run classed these rows as `target_regulation_unread` (Decided without Mischa).
 
 ## 2. The rendition Bron picks on D has no Dutch text; a held one with the same day is passed over
 
@@ -20,7 +20,7 @@ What Bron's API couldn't read for the 60-row pilot, with the call and the answer
 - Answer: `404`, `rendition_not_held`, message 'no text of 02006R1107-20060815 in this language that CELLAR serves', detail 'lang=en reads the text CELLAR serves'.
 - `/expressions` lists two renditions, both in force from 2006-08-15: `32006R1107` (held) and `02006R1107-20060815` (not held).
 - VLRS core 4.3 rule 3 breaks a tie on the in-force day by the shown window, then by the label that sorts last in byte order. That gives `32006R1107`. Bron chose the consolidation.
-- Row: eu-ell-0106. I read the held act with `rendition=32006R1107` and gave the row `renditions_unread`.
+- Row: eu-ell-0106. The run read the held act with `rendition=32006R1107` and gave the row `renditions_unread`.
 
 ## 3. Bron and eu-law-lean disagree on whether Directive 2008/48/EC is in force
 

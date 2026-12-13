@@ -1,6 +1,6 @@
 # Source: eu-law-lean
 
-Valentin Strach's `eu-law-lean`, <https://github.com/ValentinStrach/eu-law-lean>, Apache-2.0 (its `LICENSE`). I read it and didn't change or run it.
+Valentin Strach's `eu-law-lean`, <https://github.com/ValentinStrach/eu-law-lean>, Apache-2.0 (its `LICENSE`). The run read it and didn't change or run it.
 
 - Commit `f99c48de1ce23cc2c2c1ec71357907fbacccd4d1`, head of `main` on 11 December 2026, committed 10 December 2026.
 - Fetched with GET only: the commit from api.github.com, its tarball from codeload.github.com (sha256 `715e160e8a3a5aa519a4fc26ebb730d5760997ae2fc344010d8d89071d4063f1`), unpacked read-only, 667 files. It's not a git checkout.

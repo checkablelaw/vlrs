@@ -176,7 +176,7 @@ def main():
         if case == 'several_ends_stated' and o['target'] in READINGS:
             got = read_repeal(o, t, source_day(s_meta))
             if got:
-                why = f'Mechanical: {why} Reading: {got[3]}'
+                why = f"Mechanical: {why.partition(', and no reading')[0]}. Reading: {got[3]}"
                 res, case, ended, basis, extra = got[0], got[1], got[2], 'reading', [got[4]]
         unit = None
         if o['target_unit'] and t['known']:

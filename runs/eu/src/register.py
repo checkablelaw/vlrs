@@ -29,7 +29,7 @@ def get(url, accept, lang=None):
         with open(fn) as f:
             return json.load(f)
     if os.environ.get('REGISTER_OFFLINE'):
-        return {'status': 0, 'url': url, 'text': ''}
+        raise RuntimeError(f'REGISTER_OFFLINE: {url} is not in the cache')
     os.makedirs(CACHE, exist_ok=True)
     headers = {'User-Agent': UA, 'Accept': accept}
     if lang:

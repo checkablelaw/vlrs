@@ -10,13 +10,13 @@ The counts below are the run's before the S correction of 13 December 2026. `REP
 
 Valentin hand-checked the 20 references in EU digital law that his checker flagged at launch. **On the 9 of his 20 that are in our run, our dates agree with his verdicts. Neither of his 2 genuine stale references (class A) is a row our run gets wrong.** The 11 rows that rest on the wrong flag for Recommendation 2003/361 aren't in our run at all. The comparison did turn up a bug in our chain step and two blind spots: recitals, and references a later amendment already removed. The run in `results/` fixes the bug and adds a column for each blind spot it can see; see 'What changed after this comparison'. None of the rows in the table below moved.
 
-Mechanical means a program found it. Reading means I read it. 'His reading' means it comes from his report and I didn't check it again.
+Mechanical means a program found it. Reading means an AI model read it, as 'Who read' in `REPORT.md` says; no person did. 'His reading' means it comes from his report and wasn't checked again.
 
 ## His repository now
 
 - Head `9c05831af1d7abf150997238a21e4e29ecc3af9f`, committed 2026-12-11 09:31 UTC ('record the claim on Regulation 2988/74'). It was fetched by GET as a tarball from codeload.github.com (sha256 `0d49039045770badd9ef6472d9bb6eec8096c6a6513bf52b6c4b7975412a878c`) and unpacked read-only beside the f99c48de copy. Mechanical. `SOURCE.md` records a later check at his head `1a04dd41`, which changes none of our rows.
 - **The six reports and the 2003/361 override were already in f99c48de, the commit our run read.** Since then, `reports/` is unchanged and `tools/crossref/overrides.json` has gained 5 entries (32016R1127, 32023R2765, 32025R0408, 31999R1084, 31999R1520, all spent sanctions acts). None of the 5 is a source or target in our 879 rows. Mechanical, by diff of the two trees.
-- I didn't read his post on X. Every claim of his below comes from `reports/2026-12-digital-law-dangling-references.md` and the consumer and transport reports at this head.
+- This comparison doesn't use his post on X. Every claim of his below comes from `reports/2026-12-digital-law-dangling-references.md` and the consumer and transport reports at this head.
 
 ## His 20 aren't our class A rows
 
@@ -41,7 +41,7 @@ Our result is the run through the register (`results/results.csv`): case, clause
 | 19 | 0056 | 2022/2065, recital 10 | 2021/1232 | B | ended_after_source, 2026-04-04 | unread: no repealer named | recital | yes on the date |
 | 20 | 0059 | 2024/1183, recital 37 | 2019/1157 | B | ended_after_source, 2025-07-10 | unread: no repealer named | recital | partly, see below |
 
-Our cases are mechanical, except 0049 and 0601, where Cellar states two ends. Those two rest on my reading of Art. 113 of 2019/715, as in the earlier section of REPORT.md. His verdicts are his reading.
+Our cases are mechanical, except 0049 and 0601, where Cellar states two ends. Those two rest on a model's reading of Art. 113 of 2019/715, as in the earlier section of REPORT.md. His verdicts are his reading.
 
 - **Both class A rows agree in full.** For 97/13 and 1271/2013, the target ended, no clause carries the reference over, and the number stands in the articles he names. Mechanical, and reading for 0049 and 0601.
 - **On row 0025 he says C and we say 'ended'.** Cellar records the 2000 Charter as repealed by 12007P/TXT, so on the register's own dates the target ended. His point is that the recital names 'the Charter' with no OJ reference and reads as the Charter in force. Our run can't see that, because it matches act numbers and the Charter has none. Our date matches the register, and the word 'ended' claims more than our run can back up. Reading.
@@ -54,9 +54,9 @@ Our cases are mechanical, except 0049 and 0601, where Cellar states two ends. Th
 - **2003/361: no row of our 879 cites it, so our run called no 2003/361 row ended.** Mechanical.
 - **Rows that rest on an act Cellar flags not in force, with no real end and no repealing act: 3 of 879.** None of them is 'ended'. Mechanical.
   - eu-ell-0769, Recommendation 2003/311/EC: no end of validity stated. Undetermined, `end_not_stated`.
-  - eu-ell-0422, Decision 2004/9/EC, and eu-ell-0470, Decision 2004/10/EC: the only end stated is 9999-12-31. Undetermined, `end_not_stated`. In the first full run these two came out 'resolved', not 'ended'. I fixed that in the date rule before REPORT.md was written.
-- **The reverse flag:** 2 ended rows (0061, 0078) have a target Cellar still flags in force, 2008/48/EC. Both rest on my reading of Art. 47 of 2023/2225, which his override agrees with.
-- **1271/2013:** 15 rows. Of those, 3 are class A case 2, 2 are his row 18 (0049, 0601), and the rest are from the bulk and domain lists. Every one is `ended_before_source` with no clause (Art. 113 of 2019/715), on my reading of that article. Mechanical count.
+  - eu-ell-0422, Decision 2004/9/EC, and eu-ell-0470, Decision 2004/10/EC: the only end stated is 9999-12-31. Undetermined, `end_not_stated`. In the first full run these two came out 'resolved', not 'ended'. The run fixed the date rule for that before REPORT.md was written.
+- **The reverse flag:** 2 ended rows (0061, 0078) have a target Cellar still flags in force, 2008/48/EC. Both rest on a model's reading of Art. 47 of 2023/2225, which his override agrees with.
+- **1271/2013:** 15 rows. Of those, 3 are class A case 2, 2 are his row 18 (0049, 0601), and the rest are from the bulk and domain lists. Every one is `ended_before_source` with no clause (Art. 113 of 2019/715), on a model's reading of that article. Mechanical count.
 - **97/13/EC:** 1 row, 0015, which is his row 2. It's in the table above.
 
 ## Recitals

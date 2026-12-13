@@ -13,7 +13,7 @@ This program made every result in this folder. It's here so anyone can check the
 RECHECK_WORK=$PWD/work python3 -I -B runs/eu/src/register_run.py
 ```
 
-`RECHECK_WORK` names the work folder; without it, the program uses `work/` three folders above `src/`. It keeps every answer of the register under `cache/eu/register/` there and fetches only what the cache lacks. It writes `results/` beside `src/`, over the published files, so `git diff` shows what changed. `REGISTER_OFFLINE=1` forbids every request; an answer missing from the cache then reads as unread, and the row's result can change. Use it only with a full cache.
+`RECHECK_WORK` names the work folder; without it, the program uses `work/` three folders above `src/`. It keeps every answer of the register under `cache/eu/register/` there and fetches only what the cache lacks. It writes `results/` beside `src/`, over the published files, so `git diff` shows what changed. `REGISTER_OFFLINE=1` forbids every request; an answer missing from the cache then stops the program with an error.
 
 The other programs:
 

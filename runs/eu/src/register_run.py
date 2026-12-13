@@ -200,7 +200,7 @@ def main():
                 sday = source_day(s)
                 case = 'ended_after_source' if end > sday else 'ended_on_source_date' if end == sday else 'ended_before_source'
                 res, ended, basis = 'resolved_at_other_date', end, 'reading'
-                why = f"Mechanical: {why} Reading: {art} of {act} reads '{words}'. S is {sday}."
+                why = f"Mechanical: {why.partition(', and no reading')[0]}. Reading: {art} of {act} reads '{words}', so the target ended on {end}. S is {sday}."
                 extra = [texts[act][0]['url']]
         co, act, art, rwords, cwords, cont, ccalls = carry_over(o['target'], t['repealed_by'], texts)
         whole, path, chcalls = chain(o['target'], (co, act), metas, texts)
@@ -216,7 +216,7 @@ def main():
                     'register_result': res, 'register_case': case, 'target_ended_on': ended,
                     'target_end_of_validity': ' '.join(t['end_of_validity']), 'target_in_force_flag': ' '.join(t['in_force']),
                     'target_repealed_by': ' '.join(t['repealed_by']), 'source_entry_into_force': ' '.join(s['entry_into_force']),
-                    'source_in_force_from': source_day(s) or '', 'words_in_act_as_adopted': '' if adopted is None else adopted,
+                    'source_in_force_from': '' if case == 'source_date_unknown' else source_day(s) or '', 'words_in_act_as_adopted': '' if adopted is None else adopted,
                     'unit_kind': unit_kind(sps, forms),
                     'spent_amendment': o['checker_status'] == 'spentAmendment',
                     'target_unit_in_act_text': '' if unit is None else unit,
