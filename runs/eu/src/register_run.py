@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import D, MARK, READINGS, decide, meta, source_day, unit_present  # noqa: E402
+from register_pilot import D, MARK, READINGS, decide, meta, source_day, title_day, unit_present  # noqa: E402
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
 REVIEW = 'Not reviewed. Nine rows compared with Valentin Strach\'s hand check of EU digital law; see COMPARE-HANDCHECK.md.'
@@ -183,8 +183,8 @@ def main():
         rows = [r for r in rows if r['id'] in sys.argv[1:]]
     metas, texts, out = {}, {}, []
     for i, o in enumerate(rows):
-        t = metas.setdefault(o['target'], meta(o['target']))
-        s = metas.setdefault(o['source'], meta(o['source']))
+        t = metas.setdefault(o['target'], {**meta(o['target']), 'title': title_day(o['target_title'])})
+        s = metas.setdefault(o['source'], {**meta(o['source']), 'title': title_day(o['source_title'])})
         if o['source'] not in texts:
             texts[o['source']] = paragraphs(o['source'])
         sr, sps = texts[o['source']]
@@ -216,7 +216,7 @@ def main():
                     'register_result': res, 'register_case': case, 'target_ended_on': ended,
                     'target_end_of_validity': ' '.join(t['end_of_validity']), 'target_in_force_flag': ' '.join(t['in_force']),
                     'target_repealed_by': ' '.join(t['repealed_by']), 'source_entry_into_force': ' '.join(s['entry_into_force']),
-                    'words_in_act_as_adopted': '' if adopted is None else adopted,
+                    'source_in_force_from': source_day(s) or '', 'words_in_act_as_adopted': '' if adopted is None else adopted,
                     'unit_kind': unit_kind(sps, forms),
                     'spent_amendment': o['checker_status'] == 'spentAmendment',
                     'target_unit_in_act_text': '' if unit is None else unit,

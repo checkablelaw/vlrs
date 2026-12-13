@@ -1,5 +1,7 @@
 # Our register run against Valentin Strach's hand check
 
+The counts below are the run's before the S correction of 13 December 2026. `REPORT.md`, under 'What changed', gives the current ones.
+
 ## What to tell Valentin
 
 1. Your hand check and our dates agree on all 9 of your 20 digital findings that are in our run: we found the same date and the same missing clause for both class A references (2019/881 citing 1271/2013, 2000/31 citing 97/13), and we never called a reference to Recommendation 2003/361 ended.

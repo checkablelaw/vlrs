@@ -29,10 +29,13 @@ def day_after(d):
 def meta(celex):
     r, rows = R.sparql('SELECT ?p ?o WHERE { ?w cdm:resource_legal_id_celex "%s"^^xsd:string . ?w ?p ?o . '
                        'FILTER(isLiteral(?o)) }' % celex)
-    m = {'celex': celex, 'calls': [r['url']], 'status': r['status'], 'in_force': [], 'end_of_validity': [], 'entry_into_force': []}
+    m = {'celex': celex, 'calls': [r['url']], 'status': r['status'], 'in_force': [], 'end_of_validity': [], 'entry_into_force': [],
+         'document': []}
     for x in rows:
         p = x['p'].split('#')[-1]
-        if p == 'resource_legal_in-force':
+        if p == 'work_date_document':
+            m['document'].append(x['o'])
+        elif p == 'resource_legal_in-force':
             m['in_force'].append(x['o'])
         elif p == 'resource_legal_date_end-of-validity':
             m['end_of_validity'].append(x['o'])
@@ -45,7 +48,7 @@ def meta(celex):
     m['repealed_by'] = sorted({x['rc'] for x in rows if 'repeals' in x['p']})
     m['consolidations'] = sorted({x['rc'] for x in rows if 'consolidated' in x['p']})
     m['known'] = bool(m['in_force'] or m['entry_into_force'] or m['end_of_validity'])
-    for k in ('in_force', 'end_of_validity', 'entry_into_force'):
+    for k in ('in_force', 'end_of_validity', 'entry_into_force', 'document'):
         m[k] = sorted(set(m[k]))
     return m
 
@@ -78,12 +81,27 @@ def source_s(celex, forms):
     return m, adopted, p['url']
 
 
-PLACEHOLDER = '1001-01-01'
+FIRST_ACT = '1951-04-18'
+MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
+
+
+def title_day(title):
+    """The date an act's title prints for the act itself ('... of 4 December 2001 ...'), as a list of at most one."""
+    m = re.search(r'\bof (\d{1,2}) (%s) (\d{4})\b' % '|'.join(MONTHS), title or '')
+    return [f'{m[3]}-{MONTHS.index(m[2]) + 1:02d}-{int(m[1]):02d}'] if m else []
+
+
+def floor(m):
+    """The earliest day an entry into force of the act can have: its own document date and the date its title prints,
+    and never before the ECSC Treaty. Cellar's document date is sometimes a day before the date in the title."""
+    return max([FIRST_ACT] + m.get('document', [])[:1] + m.get('title', []))
 
 
 def source_day(s_meta):
-    """S: the earliest entry into force the register states, passing over its placeholder 1001-01-01, which is no day."""
-    days = [d for d in s_meta['entry_into_force'] if d != PLACEHOLDER]
+    """S: the earliest date the register lists as entry into force that falls on or after the act's own date (floor).
+    Cellar lists application dates under the same property, and these can lie before the act; placeholders such as
+    1001-01-01 and 1002-02-02 lie before any act."""
+    days = [d for d in s_meta['entry_into_force'] if d >= floor(s_meta)]
     return min(days) if days else None
 
 
@@ -98,12 +116,20 @@ def decide(o, t, s_meta, adopted):
         if '1' in t['in_force']:
             return 'resolved', 'act_level', '', 'The register flags the act in force and states no end of validity.'
         return 'undetermined', 'end_not_stated', '', 'The register flags the act not in force but states no end of validity.'
+    if all(e >= D for e in eov):
+        return 'resolved', 'act_level', '', f'The register states an end of validity of {", ".join(eov)}, after D.'
     s = source_day(s_meta)
     if s is None or adopted is False:
         why = ('the act as adopted does not name the target, so the reference came by amendment on a day this reading did not trace'
-               if adopted is False else f'the register states only its placeholder {PLACEHOLDER} as the entry into force of the source'
+               if adopted is False else
+               f'the register lists {", ".join(s_meta["entry_into_force"])} as entry into force of the source, none of them on or '
+               f'after {floor(s_meta)}, the act\'s own date or the earliest an act can have'
                if s_meta['entry_into_force'] else 'the register states no entry into force for the source')
         return 'undetermined', 'source_date_unknown', '', f'S is unknown: {why}.'
+    if s < floor(t):
+        return ('undetermined', 'source_before_target', '',
+                f'S is {s}, before {floor(t)}, the date of the cited act itself, so the reference came by a later amendment '
+                f'on a day this reading did not trace.')
 
     def case(e):
         ended = day_after(e) if not e.startswith('9999') else '9999-12-31'
@@ -113,15 +139,12 @@ def decide(o, t, s_meta, adopted):
                 else 'ended_before_source', ended)
 
     cases = {e: case(e) for e in eov}
-    if len({c[:2] for c in cases.values()}) > 1:
+    if len(eov) > 1:
         return ('undetermined', 'several_ends_stated', '',
-                f'The register states {len(eov)} ends of validity ({", ".join(eov)}) and they give different results: '
-                + '; '.join(f'{e} gives {c[0]}/{c[1]}' for e, c in cases.items()) + f'. S is {s}.')
-    res, cs, ended = cases[eov[-1]]
-    if res == 'resolved':
-        return res, cs, '', f'The register states an end of validity of {eov[-1]}, after D.'
-    return res, cs, ended, (f'The register states an end of validity of {", ".join(eov)}; every one gives {cs}. '
-                            f'Ended {ended} by the latest; S is {s}.')
+                f'The register states {len(eov)} ends of validity ({", ".join(eov)}), and no reading of the repealing act '
+                f'settles which holds: ' + '; '.join(f'{e} gives {c[0]}/{c[1]}' for e, c in cases.items()) + f'. S is {s}.')
+    res, cs, ended = cases[eov[0]]
+    return res, cs, ended, f'The register states an end of validity of {eov[0]}, so the act ended {ended}; S is {s}.'
 
 
 READINGS = {

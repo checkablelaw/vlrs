@@ -18,7 +18,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import register as R  # noqa: E402
-from register_pilot import D, decide, meta, source_day  # noqa: E402
+from register_pilot import D, decide, meta, source_day, title_day  # noqa: E402
 
 HIS = os.path.join(R.WORK, 'sources', 'lean-eu-law')
 HIS_COMMIT = 'b6e8ae52e89fa0f2d51a2c779df9f63ddd77fa6f'
@@ -50,8 +50,8 @@ def main():
     metas, out = {}, []
     for n, i in enumerate(idx):
         o = rows[i]
-        t = metas.setdefault(o['dst_celex'], meta(o['dst_celex']))
-        s = metas.setdefault(o['src_celex'], meta(o['src_celex']))
+        t = metas.setdefault(o['dst_celex'], {**meta(o['dst_celex']), 'title': title_day(o['dst_title'])})
+        s = metas.setdefault(o['src_celex'], {**meta(o['src_celex']), 'title': title_day(o['src_title'])})
         res, case, ended, why = decide(o, t, s, None)
         sl, tl = life.get(o['src_act'], ('', '', '')), life.get(o['dst_act'], ('', '', ''))
         out.append({'his_id': o['id'], 'his_line': i + 1, 'context': o['context'], 'scope': o['scope'],
