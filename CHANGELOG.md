@@ -30,6 +30,7 @@ The folder names 0.1.0-beta.2. It is published for comment first, as the governa
 - The EU trial run takes every reading of a repealing act from one file, `runs/eu/src/readings.json`, which the rows proposed to eu-law-lean and lean-eu-law build from too. 4 rows end one day earlier: the register gives the day the repeal took effect as the act's end of validity, and the run added a day. No case and no count changes. The report now says that an end no reading checked may be one day late, as it was for 26 of the 62 acts read that have one stated end.
 - The EU trial run gets three rules for the end of a cited act. Where the register states one end and the repeal clause the row quotes names that day or a later one, the clause's day is the end: 13 rows end one day earlier and 2 end on 1 January 2011, not 16 December 2010, with no case changing. A model's reading that says the register's end doesn't end the whole act takes the end away, and an end before the cited act's own date is no end: 5 rows become undetermined. Ended rows go from 835 to 830 and undetermined rows from 44 to 49; rows with no clause stay at 390. The Italian trial run's report and annex questions no longer say who decided how S is read.
 - The EU trial run took the day of repeal for Directive 71/118/EEC from a sentence of Directive 96/23/EC that repeals other directives, and row eu-ell-0247 said the clause named 1 July 1997. A day now counts only in a sentence that names the target, so that row's explanation drops the sentence and `src/readings.json` drops the entry. No end, case or count changes.
+- The release date of 0.1.0-beta.1 is set to 15 December 2026, the day its release folder was published. No normative text changed.
 
 **Open for comment**
 - A reference whose target no held rendition prints or marks as ended, with S before C: dangling, as core 6.5 item 3 reads today, or undetermined, because the target may have been printed on S and ended before C. The Swiss trial run leaves 43 such rows undetermined and lean-swiss-law 73, and they stay so until this is settled. No count changes.
@@ -39,9 +40,9 @@ The folder names 0.1.0-beta.2. It is published for comment first, as the governa
 - A reference that still resolves, but to a renumbered, different provision.
 - A reference to a whole act, which the core leaves out today.
 
-## [0.1.0-beta.1] - 2026-12-13
+## [0.1.0-beta.1] - 2026-12-15
 
-Released as the folder stood on 13 December 2026, and kept unchanged in `releases/0.1.0-beta.1/`. What changed after the first draft comes first, the first draft below it.
+Released as the folder stood on 15 December 2026, and kept unchanged in `releases/0.1.0-beta.1/`. What changed after the first draft comes first, the first draft below it.
 
 **Added**
 - `runs/nl/`: the run on Dutch law, with the program that made it in `src/`. Its data is CC0 1.0 and its program Apache-2.0, as `runs/nl/LICENSE.md` sets out. It is not part of the standard and changes no rule.

@@ -1,8 +1,8 @@
 # Changelog
 
-## [0.1.0-beta.1] - 2026-12-13
+## [0.1.0-beta.1] - 2026-12-15
 
-Released as the folder stood on 13 December 2026, and kept unchanged in `releases/0.1.0-beta.1/`. What changed after the first draft comes first, the first draft below it.
+Released as the folder stood on 15 December 2026, and kept unchanged in `releases/0.1.0-beta.1/`. What changed after the first draft comes first, the first draft below it.
 
 **Added**
 - `runs/nl/`: the run on Dutch law, with the program that made it in `src/`. Its data is CC0 1.0 and its program Apache-2.0, as `runs/nl/LICENSE.md` sets out. It is not part of the standard and changes no rule.
