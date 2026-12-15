@@ -175,10 +175,11 @@ def end_rules(rows):
         E = r.get('target_ended_on')
         target = r.get('target_unit') or r.get('target_citation')
         if r.get('resolution') == 'resolved_at_other_date' and isinstance(E, str) and isinstance(r.get('target_regulation'), str) and isinstance(target, str):
-            ends.setdefault((r['target_regulation'], target, r.get('as_of'), r.get('as_known_on')), {}).setdefault(E, r.get('id'))
-    for (reg, unit, _, _), days in ends.items():
+            whole_act = 'target_unit' not in r and 'coverage_from' not in r
+            ends.setdefault((r['target_regulation'], target, r.get('as_of'), r.get('as_known_on'), None if whole_act else r.get('source_in_force_from')), {}).setdefault(E, r.get('id'))
+    for (reg, unit, _, _, S), days in ends.items():
         if len(days) > 1:
-            out.append((9, f'{reg} {unit}'.rstrip() + ' ends on ' + ', '.join(f'{d} ({i})' for d, i in sorted(days.items()))))
+            out.append((9, f'{reg} {unit}'.rstrip() + (f' at S {S}' if S else '') + ' ends on ' + ', '.join(f'{d} ({i})' for d, i in sorted(days.items()))))
     return out
 
 

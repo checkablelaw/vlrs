@@ -1,0 +1,67 @@
+{
+    "standard": "0.1.0-beta.2",
+    "register": "fedlex",
+    "jurisdiction": "ch",
+    "taken_on": "2026-12-15",
+    "name": "printed-nowhere-before-coverage-dangling",
+    "description": "Draft for comment, not a rule (core 6.5, the open question on a target printed nowhere). Row ch-lcl-016 of lean-ch-law at commit c5db48a, seeded as item 3 of 6.5 reads today: dangling, with C and the caveat source_before_coverage. If the comment settles it this way, the row breaks no rule.",
+    "taken_from": "seeded from row ch-lcl-016 of github.com/swissspidy/lean-ch-law at c5db48a, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "ch-lcl-016-dangling",
+                "family": "reference",
+                "kind": "danglingRef",
+                "basis": "mechanical",
+                "citation": "SR 142.312 Art. 59a Abs. 2bis",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/1999/360/de#art_59_a",
+                "target_citation": "SR 142.281 Art. 3b",
+                "explanation": "Seeded from ch-lcl-016 as dangling: no version Fedlex holds, from 2020-04-01 on, prints the target or marks it as ended. S (2019-03-01) is before C, so the row carries source_before_coverage.",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.312",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20260714/de/xml/fedlex-data-admin-ch-eli-cc-1999-360-20260714-de-xml-2.xml",
+                "source_unit": "art_59_a 2bis",
+                "source_fingerprint": "sha256:58ec9a4e6cbe74ea307e970c7751c0a6431fa4620656b3d3eb1da6254735c534",
+                "target_regulation": "SR 142.281",
+                "source_in_force_from": "2019-03-01",
+                "coverage_from": "2020-04-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    },
+                    {
+                        "kind": "source_before_coverage",
+                        "coverage_from": "2020-04-01"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "ch_case": "target_before_coverage",
+                "source_version_on_d": "2026-07-14",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/1999/357",
+                "their_kind": "danglingRef",
+                "their_review": "confirmed",
+                "their_significance": "minor",
+                "their_commit": "59b7806da15d53b3bbf527096fad457d53e0d6cf",
+                "their_file": "results/faults.csv",
+                "their_line": 24,
+                "language": "de",
+                "resolution": "dangling"
+            }
+        ],
+        "fails": []
+    }
+}

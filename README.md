@@ -44,6 +44,7 @@ VLRS is for projects that formalise or check law, and for readers of their findi
 - [`annexes/`](annexes): one annex per register, as markdown and as JSON
 - [`schema/`](schema): a citation, a reference with its resolution, the fields added to `formalisation.json`, the columns added to a fault row, and a test vector, in JSON Schema 2020-12
 - [`vectors/`](vectors): real cases from the Dutch register, frozen with the answer each must give and the publisher's files they rest on, and in `vectors/rows/` rows that runs published or a reader seeded, each with the rules of core 10.5 it breaks
+- [`open/`](open): draft vectors for a question open for comment, one per reading; not rules, and no checker reads them
 - [`checker/`](checker): the standard's own checker
 - [`runs/`](runs): runs of VLRS on a register's law, and trial runs under no annex, which are not part of the standard
 

@@ -1,0 +1,122 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "one-unit-two-ends-at-one-source-date",
+    "description": "Row jsl-205 of lean-swiss-law at commit b5ef052, and a seeded copy with another id that gives the unit's first end, 1 January 2022, in place of 1 January 2025. Both cite SR 142.203 art_10_11 at the same moment and the same S, 1 January 2026, so at most one end can be the last day the unit stopped being printed before S. They break rule 9.",
+    "register": "fedlex",
+    "jurisdiction": "ch",
+    "taken_on": "2026-12-15",
+    "taken_from": "seeded from row jsl-205 of github.com/jessems/lean-swiss-law at b5ef052, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "jsl-205",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.203 art_4",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2002/261/de#art_4",
+                "target_citation": "SR 142.203 art_10_11",
+                "explanation": "The target is not printed in the version of 2026-01-01; a note there says it was repealed from 2025-01-01. S is 2026-01-01. Also: the target's end comes from a repeal note, because Fedlex's versions don't show it (target_dates_from_notes).",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.203",
+                "source_unit": "art_4",
+                "source_fingerprint": "sha256:c7f40c7e2c71f52179428278d77c68e6982f9771fd25904d002f81d100fb8c1f",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20260101-de-xml.xml",
+                "target_regulation": "SR 142.203",
+                "target_unit": "art_10_11",
+                "source_in_force_from": "2026-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2025-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_before_source",
+                "source_version_on_d": "2026-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2002/261",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "no_act_name_in_sentence",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 26798,
+                "language": "de"
+            },
+            {
+                "id": "jsl-205-seeded",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "mechanical",
+                "citation": "SR 142.203 art_4",
+                "official_url": "https://www.fedlex.admin.ch/eli/cc/2002/261/de#art_4",
+                "target_citation": "SR 142.203 art_10_11",
+                "explanation": "Seeded from jsl-205 with the unit's first end, 2022-01-01, at the same S. The target is not printed in the version of 2026-01-01. S is 2026-01-01.",
+                "as_of": "2026-12-10",
+                "as_known_on": "2026-12-11",
+                "register": "fedlex",
+                "jurisdiction": "ch",
+                "source_regulation": "SR 142.203",
+                "source_unit": "art_4",
+                "source_fingerprint": "sha256:c7f40c7e2c71f52179428278d77c68e6982f9771fd25904d002f81d100fb8c1f",
+                "source_rendition": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20260101-de-xml.xml",
+                "target_regulation": "SR 142.203",
+                "target_unit": "art_10_11",
+                "source_in_force_from": "2026-01-01",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2022-01-01",
+                "coverage_from": "2021-01-01",
+                "asserted": "program",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    },
+                    {
+                        "kind": "not_authentic",
+                        "authentic_in": [
+                            "Amtliche Sammlung des Bundesrechts (AS), Art. 15 PublG"
+                        ]
+                    },
+                    {
+                        "kind": "publisher_hash_absent"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "run_result": "resolved_at_other_date",
+                "run_case": "ended_before_source",
+                "source_version_on_d": "2026-01-01",
+                "target_act": "https://fedlex.data.admin.ch/eli/cc/2002/261",
+                "their_class": "target_repealed",
+                "their_ctx": "body",
+                "their_reason": "no_act_name_in_sentence",
+                "their_commit": "396d7806313ac73579acebef2570bd91eddd186c",
+                "their_file": "results/tierb_refs_de.csv.gz",
+                "their_line": 26798,
+                "language": "de"
+            }
+        ],
+        "fails": [
+            9
+        ]
+    }
+}

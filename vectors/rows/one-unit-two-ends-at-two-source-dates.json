@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
-    "name": "one-unit-two-ends",
-    "description": "Rows jsl-204 and jsl-205 of lean-swiss-law as published at commit b5ef052: both cite SR 142.203 art_10_11 at the same moment, and one gives its end as 1 January 2022, the other as 1 January 2025. They break rule 9.",
+    "name": "one-unit-two-ends-at-two-source-dates",
+    "description": "Rows jsl-204 and jsl-205 of lean-swiss-law as published at commit b5ef052: both cite SR 142.203 art_10_11 at the same moment, one with S 1 January 2022 and end 1 January 2022, the other with S 1 January 2026 and end 1 January 2025. Fedlex's versions show the unit repealed from 1 January 2022, printed again from 1 January 2023 and repealed again from 1 January 2025, so both ends are right. They break no rule: rule 9 asks for one end only at one S.",
     "register": "fedlex",
     "jurisdiction": "ch",
     "taken_on": "2026-12-13",
@@ -115,8 +115,6 @@
                 "language": "de"
             }
         ],
-        "fails": [
-            9
-        ]
+        "fails": []
     }
 }
