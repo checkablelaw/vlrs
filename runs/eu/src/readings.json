@@ -1043,20 +1043,6 @@
   }
  },
  "clauses": {
-  "31971L0118": {
-   "act": "31996L0023",
-   "days": [
-    "1997-07-01"
-   ],
-   "found_by": "program",
-   "parts": [
-    {
-     "article": "Article 36",
-     "words": "Directives 85/358/EEC and 86/469/EEC and Decisions 89/187/EEC and 91/664/EEC are hereby repealed as from 1 July 1997."
-    }
-   ],
-   "register_end_stands": true
-  },
   "31980R3033": {
    "act": "31993R3448",
    "end": "1994-01-01",

@@ -160,6 +160,10 @@ class Clause(unittest.TestCase):
         self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is repealed as of 13 June 2014.', ['2014-06-12']))
         self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is hereby repealed.', ['2014-06-12']))
 
+    def test_no_entry_where_the_dated_sentence_repeals_other_acts(self):
+        self.assertIsNone(self.entry('31971L0118', 'Directives 85/358/EEC and 86/469/EEC and Decisions 89/187/EEC and 91/664/EEC '
+                                     'are hereby repealed as from 1 July 1997. ... (a) Article 4 (3) of Directive 71/118/EEC;', ['2005-12-31']))
+
     def test_no_entry_for_several_ends_or_an_act_named_only_as_amending(self):
         self.assertIsNone(self.entry('31997L0007', 'Directive 97/7/EC is repealed as of 13 June 2014.', ['2014-06-13', '2015-01-01']))
         self.assertIsNone(self.entry('32002L0065', 'Directive 97/7/EC, as amended by Directive 2002/65/EC of the European '

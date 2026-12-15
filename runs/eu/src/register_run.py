@@ -61,7 +61,7 @@ def clause_entry(target, act, art, words, eov):
     clause = words.split(' ... ')[-1]
     forms = number_forms(target)
     named = [s for s in re.split(r'(?<=[.;])\s+', clause) if REPEAL_DAY.search(s) and cites(AMENDED_BY.sub('', s), forms)]
-    if not cites(AMENDED_BY.sub('', clause), forms):
+    if not named:
         return None
     article = art.split(';')[0]
     if len(days) == 1 and len(named) == 1 and days[0] >= eov[0]:
