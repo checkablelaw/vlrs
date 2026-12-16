@@ -1,7 +1,7 @@
 {
     "standard": "0.1.0-beta.2",
     "name": "one-target-two-ends",
-    "description": "Rows eu-ell-0049 and eu-ell-0548 of eu-law-lean as published: both cite Delegated Regulation (EU) No 1271/2013 at the same moment, and one gives its end as 1 January 2019, the other as 1 January 2020. Their S differ (27 June 2019 and 13 June 2016), but neither states a unit or a coverage start: they date the whole act from a register that keeps no versions of it, which states one end for it. They break rule 9.",
+    "description": "Rows eu-ell-0049 and eu-ell-0548 of eu-law-lean as published: both cite Delegated Regulation (EU) No 1271/2013 at the same moment, and one gives its end as 1 January 2019, the other as 1 January 2020. Their S differ (27 June 2019 and 13 June 2016), but neither states a unit or a coverage start: they date the whole act from a register that keeps no versions of it, which states one end for it. They break rule 9. Row eu-ell-0049 also has basis reading, made by an AI model, and states no read_by, so it breaks rule 11.",
     "register": "cellar",
     "jurisdiction": "eu",
     "taken_on": "2026-12-13",
@@ -101,7 +101,8 @@
             }
         ],
         "fails": [
-            9
+            9,
+            11
         ]
     }
 }

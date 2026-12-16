@@ -42,6 +42,7 @@
         "broken_by": {"type": "array", "items": {"type": "string", "minLength": 1}},
         "broken_by_basis": {"enum": ["stated", "inferred"]},
         "asserted": {"enum": ["register", "program", "reader"]},
+        "read_by": {"description": "Who read: a person or an AI model (6.2, 10.5 rule 11).", "type": "object", "required": ["kind"], "additionalProperties": false, "properties": {"kind": {"enum": ["person", "model"]}, "name": {"type": "string", "minLength": 1}, "on": {"$ref": "citation.schema.json#/$defs/date"}}},
         "tag_number_in_words": {"description": "The number_in_words of the reference's tag_check (6.2).", "type": "boolean"},
         "caveats": {"$ref": "citation.schema.json#/$defs/caveats"},
         "standard": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$"}

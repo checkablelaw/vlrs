@@ -24,7 +24,7 @@ The core holds what is the same in every jurisdiction. Each register has an anne
 - **Must** is a condition of claiming a level under this standard (section 9). It is not a statement about the law.
 - **Should** is good practice. Missing it withholds no level.
 - **May** is a choice the implementation makes and states.
-- A result is **mechanical** when a program computed it from stored values: dates, identifiers, bytes. It is **reading** when a person found it in the words. VLRS never calls a result proved (section 8.1).
+- A result is **mechanical** when a program computed it from stored values: dates, identifiers, bytes. It is **reading** when a person or an AI model found it in the words; `read_by` says which (6.2). VLRS never calls a result proved (section 8.1).
 - Section 9 is a proposal for consultation, marked as such.
 
 ## 3. Terms
@@ -146,11 +146,13 @@ The reference's `asserted` says who states that the link exists:
 
 - `register`: the publisher marks it in the document or states it in its own metadata;
 - `program`: a program found it in the words of the source;
-- `reader`: a person found it in the words of the source.
+- `reader`: a person or an AI model found it in the words of the source, and `read_by` says which.
 
-A reference the register states is a fact about the register. A reference found in the words is a reading of the source, by a program or a person, and carries `found_in_words`. The annex says what its register marks and what it leaves in plain text.
+A reference the register states is a fact about the register. A reference found in the words is a reading of the source, by a program, a person or a model, and carries `found_in_words`. The annex says what its register marks and what it leaves in plain text.
 
-A person may read the source's words to check that they cite the target at all. The reference then carries `words_check`: `cites_target` true or false, basis `reading`, who checked it and the day. A tag can name a unit the words do not cite, such as article 509 for the words '509g', or a unit of one regulation for a word in another. A reference whose words do not cite its target states no link: it has no resolution, says nothing about the law, and yields no fault row (10.3). Where the register marks the reference, a `words_check` with `cites_target` false is a finding about the register's tag: not about the law, and not about the tool that carried the tag.
+`read_by` says who read: `kind` `person` or `model`, and optionally `name`, the person or the model and its version, and `on`, the day it read. A model's reading is not a person's, and a row never lets one pass for the other.
+
+A person or a model may read the source's words to check that they cite the target at all. The reference then carries `words_check`: `cites_target` true or false, basis `reading`, who checked it, its `read_by` and the day. A tag can name a unit the words do not cite, such as article 509 for the words '509g', or a unit of one regulation for a word in another. A reference whose words do not cite its target states no link: it has no resolution, says nothing about the law, and yields no fault row (10.3). Where the register marks the reference, a `words_check` with `cites_target` false is a finding about the register's tag: not about the law, and not about the tool that carried the tag.
 
 A program may check the tag against its words too. The reference then carries `tag_check`: `number_in_words` true or false, basis `mechanical`, and the day. The rule is this one, and no other: split the words the tag encloses into tokens, each a longest run of the letters A to Z and a to z, the digits 0 to 9, '.' and ':'; `number_in_words` is true when a token equals the number of the target's unit, compared without regard to case, as it stands or with one full stop at its end removed. False is a lead that the register's tag names another unit than its words. The check errs both ways. It says false for words that cite the unit without its number, such as 'that article' or a treaty's title. It says true for the right number under a wrong regulation, such as article 1 of one act tagged as article 1 of another, and for the right number under a wrong kind, such as 'Part XV, section 2' tagged as part 2. A `tag_check` never takes a reference's result away, and never stands in for a `words_check`. Where a reference carries both, the reader's decides.
 
@@ -270,7 +272,7 @@ The list is closed. A caveat outside it is no caveat under this standard; an imp
 Each result states its basis in the terms of the shared standards' section 3:
 
 - `mechanical`: a program computed it from the register's identifiers, dates and bytes. A citation, a resolution of a reference the register states, and an act the register states as ending a unit are mechanical;
-- `reading`: a person found it in the words. A reference a person found, and the confirmation of an inferred act, are reading.
+- `reading`: a person or an AI model found it in the words, and the row's `read_by` says which (6.2). A reference a reader found, and the confirmation of an inferred act, are reading.
 
 A reference a program found in the words is mechanical as a finding of the program and carries `found_in_words`, because the link itself is the program's reading of the text, not the register's statement.
 
@@ -342,6 +344,7 @@ A row of `results/faults.csv` and `results/faults.jsonl` may add these columns. 
 | `held_from`, `held_until` | The window the reference held (6.5) |
 | `broken_by`, `broken_by_basis` | The act that ended the target, and whether the register stated it or it is inferred (6.6) |
 | `asserted` | Who states the reference (6.2) |
+| `read_by` | Who read, where the basis is `reading` or `asserted` is `reader`: `kind` `person` or `model`, with an optional `name` and `on` (6.2) |
 | `tag_number_in_words` | The `number_in_words` of the reference's `tag_check`, where a program ran it (6.2) |
 | `caveats` | Every caveat of section 7 that applies, as a list |
 | `reads` | Each page of the register the result rests on, with the day it was read |
@@ -378,6 +381,7 @@ Every row of `results/faults.jsonl`, `controls/seeded.jsonl` and `results/refere
 8. **Nothing starts before its act.** Where S is before `source_regulation_dated`, the row carries `retroactive_commencement` with S as `in_force_from` and that day as `issued_on`, and states W (6.3). W is not before `source_regulation_dated`. A row has no case `ended_after_source`, `ended_on_source_date` or `ended_before_source` on S where S is before `target_regulation_dated`, and none on W where W is: a reference can't have stood before the act it cites existed.
 9. **One end for each target at one S.** Among the rows of a folder's results files resolved at another date, rows that name the same target, at the same D, K and S, state the same `target_ended_on`. Rows at different S may state different ends, because a register that keeps versions can show a unit repealed, printed again and repealed again, with an end for each repeal. A row that states neither `target_unit` nor `coverage_from` dates a whole act from a register that keeps no versions of it (6.5), and the register states one end for that act. Such rows, where they name the same target at the same D and K, state the same `target_ended_on`, whatever their S. Rows name the same target when they state the same `target_regulation` and the same `target_unit`, or, where neither row states a unit, the same `target_citation`.
 10. **No read after K without `windows_as_stated_now`.** Where a row carries `windows_as_stated_now`, its `manifest_read_on` is on or after K. A page in `reads` read after K needs `windows_as_stated_now` with a `manifest_read_on` on or after that day (4.4).
+11. **A reading says who read.** A row whose basis is `reading`, or whose `asserted` is `reader`, states `read_by`, with `kind` `person` or `model` (6.2). So does every `words_check`.
 
 A check of rule 1 sees only the addresses. The citation check of 5.4 shows that `source_fingerprint` names the bytes at `source_rendition`. That those bytes are the source unit rests on its step 4, which is reading.
 

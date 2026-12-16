@@ -91,6 +91,7 @@ def flat(ref):
         out['coverage_from'] = r['coverage']['from']
     out['caveats'] = [c for x in (r, s) if isinstance(x.get('caveats'), list) for c in x['caveats']]
     out['source_rendition'] = s.get('rendition'); out['official_url'] = s.get('publisher_url')
+    out.update({k: ref[k] for k in ('asserted', 'read_by') if k in ref})
     if isinstance(ref.get('target'), dict):
         out['target_regulation'] = ref['target'].get('regulation')
         u = ref['target'].get('unit')
@@ -135,6 +136,8 @@ def rules(r):
         out.append((5, f'source_in_force_from {S} is source_coverage_from, with source_date_from_rendition'))
     if case == 'ended_before_coverage' and E and E == day('coverage_from') and 'ended_on_coverage_start' not in kinds:
         out.append((5, f'target_ended_on {E} is coverage_from, without ended_on_coverage_start'))
+    if (r.get('basis') == 'reading' or r.get('asserted') == 'reader') and not isinstance(r.get('read_by'), dict):
+        out.append((11, f"basis {r.get('basis')}, asserted {r.get('asserted')}, without read_by"))
     for k in DATE_COLUMNS:
         if day(k) and day(k) < FIRST_DAY:
             out.append((7, f'{k} {day(k)} is before {FIRST_DAY}'))
@@ -510,14 +513,14 @@ c = copy.deepcopy(m); del c['expected']['reference']['resolution']['target_marke
 c = copy.deepcopy(m); c['expected']['reference']['resolution']['broken_by']['basis'] = 'inferred'
 c['expected']['reference']['resolution']['caveats'] = [{'kind': 'act_inferred', 'acts': ['stb-1995-254']}]; more.append(('ended_before_coverage with an inferred act', c))
 c = copy.deepcopy(m); r = c['expected']['reference']['resolution']; r['result'] = 'dangling'; del r['case'], r['target_ended_on'], r['broken_by']; more.append(('dangling with a marker rendition', c))
-c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'on': '2026-12-10'}; more.append(('words that do not cite the target, with a resolution', c))
-c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': True, 'basis': 'mechanical', 'by': 'example', 'on': '2026-12-10'}; more.append(('words_check with basis mechanical', c))
+c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'read_by': {'kind': 'model'}, 'on': '2026-12-10'}; more.append(('words that do not cite the target, with a resolution', c))
+c = copy.deepcopy(m); c['expected']['reference']['words_check'] = {'cites_target': True, 'basis': 'mechanical', 'by': 'example', 'read_by': {'kind': 'model'}, 'on': '2026-12-10'}; more.append(('words_check with basis mechanical', c))
 for label, doc in more:
     report(f'  refused: {label}', [] if errs('vector.schema.json', doc) else ['accepted'])
 print('positive controls, each must be accepted:')
 report(f'  accepted: fingerprint written sha256: and lowercase hex, {d[:15]}...', errs('vector.schema.json', v0))
 c = copy.deepcopy(m['expected']['reference']); del c['resolution']
-c['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'on': '2026-12-10', 'note': 'The words cite another article.'}
+c['words_check'] = {'cites_target': False, 'basis': 'reading', 'by': 'example', 'read_by': {'kind': 'model'}, 'on': '2026-12-10', 'note': 'The words cite another article.'}
 report('  accepted: reference whose words do not cite the target, with no resolution', errs('reference.schema.json', c))
 c = copy.deepcopy(u); del c['expected']['reference']['source']; del c['expected']['reference']['resolution']['source_in_force_from']
 c['expected']['reference']['resolution']['because'] = 'source_outside_units'; c['expected']['reference']['resolution']['caveats'] = [{'kind': 'not_authentic', 'authentic_in': ['Staatsblad']}]

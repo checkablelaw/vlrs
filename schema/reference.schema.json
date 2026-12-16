@@ -34,17 +34,19 @@
         },
         "kind": {"description": "The register's own word for the link, where it states one.", "type": "string", "minLength": 1},
         "asserted": {"description": "Who states the link (6.2).", "enum": ["register", "program", "reader"]},
+        "read_by": {"$ref": "fault-row.schema.json#/properties/read_by"},
         "link_in_force": {"description": "The in-force window the register states for the link itself.", "$ref": "citation.schema.json#/$defs/window"},
         "link_shown": {"description": "The shown window the register states for the link itself.", "$ref": "citation.schema.json#/$defs/window"},
         "words_check": {
-            "description": "A person's check that the source's words cite the target (6.2). Where they do not, the reference has no resolution.",
+            "description": "A check by a person or an AI model that the source's words cite the target (6.2). Where they do not, the reference has no resolution.",
             "type": "object",
-            "required": ["cites_target", "basis", "by", "on"],
+            "required": ["cites_target", "basis", "by", "read_by", "on"],
             "additionalProperties": false,
             "properties": {
                 "cites_target": {"type": "boolean"},
                 "basis": {"const": "reading"},
                 "by": {"type": "string", "minLength": 1},
+                "read_by": {"$ref": "fault-row.schema.json#/properties/read_by"},
                 "on": {"$ref": "citation.schema.json#/$defs/date"},
                 "note": {"type": "string", "minLength": 1}
             }

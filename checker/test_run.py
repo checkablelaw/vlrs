@@ -95,7 +95,8 @@ class RunFolder(unittest.TestCase):
         self.name_version('0.1.0-beta.2')
         code, out = checker(self.run)
         self.assertEqual(code, 1)
-        self.assertEqual(out.count('FAIL'), 2)
+        self.assertEqual(out.count('FAIL'), 50)
+        self.assertEqual(out.count("words_check: 'read_by' is a required property"), 48)
         for line in (127, 130):
             self.assertIn(f'FAIL results/faults.jsonl line {line} meets the rules of 10.5\n    rule 5: target_ended_on 2002-04-01 is coverage_from, without ended_on_coverage_start\n', out)
         self.assertIn('ok   results/faults.jsonl line 1 meets the rules of 10.5\n', out)

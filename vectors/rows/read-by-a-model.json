@@ -1,0 +1,64 @@
+{
+    "standard": "0.1.0-beta.2",
+    "name": "read-by-a-model",
+    "description": "Row eu-ell-0049 of eu-law-lean, seeded with read_by: an AI model, named, made the reading on 13 December 2026. A model's reading is reading, and the row says who read, so it meets rule 11. It breaks no rule.",
+    "register": "cellar",
+    "jurisdiction": "eu",
+    "taken_on": "2026-12-16",
+    "taken_from": "seeded from row eu-ell-0049 of github.com/mischasigtermans/eu-law-lean at 884abd7e, vlrs/results/faults.jsonl",
+    "expected": {
+        "rows": [
+            {
+                "id": "eu-ell-0049-read-by",
+                "family": "reference",
+                "kind": "refToInactive",
+                "basis": "reading",
+                "read_by": {
+                    "kind": "model",
+                    "name": "Claude Opus 5.5",
+                    "on": "2026-12-13"
+                },
+                "citation": "Regulation (EU) 2019/881 of the European Parliament and of the Council of 17 April 2019 on ENISA (the European Union Agency for Cybersecurity) and on informa... (CELEX 32019R0881)",
+                "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0881",
+                "target_citation": "Commission Delegated Regulation (EU) No 1271/2013 of 30 September 2013 on the framework financial regulation for the bodies referred to in Article 208 of Reg... (CELEX 32013R1271)",
+                "explanation": "Mechanical: The register states 2 ends of validity (2018-12-31, 2019-12-31) and they give different results: 2018-12-31 gives resolved_at_other_date/ended_before_source; 2019-12-31 gives resolved_at_other_date/ended_after_source. S is 2019-06-27. Reading: Article 113 of 32019R0715 reads 'Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019'. S is 2019-06-27. Act level: Cellar states dates for whole acts, so S and the end are those of the acts, not of units. Read from Cellar metadata; no text of either act was read for the date.",
+                "lean_decl": "EuLaw.CrossRef.Data.Digital.citations",
+                "as_of": "2026-12-11",
+                "as_known_on": "2026-12-11",
+                "register": "cellar",
+                "jurisdiction": "eu",
+                "source_regulation": "32019R0881",
+                "target_regulation": "32013R1271",
+                "source_in_force_from": "2019-06-27",
+                "resolution": "resolved_at_other_date",
+                "resolution_case": "ended_before_source",
+                "target_ended_on": "2019-01-01",
+                "broken_by": [
+                    "32019R0715"
+                ],
+                "broken_by_basis": "stated",
+                "asserted": "register",
+                "caveats": [
+                    {
+                        "kind": "windows_as_stated_now",
+                        "manifest_read_on": "2026-12-11"
+                    }
+                ],
+                "standard": "0.1.0-beta.1",
+                "eu_law_lean_list": "digital",
+                "eu_law_lean_commit": "6b4056de8b00c777ab439d3a541aa9b366b6614a",
+                "eu_law_lean_file": "EuLawLean/CrossRef/Data/Digital.lean",
+                "eu_law_lean_line": 701,
+                "eu_law_lean_status": "replacedWithoutClause",
+                "recheck_commit": "1a04dd41b1b63a928e2643bde9588a707b856429",
+                "carried_over": "no",
+                "carried_over_by": "32019R0715",
+                "carried_over_article": "Article 113",
+                "carried_over_basis": "reading",
+                "chain": "32013R1271 (no) to 32019R0715",
+                "spent_amendment": false
+            }
+        ],
+        "fails": []
+    }
+}
