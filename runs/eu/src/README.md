@@ -21,8 +21,8 @@ The other programs:
 - `pilot.py` and `register_pilot.py` replay the 60-row pilot in `pilot/`, through Bron (`BRON_OFFLINE=1`) and through the register.
 - `register.py` and `bron.py` are the two paced, cached clients; `register_pilot.py` holds the date rule the full run uses.
 - `test_register.py` tests how S and the end are read: `python3 -I -B runs/eu/src/test_register.py`.
-- `date_rows.py` dates the reference rows of [lean-eu-law](https://github.com/GustavFredrikson/lean-eu-law) at commit `b6e8ae52`, checked out as `sources/lean-eu-law/` in the work folder, by Cellar's metadata and this run's date rule. It writes `lean-eu-law/rows-all.jsonl` in the work folder: `python3 -I -B runs/eu/src/date_rows.py all`.
-- `to_vlrs.py` turns those rows into the `vlrs/` folder proposed to lean-eu-law: `python3 -I -B runs/eu/src/to_vlrs.py all <folder>`. Neither program writes in this run's folder.
+- `date_rows.py` dates the reference rows of [lean-eu-law](https://github.com/GustavFredrikson/lean-eu-law) at commit `b6e8ae52`, checked out as `sources/lean-eu-law/` in the work folder, by Cellar's metadata and this run's date rule, and applies the readings and clauses in `readings.json` as this run does. It writes `lean-eu-law/rows-all.jsonl` in the work folder: `python3 -I -B runs/eu/src/date_rows.py all`.
+- `to_vlrs.py` turns those rows into the `vlrs/` folder proposed to lean-eu-law: `python3 -I -B runs/eu/src/to_vlrs.py all <folder>`. It writes the faults a program found to `results/faults.jsonl`, and those a model read to `results/faults_ai_read_unproved.jsonl`, each with `read_by`. Neither program writes in this run's folder. Run offline from the cache, the two give the six data files of lean-eu-law's `vlrs/` at commit `02fe558`, byte for byte; its README.md is written by hand.
 
 ## How S is read
 

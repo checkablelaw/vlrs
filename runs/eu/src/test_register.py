@@ -1,10 +1,13 @@
 """python3 -I -B runs/eu/src/test_register.py"""
 import os
+import re
 import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from register_pilot import READINGS, apply_clause, apply_note, apply_reading, clause_note, decide, source_day, title_day  # noqa: E402
+import date_rows as F  # noqa: E402
+from register_pilot import (READINGS, apply_clause, apply_note, apply_reading, clause_note, decide, read_by, source_day,  # noqa: E402
+                            title_day)
 from register_run import clause_entry  # noqa: E402
 
 TARGET = {'known': True, 'in_force': ['0'], 'end_of_validity': ['2005-06-30'], 'document': ['1999-03-01']}
@@ -199,6 +202,139 @@ class ReadingsFile(unittest.TestCase):
                 self.assertTrue(r['parts'] and all(p['article'] and p['words'] for p in r['parts']), target)
                 self.assertTrue(r[key], target)
         self.assertFalse(set(READINGS['ends']) & set(READINGS['notes']))
+
+
+class ReadBy(unittest.TestCase):
+    def test_a_recorded_reading_names_the_model_and_the_day(self):
+        self.assertEqual(read_by('32018R1046'), {'kind': 'model', 'name': 'Claude Opus 5.5', 'on': '2026-12-13'})
+
+    def test_an_unrecorded_reading_says_only_that_a_model_read(self):
+        self.assertEqual(read_by('32008L0048'), {'kind': 'model'})
+        self.assertEqual(read_by('32013R1271'), {'kind': 'model'})
+
+    def test_a_note_is_a_reading_too(self):
+        self.assertEqual(read_by('31970L0524')['kind'], 'model')
+
+    def test_no_reader_for_an_act_no_one_read(self):
+        with self.assertRaises(SystemExit):
+            read_by('31997L0007')
+
+
+def text_of(words):
+    return lambda act: ({'url': 'u', 'final_url': 'f'}, words)
+
+
+class ForkReading(unittest.TestCase):
+    """date_rows' wording of a reading, which the rows proposed to lean-eu-law carry."""
+    def setUp(self):
+        self.text = F.text
+
+    def tearDown(self):
+        F.text = self.text
+
+    def test_the_repealing_articles_words_give_the_end(self):
+        F.text = text_of('Article 279 Repeal Regulation (EU, Euratom) 2018/1046 is repealed. It shall apply from 30 September 2024.')
+        res, case, ended, why, _ = F.read_end('32018R1046', '2019-01-01')
+        self.assertEqual((res, case, ended), ('resolved_at_other_date', 'ended_after_source', '2024-09-30'))
+        self.assertIn('CELEX:32024R2509', why)
+
+    def test_no_reading_when_the_words_are_missing(self):
+        F.text = text_of('Regulation (EU, Euratom) 2018/1046 is repealed.')
+        self.assertIsNone(F.read_end('32018R1046', '2019-01-01'))
+
+    def test_a_reading_that_overrides_prints_one_end_and_no_unsettled_claim(self):
+        F.text = text_of('Article 279 Repeal Regulation (EU, Euratom) 2018/1046 is repealed. It shall apply from 30 September 2024.')
+        t = {**TARGET, 'end_of_validity': ['2020-12-31', '2021-12-13', '2024-09-29']}
+        _, _, _, why = decide({}, t, src(['2019-01-01']), True)
+        out = F.explain(why, t, F.read_end('32018R1046', '2019-01-01'), overrides=True)
+        self.assertNotRegex(out, r'no reading')
+        self.assertEqual(re.findall(r'(?:act|target) ended (?:on )?(\d{4}-\d\d-\d\d)', out), ['2024-09-30'])
+        self.assertIn('overrides the register', out)
+
+    def test_a_repeal_on_the_day_cellar_gives_ends_that_day_not_the_next(self):
+        F.text = text_of('Article 43 Repeal Directive 94/9/EC, as amended by the Regulations listed in Annex XI, Part A, is repealed '
+                         'with effect from 20 April 2016')
+        self.assertEqual(F.read_end('31994L0009', '2001-01-01')[2], '2016-04-20')
+
+    def test_an_unsettled_reading_drops_the_unsettled_claim(self):
+        F.text = text_of('Article 230 Repeals 1. Regulation (EC) No 1234/2007 is repealed. However, the following provisions of '
+                         'Regulation (EC) No 1234/2007 shall continue to apply')
+        t = {**TARGET, 'end_of_validity': ['2013-12-31', '2015-03-31']}
+        _, _, _, why = decide({}, t, src(['2009-01-01']), True)
+        out = F.explain(why, t, F.read_note('32007R1234'), overrides=False)
+        self.assertNotRegex(out, r'no reading')
+        self.assertIn('Reading:', out)
+        self.assertIsNone(F.read_end('32007R1234', '2009-01-01'))
+
+    def test_a_note_takes_away_a_single_stated_end(self):
+        F.text = text_of(' '.join(w for _, w in F.READ_NOTES['31970L0524'][1]))
+        t = {**TARGET, 'end_of_validity': ['2010-08-31']}
+        mech = decide({}, t, src(['2004-01-01'], ['2003-11-01']), True)
+        res, case, ended, basis, why = F.apply_note(*mech, F.read_note('31970L0524'))
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+        self.assertIn('2010-08-31', why)
+        self.assertNotIn('ended 2010-09-01', why)
+        self.assertIn('S is 2004-01-01', why)
+
+    def test_a_note_where_the_register_end_stands_keeps_it(self):
+        F.text = text_of(' '.join(w for _, w in F.READ_NOTES['31980L1266'][1]))
+        t = {**TARGET, 'end_of_validity': ['2010-08-31']}
+        mech = decide({}, t, src(['2004-01-01'], ['2003-11-01']), True)
+        self.assertEqual(F.apply_note(*mech, F.read_note('31980L1266'))[:4], (*mech[:3], 'mechanical'))
+
+
+class ForkClause(unittest.TestCase):
+    def setUp(self):
+        self.text = F.text
+
+    def tearDown(self):
+        F.text = self.text
+
+    def test_a_clause_a_program_found_gives_the_end_with_basis_mechanical(self):
+        F.text = text_of(f"Article 31 {F.READ_CLAUSES['31997L0007'][1][0][1]}")
+        got = F.read_end('31997L0007', '2010-01-01', clause=True)
+        self.assertEqual(got[2], '2014-06-13')
+        self.assertIn('a program found and no model read', got[3])
+        self.assertNotIn('Reading:', got[3])
+        self.assertIsNone(F.read_end('31997L0007', '2010-01-01'))
+
+    def test_a_clause_that_names_an_earlier_day_leaves_the_end_and_says_so(self):
+        F.text = text_of(F.READ_CLAUSES['31987L0102'][1][0][1])
+        self.assertIsNone(F.read_end('31987L0102', '2000-07-17', clause=True))
+        self.assertEqual(F.clause_sentence('31987L0102', '2010-06-11'),
+                         " The repeal clause names 2010-05-12, not 2010-06-11. A later act may have moved the repeal; none was "
+                         "read, so the register's end stands.")
+
+    def test_no_sentence_without_an_end_or_the_words(self):
+        F.text = text_of('other text')
+        self.assertEqual(F.clause_sentence('31987L0102', '2010-06-11'), '')
+        F.text = text_of(F.READ_CLAUSES['31987L0102'][1][0][1])
+        self.assertEqual(F.clause_sentence('31987L0102', ''), '')
+
+    def test_an_end_before_the_celex_year_names_the_acts_own_date(self):
+        t = {**TARGET, 'document': ['1971-11-08']}
+        self.assertEqual(F.own_date('31972D0005', '1971-11-24', t),
+                         " The cited act's number gives the year 1972, but Cellar dates the act itself 1971-11-08, so an end in "
+                         "1971 is not before it.")
+        self.assertEqual(F.own_date('31972D0005', '1972-01-01', t), '')
+
+
+class ForkRepealer(unittest.TestCase):
+    def setUp(self):
+        self.meta = F.meta
+
+    def tearDown(self):
+        F.meta = self.meta
+
+    def test_a_repealer_missing_from_the_cache_lists_no_entry_into_force(self):
+        def missing(rc):
+            raise RuntimeError(f'REGISTER_OFFLINE: {rc} is not in the cache')
+        F.meta = missing
+        self.assertEqual(F.repealer_entry('32011R0492', {}), [])
+
+    def test_a_cached_repealer_lists_its_days(self):
+        F.meta = lambda rc: {'entry_into_force': ['2011-06-16']}
+        self.assertEqual(F.repealer_entry('32011R0492', {}), ['2011-06-16'])
 
 
 if __name__ == '__main__':

@@ -155,6 +155,20 @@ READINGS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'readin
 with open(READINGS_FILE, encoding='utf-8') as _f:
     READINGS = json.load(_f)
 READINGS.setdefault('clauses', {})
+_WHO = re.fullmatch(r"reading, by AI models working as agents for Steddle, not checked by a person: (.+?) on (\d{1,2} \w+ \d{4}), "
+                    r"except ((?:\d{5}[A-Z]\d{4}(?:, | and )?)+), read by an AI model in an earlier session whose model is not "
+                    r"recorded\. .*", READINGS['basis'], re.S)
+UNRECORDED = set(re.findall(r'\d{5}[A-Z]\d{4}', _WHO[3]))
+
+
+def read_by(target):
+    """Who read the repealing act, as the 0.1.0-beta.2 draft's read_by: from readings.json's basis sentence, which names the
+    model and the day once for all readings and lists the targets whose model is not recorded."""
+    if target not in READINGS['ends'] and target not in READINGS['notes']:
+        sys.exit(f'{target}: a reading row with no reading in readings.json')
+    if target in UNRECORDED:
+        return {'kind': 'model'}
+    return {'kind': 'model', 'name': _WHO[1], 'on': datetime.datetime.strptime(_WHO[2], '%d %B %Y').date().isoformat()}
 
 
 def cite(reading):
@@ -266,10 +280,12 @@ def main():
                     'level': 'act' if not o['target_unit'] else 'act; unit read only as a heading in the act text',
                     'basis': basis, 'provenance': MARK, 'explanation': why,
                     'calls': t['calls'] + s_meta['calls'] + [scall] + extra})
+        if basis == 'reading':
+            out[-1]['read_by'] = read_by(o['target'])
     with open(os.path.join(PILOT, 'register-rows.jsonl'), 'w', encoding='utf-8') as f:
         for x in out:
             f.write(json.dumps(x, ensure_ascii=False, sort_keys=True) + '\n')
-    cols = [c for c in out[0] if c != 'calls']
+    cols = [c for c in out[0] if c not in ('calls', 'read_by')]
     with open(os.path.join(PILOT, 'register-results.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()

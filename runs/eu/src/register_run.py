@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import register as R  # noqa: E402
 from pilot import cites, number_forms  # noqa: E402
-from register_pilot import (D, MARK, MONTHS, READINGS, READINGS_FILE, day_after, decide, meta, reading_act,  # noqa: E402
+from register_pilot import (D, MARK, MONTHS, READINGS, READINGS_FILE, day_after, decide, meta, read_by, reading_act,  # noqa: E402
                             reading_for, source_day, title_day, unit_present)
 
 OUT = os.path.join(R.ROOT, 'runs', 'eu', 'results')
@@ -254,6 +254,8 @@ def main():
                     'carried_over_basis': 'reading' if (o['target'], act) in CLAUSES_READ else 'mechanical',
                     'chain_carries_to_act_in_force': whole, 'chain': path, 'provenance': MARK, 'explanation': why,
                     'calls': t['calls'] + s['calls'] + [sr['url']] + extra + ccalls + chcalls})
+        if basis == 'reading':
+            out[-1]['read_by'] = read_by(o['target'])
         if i % 50 == 0:
             print(i, o['id'], R.stats, flush=True)
     os.makedirs(OUT, exist_ok=True)
@@ -261,7 +263,7 @@ def main():
     with open(os.path.join(OUT, f'rows{suffix}.jsonl'), 'w', encoding='utf-8') as f:
         for x in out:
             f.write(json.dumps(x, ensure_ascii=False, sort_keys=True) + '\n')
-    cols = [c for c in out[0] if c != 'calls']
+    cols = [c for c in out[0] if c not in ('calls', 'read_by')]
     with open(os.path.join(OUT, f'results{suffix}.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()
