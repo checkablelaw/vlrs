@@ -21,7 +21,7 @@
       "name": "Basiswettenbestand, read through the Bron API",
       "register": "bwb",
       "url": "https://bron.steddle.com/api/v1",
-      "retrieved": "2026-12-10 to 2026-12-10",
+      "retrieved": "2026-12-10",
       "note": "Each answer is kept under work/cache/bron/ with its URL and fetch time; each row names the SHA-256 of the source document it cites (source_fingerprint). The register's manifests are not pinned by digest: Bron answers their contents, not their bytes."
     }
   ],

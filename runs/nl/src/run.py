@@ -242,7 +242,7 @@ def write_formalisation(commit, rows):
              'commit': commit, 'file': 'results/dangling-refs.csv.gz',
              'sha256': sha256_file(os.path.join(LDL, 'results', 'dangling-refs.csv.gz')), 'retrieved': '2026-12-10'},
             {'name': 'Basiswettenbestand, read through the Bron API', 'register': 'bwb', 'url': bron.BASE,
-             'retrieved': f'{days[0]} to {days[-1]}' if days else '',
+             'retrieved': (days[0] if days[0] == days[-1] else f'{days[0]} to {days[-1]}') if days else '',
              'note': 'Each answer is kept under work/cache/bron/ with its URL and fetch time; each row names the SHA-256 of the source document it cites (source_fingerprint). The register\'s manifests are not pinned by digest: Bron answers their contents, not their bytes.'},
         ],
         'levels': ['references'],
