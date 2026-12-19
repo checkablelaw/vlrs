@@ -22,12 +22,12 @@ structure LawUnit where
   paragraph : Option String := none
   deriving DecidableEq, Repr
 
-def LawUnit.render (u : LawUnit) : String :=
-  match u.paragraph with
-  | none => s!"{u.kind} {u.number}"
-  | some p => s!"{u.kind} {u.number} paragraph {p}"
+/-- Kind and number, as `checker/check.py` writes a unit in a flat column. The paragraph is
+left out there too. -/
+def LawUnit.render (u : LawUnit) : String := s!"{u.kind} {u.number}"
 
-/-- A citation (5.1). `fingerprint` is `sha256:` and 64 lowercase hex characters. -/
+/-- The fields of a citation (5.1) that a fault row carries. `fingerprint` should be
+`sha256:` and 64 lowercase hex characters; nothing here checks it, or the span. -/
 structure Citation where
   register : String
   jurisdiction : String
@@ -69,6 +69,49 @@ inductive Caveat where
   | truncated (window : Window)
   deriving DecidableEq, Repr
 
+/-- What a caveat is, without its fields. One arm per caveat, so that comparing kinds needs
+no axiom. -/
+inductive CaveatKind where
+  | withdrawnPassedOver | severalRenditions | noShownWindow | windowsAsStatedNow | retroactive
+  | retroactiveCommencement | knowledgeRevised | publisherHashAbsent | publisherHashDiffers
+  | publisherHashRewritten | notAuthentic | spanOfEnclosingUnit | notCommenced | foundInWords
+  | sourceDateFromRendition | sourceBeforeCoverage | endedOnCoverageStart | renditionsUnread
+  | actInferred | printedInFutureText | truncated
+  deriving DecidableEq, Repr
+
+def Caveat.kind : Caveat → CaveatKind
+  | .withdrawnPassedOver _ => .withdrawnPassedOver
+  | .severalRenditions _ _ => .severalRenditions
+  | .noShownWindow _ => .noShownWindow
+  | .windowsAsStatedNow _ => .windowsAsStatedNow
+  | .retroactive _ _ => .retroactive
+  | .retroactiveCommencement _ _ => .retroactiveCommencement
+  | .knowledgeRevised _ => .knowledgeRevised
+  | .publisherHashAbsent => .publisherHashAbsent
+  | .publisherHashDiffers _ => .publisherHashDiffers
+  | .publisherHashRewritten _ => .publisherHashRewritten
+  | .notAuthentic _ => .notAuthentic
+  | .spanOfEnclosingUnit _ => .spanOfEnclosingUnit
+  | .notCommenced _ => .notCommenced
+  | .foundInWords _ => .foundInWords
+  | .sourceDateFromRendition => .sourceDateFromRendition
+  | .sourceBeforeCoverage _ => .sourceBeforeCoverage
+  | .endedOnCoverageStart _ => .endedOnCoverageStart
+  | .renditionsUnread _ => .renditionsUnread
+  | .actInferred _ => .actInferred
+  | .printedInFutureText _ _ => .printedInFutureText
+  | .truncated _ => .truncated
+
+/-- The `in_force_from` and `issued_on` of a `retroactive_commencement`. -/
+def Caveat.commencement : Caveat → Option (Day × Day)
+  | .retroactiveCommencement f i => some (f, i)
+  | .withdrawnPassedOver _ | .severalRenditions _ _ | .noShownWindow _ | .windowsAsStatedNow _
+  | .retroactive _ _ | .knowledgeRevised _ | .publisherHashAbsent | .publisherHashDiffers _
+  | .publisherHashRewritten _ | .notAuthentic _ | .spanOfEnclosingUnit _ | .notCommenced _
+  | .foundInWords _ | .sourceDateFromRendition | .sourceBeforeCoverage _
+  | .endedOnCoverageStart _ | .renditionsUnread _ | .actInferred _ | .printedInFutureText _ _
+  | .truncated _ => none
+
 /-- The five cases of a resolution at another date (6.5, item 4). -/
 inductive Case where
   | endedAfterSource
@@ -106,6 +149,24 @@ inductive Asserted where
   | reader
   deriving DecidableEq, Repr
 
+/-- How a result is known (8.1). VLRS never yields `proved`. -/
+inductive Basis where
+  | mechanical
+  | reading
+  deriving DecidableEq, Repr
+
+inductive ReaderKind where
+  | person
+  | model
+  deriving DecidableEq, Repr
+
+/-- Who read: a person or an AI model, optionally named, optionally with the day (6.2). -/
+structure ReadBy where
+  kind : ReaderKind
+  name : Option String := none
+  on : Option Day := none
+  deriving DecidableEq, Repr
+
 /-- A resolution at a moment (6.3, 6.5). -/
 structure Resolution where
   result : Result
@@ -115,6 +176,14 @@ structure Resolution where
   wordsInSourceFrom : Option Day := none
   /-- The case on W: one of the first three. -/
   caseAtWords : Option Case := none
+  /-- The first day of the earliest held rendition of the source regulation. -/
+  sourceCoverageFrom : Option Day := none
+  /-- The days the register states the source and the target regulation were issued. -/
+  sourceRegulationDated : Option Day := none
+  targetRegulationDated : Option Day := none
+  /-- The in-force day the register states for the target's text in the earliest held
+  rendition that prints it. -/
+  targetTextInForceFrom : Option Day := none
   /-- C, the start of coverage of the target regulation. -/
   coverageFrom : Option Day := none
   /-- The window the reference held. -/
@@ -133,6 +202,8 @@ structure Reference where
   targetRegulation : String
   targetUnit : Option LawUnit := none
   asserted : Asserted
+  basis : Basis := .mechanical
+  readBy : Option ReadBy := none
   resolution : Resolution
   /-- The caveats of the resolution and of the source (7.1). -/
   caveats : List Caveat := []
@@ -144,8 +215,9 @@ inductive Fault where
   | atOtherDate (case : Case)
   deriving DecidableEq, Repr
 
-/-- The columns of 10.2 that the types above fill, plus the shared `id`.
-`family`, `kind` and `basis` follow from `resolution` and `asserted` (8.1, 10.4). -/
+/-- The columns of 10.2 that the types above fill, plus the shared `id` and `basis`.
+`family` and `kind` follow from `resolution` (10.4). Units stay structured here and are
+rendered by `toJson`, so that no proof about a row depends on `String.append`. -/
 structure FaultRow where
   id : String
   asOf : Day
@@ -154,23 +226,29 @@ structure FaultRow where
   jurisdiction : String
   sourceRegulation : String
   sourceRendition : String
-  sourceUnit : String
+  sourceUnit : LawUnit
   sourceFingerprint : String
   sourceSpan : Span
   referenceSpan : Option Span := none
   sourceInForceFrom : Option Day := none
+  sourceCoverageFrom : Option Day := none
   wordsInSourceFrom : Option Day := none
   resolutionCaseAtWords : Option Case := none
+  sourceRegulationDated : Option Day := none
+  targetRegulationDated : Option Day := none
   targetRegulation : String
-  targetUnit : Option String := none
+  targetUnit : Option LawUnit := none
   targetLastRendition : Option String := none
   targetEndedOn : Option Day := none
   targetMarkerRendition : Option String := none
   coverageFrom : Option Day := none
+  targetTextInForceFrom : Option Day := none
   resolution : Fault
   heldFrom : Option Day := none
   heldUntil : Option Day := none
   asserted : Asserted
+  basis : Basis
+  readBy : Option ReadBy := none
   caveats : List Caveat := []
   standard : String := "0.1.0-beta.2"
   deriving DecidableEq, Repr
@@ -185,7 +263,7 @@ def Reference.toRow (id : String) (x : Reference) : Option FaultRow :=
   let fault : Option Fault := match x.resolution.result with
     | .dangling => some .dangling
     | .atOtherDate c => some (.atOtherDate c)
-    | _ => none
+    | .resolved _ | .undetermined _ => none
   fault.map fun f =>
     { id
       asOf := x.asOf
@@ -194,23 +272,29 @@ def Reference.toRow (id : String) (x : Reference) : Option FaultRow :=
       jurisdiction := x.source.jurisdiction
       sourceRegulation := x.source.regulation
       sourceRendition := x.source.rendition
-      sourceUnit := x.source.unit.render
+      sourceUnit := x.source.unit
       sourceFingerprint := x.source.fingerprint
       sourceSpan := x.source.span
       referenceSpan := x.referenceSpan
       sourceInForceFrom := x.resolution.sourceInForceFrom
+      sourceCoverageFrom := x.resolution.sourceCoverageFrom
       wordsInSourceFrom := x.resolution.wordsInSourceFrom
       resolutionCaseAtWords := x.resolution.caseAtWords
+      sourceRegulationDated := x.resolution.sourceRegulationDated
+      targetRegulationDated := x.resolution.targetRegulationDated
       targetRegulation := x.targetRegulation
-      targetUnit := x.targetUnit.map LawUnit.render
+      targetUnit := x.targetUnit
       targetLastRendition := x.resolution.targetLastRendition
       targetEndedOn := x.resolution.targetEndedOn
       targetMarkerRendition := x.resolution.targetMarkerRendition
       coverageFrom := x.resolution.coverageFrom
+      targetTextInForceFrom := x.resolution.targetTextInForceFrom
       resolution := f
       heldFrom := x.resolution.held.map (·.start)
       heldUntil := x.resolution.held.bind (·.stop)
       asserted := x.asserted
+      basis := x.basis
+      readBy := x.readBy
       caveats := x.caveats }
 
 end VLRS

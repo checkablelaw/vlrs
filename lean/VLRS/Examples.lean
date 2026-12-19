@@ -53,6 +53,30 @@ def dangling : Reference where
       sourceInForceFrom := some ⟨2015, 1, 1⟩
       coverageFrom := some ⟨2010, 1, 1⟩ }
 
+/-- A reader (a model) found a reference to article 7 of EX-4, which was last printed on
+31 December 2012, before S. On W, in 2010, it was still printed. -/
+def readerFound : Reference where
+  asOf := ⟨2026, 12, 1⟩
+  asKnownOn := ⟨2026, 12, 10⟩
+  source := source
+  targetRegulation := "EX-4"
+  targetUnit := some { kind := "article", number := "7" }
+  asserted := .reader
+  basis := .reading
+  readBy := some { kind := .model, name := "example-model 1", on := some ⟨2026, 12, 9⟩ }
+  resolution :=
+    { result := .atOtherDate .endedBeforeSource
+      sourceInForceFrom := some ⟨2015, 1, 1⟩
+      sourceCoverageFrom := some ⟨2005, 1, 1⟩
+      wordsInSourceFrom := some ⟨2010, 3, 1⟩
+      caseAtWords := some .endedAfterSource
+      sourceRegulationDated := some ⟨2009, 6, 1⟩
+      targetRegulationDated := some ⟨2001, 1, 1⟩
+      coverageFrom := some ⟨2002, 1, 1⟩
+      targetLastRendition := some "EX-4@2008-01-01"
+      targetEndedOn := some ⟨2013, 1, 1⟩ }
+  caveats := [.foundInWords "example-model 1"]
+
 /-- A resolved reference is no fault and yields no row (10.3). -/
 def resolved : Reference :=
   { dangling with resolution := { result := .resolved source } }
@@ -63,15 +87,17 @@ def rowOf (id : String) (x : Reference) (h : (x.toRow id).isSome := by decide) :
 
 def rowAtOtherDate : FaultRow := rowOf "xx-example-0001" atOtherDate
 def rowDangling : FaultRow := rowOf "xx-example-0002" dangling
+def rowReader : FaultRow := rowOf "xx-example-0003" readerFound
 
 /-- The rows `lake exe vlrs-row` prints. -/
-def rows : List FaultRow := [rowAtOtherDate, rowDangling]
+def rows : List FaultRow := [rowAtOtherDate, rowDangling, rowReader]
 
-example : (resolved.toRow "xx-example-0003").isNone := by decide
+example : (resolved.toRow "xx-example-0004").isNone := by decide
 
 /-- The rows meet the rules. -/
 theorem rowAtOtherDate_meets : rowAtOtherDate.MeetsRules := by decide
 theorem rowDangling_meets : rowDangling.MeetsRules := by decide
+theorem rowReader_meets : rowReader.MeetsRules := by decide
 
 /-- A row that breaks rules 2, 3 and 4: the target ended before S under
 `ended_after_source`, the held window runs past the end, and W is after S with no
@@ -87,9 +113,37 @@ theorem rowBroken_rule3 : ¬ rowBroken.Rule3 := by decide
 theorem rowBroken_rule4 : ¬ rowBroken.Rule4 := by decide
 theorem rowBroken_fails : ¬ rowBroken.MeetsRules := by decide
 
+/-- Rows that each break one rule and meet the others. -/
+def rowNoEnd : FaultRow := { rowAtOtherDate with id := "xx-example-0096", targetEndedOn := none }
+def rowNoHeld : FaultRow :=
+  { rowAtOtherDate with id := "xx-example-0097", heldFrom := none, heldUntil := none }
+def rowPlaceholder : FaultRow :=
+  { rowAtOtherDate with id := "xx-example-0098", sourceCoverageFrom := some ⟨1001, 1, 1⟩ }
+def rowUnread : FaultRow := { rowReader with id := "xx-example-0095", readBy := none }
+
+theorem rowNoEnd_rule2 : ¬ rowNoEnd.Rule2 := by decide
+theorem rowNoEnd_rest : rowNoEnd.DaysReal ∧ rowNoEnd.Rule3 ∧ rowNoEnd.Rule4 ∧ rowNoEnd.Rule7 ∧
+    rowNoEnd.Rule11 := by decide
+theorem rowNoHeld_rule3 : ¬ rowNoHeld.Rule3 := by decide
+theorem rowNoHeld_rest : rowNoHeld.DaysReal ∧ rowNoHeld.Rule2 ∧ rowNoHeld.Rule4 ∧
+    rowNoHeld.Rule7 ∧ rowNoHeld.Rule11 := by decide
+theorem rowPlaceholder_rule7 : ¬ rowPlaceholder.Rule7 := by decide
+theorem rowPlaceholder_rest : rowPlaceholder.DaysReal ∧ rowPlaceholder.Rule2 ∧
+    rowPlaceholder.Rule3 ∧ rowPlaceholder.Rule4 ∧ rowPlaceholder.Rule11 := by decide
+theorem rowUnread_rule11 : ¬ rowUnread.Rule11 := by decide
+theorem rowUnread_rest : rowUnread.DaysReal ∧ rowUnread.Rule2 ∧ rowUnread.Rule3 ∧
+    rowUnread.Rule4 ∧ rowUnread.Rule7 := by decide
+
+/-- The case on W is one of the first three. -/
+theorem caseAtWords_three :
+    ¬ { rowReader with resolutionCaseAtWords := some .printedAfterSource }.Rule2 := by decide
+
+/-- The rows that break a rule, for checking against `checker/check.py`. -/
+def brokenRows : List FaultRow := [rowBroken, rowNoEnd, rowNoHeld, rowPlaceholder, rowUnread]
+
 /-- The exception of rule 4: W after S is fine where S is before the day of issue and W is
 on or after it. -/
-example : { rowAtOtherDate with
+theorem retroactive_rule4 : { rowAtOtherDate with
     wordsInSourceFrom := some ⟨2015, 3, 1⟩
     caveats := [.retroactiveCommencement ⟨2015, 1, 1⟩ ⟨2015, 2, 15⟩] }.Rule4 := by decide
 

@@ -4,7 +4,9 @@ import VLRS.Types
 # A fault row as JSON
 
 `FaultRow.toJson` writes the column names of core 10.2 and `schema/fault-row.schema.json`,
-in the order of 10.2, and leaves out every column the row does not state.
+in the order of 10.2, and leaves out every column the row does not state. The writer is our
+own and keeps keys in the order given; `Lean.Json`'s `mkObj` keeps them in a map sorted by
+key.
 -/
 
 namespace VLRS
@@ -21,8 +23,9 @@ namespace Json
 private def hex (n : Nat) : Char :=
   if n < 10 then Char.ofNat (48 + n) else Char.ofNat (87 + n)
 
+/-- A JSON string literal: the escaped characters between two quotes. -/
 def escape (s : String) : String :=
-  s.foldl (init := "\"") (fun acc c =>
+  "\"" ++ s.foldl (init := "") (fun acc c =>
     acc ++ match c with
       | '"' => "\\\""
       | '\\' => "\\\\"
@@ -33,11 +36,25 @@ def escape (s : String) : String :=
           "\\u00" ++ (String.singleton (hex (c.toNat / 16))) ++ (String.singleton (hex (c.toNat % 16)))
         else String.singleton c) ++ "\""
 
-partial def render : Json → String
+mutual
+def render : Json → String
   | str s => escape s
   | num n => toString n
-  | arr xs => "[" ++ ", ".intercalate (xs.map render) ++ "]"
-  | obj kvs => "{" ++ ", ".intercalate (kvs.map fun (k, v) => escape k ++ ": " ++ render v) ++ "}"
+  | arr xs => "[" ++ renderItems xs ++ "]"
+  | obj kvs => "{" ++ renderMembers kvs ++ "}"
+
+def renderItems : List Json → String
+  | [] => ""
+  | [x] => render x
+  | x :: xs => render x ++ ", " ++ renderItems xs
+
+def renderMembers : List (String × Json) → String
+  | [] => ""
+  | [(k, v)] => escape k ++ ": " ++ render v
+  | (k, v) :: kvs => escape k ++ ": " ++ render v ++ ", " ++ renderMembers kvs
+end
+
+#guard render (.str "a\"b\\c\nd") == "\"a\\\"b\\\\c\\nd\""
 
 end Json
 
@@ -52,6 +69,14 @@ def Asserted.code : Asserted → String
   | .register => "register"
   | .program => "program"
   | .reader => "reader"
+
+def Basis.code : Basis → String
+  | .mechanical => "mechanical"
+  | .reading => "reading"
+
+def ReaderKind.code : ReaderKind → String
+  | .person => "person"
+  | .model => "model"
 
 private def day (d : Day) : Json := .str d.iso
 private def strs (xs : List String) : Json := .arr (xs.map .str)
@@ -86,40 +111,45 @@ def Caveat.toJson (c : Caveat) : Json :=
     | .truncated w => ("truncated", [("window", w.toJson)])
   .obj (("kind", .str kind) :: fields)
 
-/-- The row as one JSON object. `basis` is `mechanical` unless a reader found the
-reference (8.1); a row whose basis is `reading` needs `read_by`, which this package
-leaves out, so build such rows with care. -/
+/-- `read_by` as the schema writes it: `kind`, and `name` and `on` where stated. -/
+def ReadBy.toJson (b : ReadBy) : Json :=
+  .obj ([("kind", .str b.kind.code)] ++ (b.name.map fun n => ("name", .str n)).toList ++
+    (b.on.map fun d => ("on", day d)).toList)
+
+/-- The row as one JSON object. -/
 def FaultRow.toJson (r : FaultRow) : Json :=
   let opt (k : String) (v : Option Json) : List (String × Json) := (v.map fun j => (k, j)).toList
   let (kind, resolution) := match r.resolution with
     | .dangling => ("danglingRef", "dangling")
     | .atOtherDate _ => ("refToInactive", "resolved_at_other_date")
-  let basis := match r.asserted with
-    | .reader => "reading"
-    | _ => "mechanical"
   .obj <|
-    [("id", .str r.id), ("family", .str "reference"), ("kind", .str kind), ("basis", .str basis),
+    [("id", .str r.id), ("family", .str "reference"), ("kind", .str kind), ("basis", .str r.basis.code),
      ("as_of", day r.asOf), ("as_known_on", day r.asKnownOn),
      ("register", .str r.register), ("jurisdiction", .str r.jurisdiction),
      ("source_regulation", .str r.sourceRegulation), ("source_rendition", .str r.sourceRendition),
-     ("source_unit", .str r.sourceUnit), ("source_fingerprint", .str r.sourceFingerprint),
+     ("source_unit", .str r.sourceUnit.render), ("source_fingerprint", .str r.sourceFingerprint),
      ("source_span_start", .num r.sourceSpan.start), ("source_span_end", .num r.sourceSpan.stop)] ++
     opt "reference_span_start" (r.referenceSpan.map (.num ·.start)) ++
     opt "reference_span_end" (r.referenceSpan.map (.num ·.stop)) ++
     opt "source_in_force_from" (r.sourceInForceFrom.map day) ++
+    opt "source_coverage_from" (r.sourceCoverageFrom.map day) ++
     opt "words_in_source_from" (r.wordsInSourceFrom.map day) ++
     opt "resolution_case_at_words" (r.resolutionCaseAtWords.map (.str ·.code)) ++
+    opt "source_regulation_dated" (r.sourceRegulationDated.map day) ++
+    opt "target_regulation_dated" (r.targetRegulationDated.map day) ++
     [("target_regulation", .str r.targetRegulation)] ++
-    opt "target_unit" (r.targetUnit.map .str) ++
+    opt "target_unit" (r.targetUnit.map (.str ·.render)) ++
     opt "target_last_rendition" (r.targetLastRendition.map .str) ++
     opt "target_ended_on" (r.targetEndedOn.map day) ++
     opt "target_marker_rendition" (r.targetMarkerRendition.map .str) ++
     opt "coverage_from" (r.coverageFrom.map day) ++
+    opt "target_text_in_force_from" (r.targetTextInForceFrom.map day) ++
     [("resolution", .str resolution)] ++
     opt "resolution_case" (r.case.map (.str ·.code)) ++
     opt "held_from" (r.heldFrom.map day) ++
     opt "held_until" (r.heldUntil.map day) ++
     [("asserted", .str r.asserted.code)] ++
+    opt "read_by" (r.readBy.map ReadBy.toJson) ++
     (if r.caveats.isEmpty then [] else [("caveats", .arr (r.caveats.map Caveat.toJson))]) ++
     [("standard", .str r.standard)]
 
