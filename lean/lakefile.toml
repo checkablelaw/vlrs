@@ -1,0 +1,10 @@
+name = "VLRS"
+version = "0.1.0"
+defaultTargets = ["VLRS", "vlrs-row"]
+
+[[lean_lib]]
+name = "VLRS"
+
+[[lean_exe]]
+name = "vlrs-row"
+root = "Main"

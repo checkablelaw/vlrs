@@ -47,6 +47,7 @@ VLRS is for projects that formalise or check law, and for readers of their findi
 - [`open/`](open): draft vectors for a question open for comment, one per reading; not rules, and no checker reads them
 - [`checker/`](checker): the standard's own checker
 - [`examples/`](examples): Steddle's example folders, one per level of core section 9, which both checkers pass; not part of the standard
+- [`lean/`](lean): a small Lean 4 package that states a dated reference and its fault row in VLRS terms, with four rules of core 10.5 as decidable checks; a draft for comment, not part of the standard
 - [`runs/`](runs): runs of VLRS on a register's law, and trial runs under no annex, which are not part of the standard
 
 ## Annexes
