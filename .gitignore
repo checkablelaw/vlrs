@@ -8,6 +8,7 @@ Thumbs.db
 
 # Dependencies and caches
 /checker/.venv/
+/lean/.lake/
 __pycache__/
 *.pyc
 /vendor/
