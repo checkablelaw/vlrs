@@ -1,0 +1,4 @@
+id,family,kind,basis,citation,official_url,words,target_citation,explanation,lean_decl,as_of,class,classes_found,control,expected,found,old_parser_read_it,passed,read,unit,url,version
+ca-on-ctl-parser-05,,,mechanical,,,,,,,,Yprocsection-e,"[""Yprocsection""]",parser,found,True,False,True,2026-12-19,section 51.1,https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/06c11/v2,statute/06c11/v2
+ca-on-ctl-parser-06,,,mechanical,,,,,,,,Psection-e,"[""Psection""]",parser,found,True,False,True,2026-12-19,section 1.3.3.4,https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/120332/v38,regulation/120332/v38
+ca-on-ctl-parser-07,,,mechanical,,,,,,,,Ssection-e,"[""Ssection""]",parser,found,True,False,True,2026-12-19,section 11.1.2.1,https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/120332/v38,regulation/120332/v38

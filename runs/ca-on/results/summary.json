@@ -1,0 +1,54 @@
+{
+  "standard": "0.1.0-beta.2",
+  "as_of": "2026-12-19",
+  "as_known_on": "2026-12-19",
+  "faults": 14,
+  "by_family": {
+    "reference": 14
+  },
+  "by_kind": {
+    "danglingRef": 14
+  },
+  "by_basis": {
+    "mechanical": 14
+  },
+  "his_rows_read": 369,
+  "his_rows_by_instrument_and_file": {
+    "loi/06c11 faults-external.csv": 68,
+    "loi/06c11 faults-internal.csv": 9,
+    "loi/90p13 faults-external.csv": 94,
+    "loi/90p13 faults-internal.csv": 2,
+    "loi/92b23 faults-external.csv": 4,
+    "statute/06c11 faults-external.csv": 74,
+    "statute/06c11 faults-internal.csv": 10,
+    "statute/90p13 faults-external.csv": 103,
+    "statute/92b23 faults-external.csv": 3,
+    "statute/92b23 faults-internal.csv": 2
+  },
+  "resolutions": {
+    "dangling": 14,
+    "undetermined": 9
+  },
+  "undetermined_because": {
+    "renditions_unread": 9
+  },
+  "outside_core": {
+    "act_level_reference": 347
+  },
+  "dated_reference": {
+    "id": "ca-on-dated-0001",
+    "served_on_day": true,
+    "rendition": "regulation/120332/v38"
+  },
+  "toronto": {
+    "rows": 1,
+    "pdf": "not fetched"
+  },
+  "controls": {
+    "sound": "2 of 2",
+    "seeded": "2 of 2",
+    "parser": "3 of 3"
+  },
+  "rows": 370,
+  "review": "Not reviewed. No person has read any row, and every result is mechanical. One reference, ca-on-dated-0001, was written by a model from the words of O. Reg. 163/24, s. 2 (1), and is marked so."
+}

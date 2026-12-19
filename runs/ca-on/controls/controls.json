@@ -1,0 +1,16 @@
+{
+  "sound": {
+    "n": 2,
+    "passed": 2,
+    "results": {
+      "resolved": 2
+    }
+  },
+  "seeded": {
+    "n": 2,
+    "passed": 2,
+    "results": {
+      "dangling": 2
+    }
+  }
+}

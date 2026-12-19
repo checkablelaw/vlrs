@@ -1,0 +1,90 @@
+{
+  "jurisdiction": "ca-on",
+  "scope": [
+    "statutes",
+    "regulations",
+    "municipal by-laws"
+  ],
+  "as_of": "2026-12-19",
+  "as_known_on": "2026-12-19",
+  "sources": [
+    {
+      "name": "lean-ontario-law, faults-internal.csv",
+      "url": "https://github.com/richardsondx/lean-ontario-law",
+      "commit": "691a99f98085aec315f9a587b594d2715f24e9e5",
+      "file": "results/faults-internal.csv",
+      "sha256": "1d2c79e40e54f9e8827bacd8786e30734ccf644bebc2d13f8d67b6959fdfd4cc",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "lean-ontario-law, faults-external.csv",
+      "url": "https://github.com/richardsondx/lean-ontario-law",
+      "commit": "691a99f98085aec315f9a587b594d2715f24e9e5",
+      "file": "results/faults-external.csv",
+      "sha256": "8e8fc979501a6dc56c44ccb1dc19ffa21dd819ee803ecbb985e2a6ce53a83f5b",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "lean-toronto-law, source record",
+      "url": "https://github.com/richardsondx/lean-toronto-law",
+      "commit": "118081a92e67fabbe987c52ebf4422f54d8a1535",
+      "file": "docs/813-12f.json",
+      "sha256": "24729f808abb6b9a6cae35447fd0b5a53e566578eb40b16e83e507c97848b96d",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "name": "Ontario e-Laws, consolidated statutes and regulations, current and historical versions",
+      "register": "e-laws",
+      "url": "https://www.ontario.ca/laws",
+      "retrieved": "2026-12-19",
+      "note": "Read through the JSON the site itself calls, /laws/api/v2/legislation, which is not documented. Each row names the sha256 of the bytes served for its version, and every page read."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (version lookups)",
+  "results": "results/",
+  "licence": {
+    "code": "Apache-2.0",
+    "data": "CC0-1.0, except his locators (MIT) and the register's words (see LICENSE.md)"
+  },
+  "coverage": [
+    {
+      "regulation": "statute/92b23 (en)",
+      "from": "2003-09-01",
+      "held": 30,
+      "named": 30
+    },
+    {
+      "regulation": "statute/06c11 (en)",
+      "from": "2006-06-12",
+      "held": 89,
+      "named": 89
+    },
+    {
+      "regulation": "loi/06c11 (fr)",
+      "from": "2026-11-30",
+      "held": 1,
+      "named": 89
+    },
+    {
+      "regulation": "loi/90p13 (fr)",
+      "from": "2003-01-01",
+      "held": 68,
+      "named": 68
+    },
+    {
+      "regulation": "regulation/240163 (en)",
+      "from": "2024-04-10",
+      "held": 11,
+      "named": 11
+    },
+    {
+      "regulation": "regulation/120332 (en)",
+      "from": "2024-04-10",
+      "held": 1,
+      "named": 39
+    }
+  ]
+}
