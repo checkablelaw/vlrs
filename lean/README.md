@@ -24,7 +24,7 @@ In `lakefile.toml`:
     rev = "main"
     subDir = "lean"
 
-Use the Lean version in `lean/lean-toolchain`, then run `lake update VLRS`. Pin `rev` to a commit for a build you can repeat.
+Use the Lean version in `lean/lean-toolchain`, then run `lake update VLRS`. Pin `rev` to a full commit hash for a build you can repeat; Lake doesn't fetch a short one.
 
 ## Usage
 
