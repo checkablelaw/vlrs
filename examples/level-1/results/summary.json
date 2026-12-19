@@ -1,0 +1,16 @@
+{
+  "standard": "0.1.0-beta.2",
+  "made_by": "Steddle",
+  "as_of": "2026-12-10",
+  "faults": 3,
+  "by_family": {
+    "reference": 3
+  },
+  "by_kind": {
+    "danglingRef": 1,
+    "refToInactive": 2
+  },
+  "by_basis": {
+    "mechanical": 3
+  }
+}

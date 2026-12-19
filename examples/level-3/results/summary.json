@@ -1,0 +1,42 @@
+{
+  "standard": "0.1.0-beta.2",
+  "made_by": "Steddle",
+  "as_of": "2026-12-10",
+  "as_known_on": "2026-12-10",
+  "faults": 3,
+  "by_family": {
+    "reference": 3
+  },
+  "by_kind": {
+    "danglingRef": 1,
+    "refToInactive": 2
+  },
+  "by_basis": {
+    "mechanical": 3
+  },
+  "caveats": {
+    "publisher_hash_differs": 1,
+    "not_authentic": 5,
+    "source_before_coverage": 2,
+    "act_inferred": 2,
+    "windows_as_stated_now": 1
+  },
+  "resolutions": {
+    "dangling": 1,
+    "resolved": 1,
+    "resolved_at_other_date": 2,
+    "undetermined": 1
+  },
+  "resolution_cases": {
+    "ended_after_source": 1,
+    "ended_before_source": 1
+  },
+  "undetermined_because": {
+    "source_before_coverage": 1
+  },
+  "broken_by_basis": {
+    "inferred": 2
+  },
+  "not_cited": 0,
+  "references": 2
+}

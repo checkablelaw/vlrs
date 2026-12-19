@@ -46,6 +46,7 @@ VLRS is for projects that formalise or check law, and for readers of their findi
 - [`vectors/`](vectors): real cases from the Dutch register, frozen with the answer each must give and the publisher's files they rest on, and in `vectors/rows/` rows that runs published or a reader seeded, each with the rules of core 10.5 it breaks
 - [`open/`](open): draft vectors for a question open for comment, one per reading; not rules, and no checker reads them
 - [`checker/`](checker): the standard's own checker
+- [`examples/`](examples): Steddle's example folders, one per level of core section 9, which both checkers pass; not part of the standard
 - [`runs/`](runs): runs of VLRS on a register's law, and trial runs under no annex, which are not part of the standard
 
 ## Annexes
