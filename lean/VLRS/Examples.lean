@@ -115,8 +115,8 @@ theorem rowBroken_fails : ¬ rowBroken.MeetsRules := by decide
 
 /-- Rows that each break one rule and meet the others. -/
 def rowNoEnd : FaultRow := { rowAtOtherDate with id := "xx-example-0096", targetEndedOn := none }
-def rowNoHeld : FaultRow :=
-  { rowAtOtherDate with id := "xx-example-0097", heldFrom := none, heldUntil := none }
+def rowHeldLate : FaultRow :=
+  { rowAtOtherDate with id := "xx-example-0097", heldFrom := some ⟨2015, 2, 1⟩ }
 def rowPlaceholder : FaultRow :=
   { rowAtOtherDate with id := "xx-example-0098", sourceCoverageFrom := some ⟨1001, 1, 1⟩ }
 def rowUnread : FaultRow := { rowReader with id := "xx-example-0095", readBy := none }
@@ -124,9 +124,14 @@ def rowUnread : FaultRow := { rowReader with id := "xx-example-0095", readBy := 
 theorem rowNoEnd_rule2 : ¬ rowNoEnd.Rule2 := by decide
 theorem rowNoEnd_rest : rowNoEnd.DaysReal ∧ rowNoEnd.Rule3 ∧ rowNoEnd.Rule4 ∧ rowNoEnd.Rule7 ∧
     rowNoEnd.Rule11 := by decide
-theorem rowNoHeld_rule3 : ¬ rowNoHeld.Rule3 := by decide
-theorem rowNoHeld_rest : rowNoHeld.DaysReal ∧ rowNoHeld.Rule2 ∧ rowNoHeld.Rule4 ∧
-    rowNoHeld.Rule7 ∧ rowNoHeld.Rule11 := by decide
+theorem rowHeldLate_rule3 : ¬ rowHeldLate.Rule3 := by decide
+theorem rowHeldLate_rest : rowHeldLate.DaysReal ∧ rowHeldLate.Rule2 ∧ rowHeldLate.Rule4 ∧
+    rowHeldLate.Rule7 ∧ rowHeldLate.Rule11 := by decide
+
+/-- A row that states no held window meets rule 3: 10.5 applies a rule only to the values a
+row states. -/
+theorem noHeld_meets :
+    { rowAtOtherDate with heldFrom := none, heldUntil := none }.MeetsRules := by decide
 theorem rowPlaceholder_rule7 : ¬ rowPlaceholder.Rule7 := by decide
 theorem rowPlaceholder_rest : rowPlaceholder.DaysReal ∧ rowPlaceholder.Rule2 ∧
     rowPlaceholder.Rule3 ∧ rowPlaceholder.Rule4 ∧ rowPlaceholder.Rule11 := by decide
@@ -139,7 +144,7 @@ theorem caseAtWords_three :
     ¬ { rowReader with resolutionCaseAtWords := some .printedAfterSource }.Rule2 := by decide
 
 /-- The rows that break a rule, for checking against `checker/check.py`. -/
-def brokenRows : List FaultRow := [rowBroken, rowNoEnd, rowNoHeld, rowPlaceholder, rowUnread]
+def brokenRows : List FaultRow := [rowBroken, rowNoEnd, rowHeldLate, rowPlaceholder, rowUnread]
 
 /-- The exception of rule 4: W after S is fine where S is before the day of issue and W is
 on or after it. -/

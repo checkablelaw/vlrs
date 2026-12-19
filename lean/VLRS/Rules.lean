@@ -67,13 +67,13 @@ def Rule2 (r : FaultRow) : Prop :=
   r.resolutionCaseAtWords ≠ some .endedBeforeCoverage ∧
   (r.case.isSome → Stated r.targetEndedOn fun e => e ≤ r.asOf)
 
-/-- Rule 3: under `ended_after_source` the row states the held window, `held_from` is S,
-and `held_until` is on or after S and before the end. A dangling row, and the other cases
-with an end, state no held window. -/
+/-- Rule 3: under `ended_after_source`, `held_from` is S, and `held_until` is on or after S
+and before the end. A row that states no held window meets it, as 10.5 says. A dangling
+row, and the other cases with an end, state no held window. -/
 def Rule3 (r : FaultRow) : Prop :=
   (r.case = some .endedAfterSource →
-    r.heldFrom.isSome ∧ r.heldFrom = r.sourceInForceFrom ∧
-    Has r.heldUntil fun u =>
+    (Stated r.heldFrom fun f => Stated r.sourceInForceFrom fun s => f = s) ∧
+    Stated r.heldUntil fun u =>
       (Stated r.sourceInForceFrom fun s => s ≤ u) ∧ (Stated r.targetEndedOn fun e => u < e)) ∧
   ((r.resolution = .dangling ∨ r.case = some .endedOnSourceDate ∨
       r.case = some .endedBeforeSource ∨ r.case = some .endedBeforeCoverage) →
