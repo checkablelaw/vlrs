@@ -108,6 +108,24 @@ class RunFolder(unittest.TestCase):
         self.assertIn('ok   results/faults.jsonl line 1 against fault-row.schema.json\n', out)
         self.assertRegex(out, r'FAIL results/faults\.jsonl line 1 meets the rules of 10\.5\n    rule 4: source_in_force_from \S+ is after as_of 1800-01-01 without not_commenced\n')
 
+    def test_a_reference_read_by_no_one_breaks_rule_11(self):
+        self.name_version('0.1.0-beta.2')
+        path = os.path.join(self.run, 'results', 'references.jsonl')
+        with open(path, encoding='utf-8') as f:
+            rows = f.read().split('\n')
+
+        def first(change):
+            row = json.loads(rows[0])
+            change(row)
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write('\n'.join([json.dumps(row, ensure_ascii=False)] + rows[1:]))
+            return checker(self.run)[1]
+
+        out = first(lambda r: r['resolution'].update(basis='reading'))
+        self.assertIn('FAIL results/references.jsonl line 1 meets the rules of 10.5\n    rule 11: basis reading, asserted register, without read_by\n', out)
+        out = first(lambda r: (r['resolution'].update(basis='reading'), r.update(read_by={'kind': 'model'})))
+        self.assertIn('ok   results/references.jsonl line 1 meets the rules of 10.5\n', out)
+
     def test_a_folder_naming_beta_1_is_checked_against_beta_1(self):
         self.edit_first_row(lambda r: r.update(as_of='1800-01-01'))
         code, out = checker(self.run)

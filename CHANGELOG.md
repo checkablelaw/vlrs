@@ -17,6 +17,7 @@ The folder names 0.1.0-beta.2. It is published for comment first, as the governa
 - `lean/`: a Lean 4 package, Lean core only, with a day, a citation, a resolution, the caveats of 7.2 and the fault row of 10.2 as types, and rules 2, 3, 4, 7 and 11 of 10.5 as decidable propositions. Its example rows pass the fault-row schema and vlrs-check. It is a draft for comment and not part of the standard.
 
 **Changed**
+- `checker/run` applies rule 11 of core 10.5 to a reference whose resolution has basis `reading`. It left the resolution's basis out, so such a reference passed without `read_by`. Core 10.5 now also says that a reference's `asserted` and `read_by`, which stand on the reference and not on its resolution, count among its values, as `checker/run` already read them. No published row has such a reference, so no run's output changes. Checkable CLI found the gap while porting the checker.
 - A check runs against the version a folder names, with that version's schemas, so a folder made under 0.1.0-beta.1 passes as it did (core 9). Every published run does.
 - `ended_before_source` says the source kept a reference to a unit already gone, not that it was written after the end. Only W tells which (core 6.5).
 - Core 6.5 no longer says no live case of `printed_after_source` is known. The Italian trial run has 3.

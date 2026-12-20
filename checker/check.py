@@ -82,7 +82,7 @@ def flat(ref):
     r = ref.get('resolution') if isinstance(ref.get('resolution'), dict) else {}
     s = ref.get('source') if isinstance(ref.get('source'), dict) else {}
     out = {k: r[k] for k in ('as_of', 'as_known_on', 'source_in_force_from', 'words_in_source_from', 'source_coverage_from', 'source_regulation_dated',
-                             'target_regulation_dated', 'target_ended_on', 'target_text_in_force_from', 'reads') if k in r}
+                             'target_regulation_dated', 'target_ended_on', 'target_text_in_force_from', 'reads', 'basis') if k in r}
     for k, c in (('result', 'resolution'), ('case', 'resolution_case'), ('case_at_words', 'resolution_case_at_words')):
         if k in r: out[c] = r[k]
     if isinstance(r.get('held'), dict):
