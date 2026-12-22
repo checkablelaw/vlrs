@@ -1,4 +1,4 @@
-<img src="art/header.webp" width="840" alt="VLRS">
+<img src=".github/assets/header.webp" width="840" alt="VLRS">
 
 # VLRS
 
@@ -71,13 +71,13 @@ Report a vulnerability privately, as [the security policy](SECURITY.md) says.
 
 ## Licence
 
-The text, the schemas and the test vectors are under CC BY 4.0. See [the licence](LICENSE.txt). The checker is under [the Apache License 2.0](checker/LICENSE.md), and the publisher's files in `checker/cache/` are CC0 1.0. Each run carries its own licence, in the `LICENSE.md` of its folder under [`runs/`](runs). [The notice](NOTICE) lists what comes from elsewhere. [A separate notice](art/NOTICE.md) covers the names in `art`.
+The text, the schemas and the test vectors are under CC BY 4.0. See [the licence](LICENSE.txt). The checker is under [the Apache License 2.0](checker/LICENSE.md), and the publisher's files in `checker/cache/` are CC0 1.0. Each run carries its own licence, in the `LICENSE.md` of its folder under [`runs/`](runs). [The notice](NOTICE) lists what comes from elsewhere. [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
 
 ## Part of Checkable Law
 
 Checkable CLI checks law against VLRS, and SEAL defines the fingerprints it uses:
 
-<a href="https://github.com/checkablelaw/cli"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-cli-dark.png"><img src="art/wordmark-cli-light.png" height="50" alt="Checkable CLI"></picture></a>
-<a href="https://github.com/checkablelaw/seal"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-seal-dark.png"><img src="art/wordmark-seal-light.png" height="50" alt="SEAL"></picture></a>
+<a href="https://github.com/checkablelaw/cli"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/wordmark-cli-dark.png"><img src=".github/assets/wordmark-cli-light.png" height="50" alt="Checkable CLI"></picture></a>
+<a href="https://github.com/checkablelaw/seal"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/wordmark-seal-dark.png"><img src=".github/assets/wordmark-seal-light.png" height="50" alt="SEAL"></picture></a>
 
 [Read the guides](https://checkablelaw.org/docs) or see [all standards and tools](https://github.com/checkablelaw).
