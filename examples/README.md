@@ -42,9 +42,9 @@ From the root of this repository:
 
 The last line must say `0 failure(s)`. This check is offline. It tests every row against the schemas and the rules of 10.5.
 
-The shared check, from a checkout of checkablelaw/vlrs-check:
+The shared check, with a checkout of checkablelaw/actions beside this one:
 
-    VC_PATH=examples/level-3 VC_FAIL_ON=issues python3 -I -B vlrs_check.py
+    VC_PATH=examples/level-3 VC_FAIL_ON=issues python3 -I -B ../actions/vlrs-check/vlrs_check.py
 
 Every row of its table must count 0 issues, and it exits 0.
 
