@@ -2,7 +2,9 @@
 
 This is a trial run under no annex, not reviewed. VLRS 0.1.0-beta.1 has an annex for the Netherlands only, so this isn't a VLRS run: it claims no conformance level and writes no `formalisation.json`. With 11 rows and no review it makes no precision claim.
 
-welsh-law-lean reports 11 reference faults in the Acts and Measures of the Senedd as at 9 December 2026. Read against legislation.gov.uk's point-in-time versions, **6 point at a unit the register printed at another date, and 5 at a unit no version in force ever printed**. In 5 of the 6 the reference worked when its text took effect and broke later; in 1 it was broken on its first day. Of the 5 dangling rows, 3 cite a unit that never existed, and 2 a section the register prints only in the text as enacted. The results are mechanical: a program computed them from the register's versions. The comparisons with welsh-law-lean's own reasons are reading.
+On 23 December 2026 this report stopped saying that three cited units never existed, which a dangling result doesn't show. No count, result or row changed.
+
+welsh-law-lean reports 11 reference faults in the Acts and Measures of the Senedd as at 9 December 2026. Read against legislation.gov.uk's point-in-time versions, **6 point at a unit the register printed at another date, and 5 at a unit no version in force ever printed**. In 5 of the 6 the reference worked when its text took effect and broke later; in 1 it was broken on its first day. Of the 5 dangling rows, 3 cite a unit not even the text as enacted prints, and 2 a section the register prints only in the text as enacted. The results are mechanical: a program computed them from the register's versions. The comparisons with welsh-law-lean's own reasons are reading.
 
 ## What was checked
 
@@ -33,8 +35,8 @@ Every row's requests are in `results/rows.jsonl`. The program is in `src/`.
 
 | Row | Instrument | Cites | Ours | Theirs |
 |---|---|---|---|---|
-| 01, 02 | Tax Collection and Management (Wales) Act 2016, s. 187A(1)(e) | s. 172(1)(d) and (e) | dangling | never existed |
-| 03 | Visitor Accommodation (Register and Levy) Etc. (Wales) Act 2025, Sch. 1 para. 4(2) | para. 4(b) | dangling | never existed |
+| 01, 02 | Tax Collection and Management (Wales) Act 2016, s. 187A(1)(e) | s. 172(1)(d) and (e) | dangling | 'never existed' |
+| 03 | Visitor Accommodation (Register and Levy) Etc. (Wales) Act 2025, Sch. 1 para. 4(2) | para. 4(b) | dangling | 'never existed' |
 | 04 | Tax Collection and Management (Wales) Act 2016, s. 193 | s. 159(2) | dangling, printed only as enacted | omitted 2018 |
 | 05 | Local Government (Wales) Measure 2009, s. 19(1)(d) | s. 33 | ended 2021-04-01, after S (2010-04-01) | omitted 1.4.2021 |
 | 06 | the same, s. 25(5)(c) | s. 23(7) | ended 2021-04-01, after S (2009-07-17) | omitted 1.4.2021 |
