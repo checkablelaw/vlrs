@@ -425,7 +425,7 @@ def decide(row, calls):
         out['target_first_version'] = tvs[0][0]
     if jS is not None and p(jS):
         top = jD if jD is not None else len(tvs) - 1
-        lo, hi = jS + 1, top
+        lo, hi = min(jS + 1, top), top
         while lo < hi:
             mid = (lo + hi) // 2
             if p(mid):
