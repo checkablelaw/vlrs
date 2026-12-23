@@ -425,6 +425,10 @@ if os.path.isfile(f'{CACHE}/formalisation.json'):
         raise
 
 
+for name in sorted(V):
+    address = f'https://checkablelaw.org/standards/vlrs/schema/{VERSION}/{name}'
+    report(f'schema/{name} is identified by {address}', [] if V[name].schema['$id'] == address else [f'its $id is {V[name].schema["$id"]}'])
+
 vectors = sorted(glob.glob(f'{ROOT}/vectors/*/*.json'))
 DOCUMENTS = {s['fingerprint']: s['url'] for f in vectors for s in json.load(open(f)).get('sources', []) if s['role'] == 'document'}
 skips = 0
