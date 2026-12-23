@@ -12,6 +12,8 @@ For 21 of the 47 a model read a PDF that Fedlex serves for that day. Those readi
 
 The counts were corrected on 23 December 2026. `correction-2026-12-23/` holds the original results, unchanged, and what the correction rests on.
 
+On 23 December 2026 seven sentences of this report changed. They now say what Fedlex's versions show, not whether lean-ch-law is right. No count, result or row changed.
+
 ## What was checked
 
 `SOURCE.md` says what lean-ch-law publishes and which commit this run read. Each row names a citing unit, such as `SR 732.11 Art. 32a Abs. 2`, and a target: a unit, such as `SR 128.31 Art. 15 Abs. 4 Bst. a`, or a whole act, cited in a footnote. 253 rows cite a unit and 51 an act.
@@ -73,15 +75,15 @@ These counts are corrected for seven faults in the program: 11 rows change their
 
 - SR 172.31 and SR 172.311, the Kommissionenverordnung and the per-diem ordinance, in 20 rows. Fedlex states both no longer in force from 1 January 2010. lean-ch-law's notes say 'repealed since 2009', and for row 182 'with effect 1 Jan 2009'. With his date, 9 of the 20 rows change case: 7 from 'ended after' to 'on' or 'before', 2 from 'on' to 'before'.
 - ZentG Art. 2, in rows 033, 092 and 111. His notes say its letters moved to Art. 2a on 1 October 2021. Fedlex's versions of 1 October 2021 and 1 January 2022 still print Art. 2 with its letters; from 1 June 2022, Art. 2 is the old Art. 1 ('Ursprünglich: Art. 1'). No row changes case.
-- JSV Art. 4bis, in row 275. His note says it was repealed with effect from 1 February 2025, by the same revision that gave the citing Art. 10a its words. Fedlex prints it as repealed from 1 December 2023: a note says the ordinance of 1 November 2023 repealed it from 1 December 2023 to 31 January 2025, and a later note dates the lasting repeal 1 February 2025. Both are true. By his date the reference broke on its first day; by Fedlex's versions it was broken before.
+- JSV Art. 4bis, in row 275. His note says it was repealed with effect from 1 February 2025, by the same revision that gave the citing Art. 10a its words. Fedlex prints it as repealed from 1 December 2023: a note says the ordinance of 1 November 2023 repealed it from 1 December 2023 to 31 January 2025, and a later note dates the lasting repeal 1 February 2025. Fedlex's notes give both days. By his date the reference broke on its first day; by Fedlex's versions it was broken before.
 
-**Row 148 differs too.** His note dates the loss of Art. 6 para. 2 let. a of SR 512.271 to 1 June 2026 (AS 2026 174). The ordinance of 2003 that the words name ended on 1 July 2022, and the one that replaced it has had no letters in para. 2 since that day. AS 2026 174 changed only para. 4 of its Art. 6. He's right that the reference is a fault.
+**Row 148 differs too.** His note dates the loss of Art. 6 para. 2 let. a of SR 512.271 to 1 June 2026 (AS 2026 174). The ordinance of 2003 that the words name ended on 1 July 2022, and the one that replaced it has had no letters in para. 2 since that day. AS 2026 174 changed only para. 4 of its Art. 6. So from 1 July 2022, earlier than the day his note gives, no version Fedlex prints has the unit the words name.
 
 **lean-ch-law has since taken Fedlex's dates for all three clusters.** Its pull request 53 changed the notes of the 24 rows they concern. Its pull request 68 gives each finding a stable id, which `their_id` holds here. A program matched 302 of the 304 rows to exactly one id at its commit dd69f8a. Pull request 67 removed the finding of row 045 and reported that of row 057 as a different finding, on a repealed range of articles, so those two have none.
 
 **'Confirmed' and 'not an error' look the same by date.** 135 of his 211 confirmed rows ended after the citing text took its words, and so did 18 of his 33 'not an error' rows. His verdict turns on intent, such as a spent transitional rule that keeps old law on purpose; the run dates a reference and makes no judgement on whether it was meant. 5 of the 6 dangling 'not an error' rows cite provisions of the Anti-Money Laundering Act adopted in AS 2026 322 and not yet in force, which no version read prints.
 
-**The program can't test his false positives.** It reads the target lean-ch-law's row names, so it can't show that a citation was parsed wrongly. Of his 12 false positives, 3 dangle, 4 ended before or on S, 1 is printed on D, and 4 can't be dated. A model read the words of six of them, rows 133, 168, 169, 172, 209 and 269, and found him right in each: see 'Limits'.
+**The program can't test his false positives.** It reads the target lean-ch-law's row names, so it can't show that a citation was parsed wrongly. Of his 12 false positives, 3 dangle, 4 ended before or on S, 1 is printed on D, and 4 can't be dated. A model read the words of six of them, rows 133, 168, 169, 172, 209 and 269. In each, the words don't cite the target the row names, which matches his `false_positive`: see 'Limits'.
 
 **His 25 substantive reference rows.** 18 ended after the citing text took its words. 4 dangle: all cite Art. 91a StGB, which, by his note, a bill rejected on 14 June 2024 would have created (rows 080 to 083). Rows 018 and 084 ended on the citing text's own date. Row 191 can't be dated from the XML; by the PDFs it ended after the citing text took its words, on 1 July 2020.
 
@@ -98,7 +100,7 @@ It holds, with two changes from the Dutch method, both because Fedlex's German X
 ## Limits
 
 - The rows are the faults lean-ch-law reported, so they say nothing about how often Swiss references break.
-- **Five rows name a target their words don't cite: 168, 169, 172, 209 and 269.** The run keeps the target lean-ch-law's row names, so no count corrects for them. The target their words cite is printed on D in all five, so none of them is a broken reference (reading).
+- **Five rows name a target their words don't cite: 168, 169, 172, 209 and 269.** The run keeps the target lean-ch-law's row names, so no count corrects for them. The target their words cite is printed on D in all five (reading).
 
   | Row | The row names | The words cite | Counted as | With PDFs |
   |---|---|---|---|---|
@@ -108,8 +110,8 @@ It holds, with two changes from the Dutch method, both because Fedlex's German X
   | 209 | SR 747.224.022 Art. 24 | SR 0.747.224.022 Art. 24 para. 2 | undetermined | undetermined |
   | 269 | SR 916.020.1 Art. 8 | SR 916.307 Art. 8 | dangling | dangling |
 
-- **Row 172 is dangling only in the count with PDFs, and on the wrong target.** The PDF shows that Art. 8 of the ordinance has no para. 4. The words mean the act, whose Art. 8 para. 4 stands. So 1 of the 7 rows the PDFs add to dangling is no fault.
-- Row 269 stays dangling in both counts, on the target the row names. lean-ch-law's `false_positive` is right, but its note gives SR 817.022.16, another ordinance. The citing act's preamble gives SR 916.307.
+- **Row 172 is dangling only in the count with PDFs, and on a target its words don't cite.** The PDF shows that Art. 8 of the ordinance has no para. 4. The words mean the act, whose Art. 8 para. 4 stands. So 1 of the 7 rows the PDFs add to dangling is this one.
+- Row 269 stays dangling in both counts, on the target the row names. That matches lean-ch-law's `false_positive`, but its note gives SR 817.022.16, another ordinance. The citing act's preamble gives SR 916.307.
 - The words row 133 quotes are a heading, 'Art. 2 Dauer und Beginn', and cite nothing. Rows 133 and 269 say so in `words_check`, a column of this run. The core doesn't define it for a fault row; it defines the check for a reference (6.2).
 - **The words' day, W (core 6.3), is unknown for rows 031, 054, 070, 114, 115, 128 and 194.** Their S is late only because a space or a full stop changed. Six count as ended before the source and row 194 as ended on its date; on W any of them may have ended after it.
 - Rows 008 and 163 have a late S for the same kind of reason, and their W is known: 2014-01-20 and 1997-01-01. They count as ended before the source, and on W they ended after it (`words_in_source_from`, `case_at_words`).
