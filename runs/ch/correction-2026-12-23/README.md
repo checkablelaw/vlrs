@@ -10,13 +10,12 @@ No person has reviewed the correction. D stays 2026-12-11. Fedlex was read again
 
 `published/` holds the three files of `results/` as they were before the correction, byte for byte. On today's answers the original program gives the result, case, S and end they state in all 304 rows. That test used the files Fedlex serves now, because the cache of 11 December wasn't at hand.
 
-Three things differ without changing an outcome:
+Two things differ without changing an outcome:
 
 - Fedlex has replaced the file behind 27 fingerprints. Those rows keep the original `source_fingerprint`, and `refetched_fingerprint` and `refetched_on` give today's.
 - 6 of the pilot's fingerprints differ for the same reason. `../pilot/` keeps the original ones, and `pilot-refetched.csv` gives both. All 60 pilot rows keep their outcome.
-- The program now takes row 028's act from the SR number, because Fedlex's newer file writes the footnote's link in another form. It's the same act, so the row keeps the original `target_act_from`.
 
-`changes.csv` lists each outcome field that changed, all in rows 133 and 148. Their K is 2026-12-23.
+`changes.csv` lists each original field that changed. Every change of outcome is in rows 133 and 148, whose K is 2026-12-23. In 26 other rows only `target_act_from` changes.
 
 ## The program missed two numbers and crashed on an ended act
 
@@ -28,7 +27,11 @@ With row 148's letter read, the program stopped with an `IndexError`, because S 
 
 `../src/run.py` now handles all three, and `../src/test_run.py` fails without each repair. A letter counts only as a whole paragraph, because Fedlex also leaves number fields empty for dashes and table cells: 4 660 times in the 885 XML files read.
 
-## No other row has the fault
+## The program missed one of two forms of a footnote's link
+
+In some files Fedlex puts the linked act in `href`. In others, 198 of the 863 XML files the run and the pilot read, it puts the act in `fedlex:rs-uri` and a taxonomy entry in `href`. The program knew only the first form, so for the second it took the act from the SR number. In 26 rows `target_act_from` goes from `sr_number` to `footnote_link`. The link names the same act in each, so no result, case, S or end changes. The same holds for 6 rows of the pilot, which keeps its original files.
+
+## No other row prints its number outside the field
 
 The program said 'not printed' in 612 readings of a cited unit. A search of those articles for the number outside its field found only rows 133 and 148. Rows 005, 021, 135 and 177 stay dangling:
 

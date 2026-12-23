@@ -87,6 +87,16 @@ class NoOtherChange(unittest.TestCase):
             self.assertEqual(FIXTURES[key], R.repair(FIXTURES[key]), key)
 
 
+def decide(row, texts, acts, versions):
+    kept = R.F.get, R.acts, R.versions, R._xml
+    R.F.get, R._xml = (lambda url: {'text': texts[url], 'sha256': ''}), {}
+    R.acts, R.versions = (lambda sr: ('', acts[sr])), (lambda act: ('', versions[act]))
+    try:
+        return R.decide(row, [])
+    finally:
+        R.F.get, R.acts, R.versions, R._xml = kept
+
+
 class EndOfAnAct(unittest.TestCase):
     """Row 148's shape: S falls in the last version of an act that ended before D."""
     ROW = {'sr': '510.211.3', 'art_eid': 'art_5', 'site': 'SR 510.211.3 Art. 5 Abs. 3/d',
@@ -101,13 +111,7 @@ class EndOfAnAct(unittest.TestCase):
         texts = {'source': self.SOURCE, 'target': target}
         acts = {'510.211.3': [('citing', '2020-08-01', '')], '512.271': [('cited', '2004-01-01', '2022-07-01')]}
         versions = {'citing': [('2020-08-01', '', 'source')], 'cited': [('2011-05-01', '2022-06-30', 'target')]}
-        kept = R.F.get, R.acts, R.versions, R._xml
-        R.F.get, R._xml = (lambda url: {'text': texts[url], 'sha256': ''}), {}
-        R.acts, R.versions = (lambda sr: ('', acts[sr])), (lambda act: ('', versions[act]))
-        try:
-            return R.decide(self.ROW, [])
-        finally:
-            R.F.get, R.acts, R.versions, R._xml = kept
+        return decide(self.ROW, texts, acts, versions)
 
     def test_a_unit_printed_to_the_last_ends_with_its_act(self):
         res = self.decide(self.TARGET)
@@ -117,6 +121,31 @@ class EndOfAnAct(unittest.TestCase):
     def test_a_letter_the_act_never_had_still_dangles(self):
         res = self.decide(self.TARGET.replace('<num>a.', '<num>b.'))
         self.assertEqual(('dangling', 'not_printed'), (res['result'], res['case']))
+
+
+class FootnoteLink(unittest.TestCase):
+    """Fedlex writes a footnote's link in two forms. Two acts are in force on S, so only the link names the second."""
+    ELI = 'https://fedlex.data.admin.ch/eli/cc/'
+    ROW = {'sr': '172.1', 'art_eid': 'art_1', 'site': 'SR 172.1 Art. 1', 'detail': 'Inline footnote cites SR 974.1, which is officially repealed in Fedlex.'}
+    RS_URI = '<ref fedlex:rs-uri="{}" fedlex:rs="974.1" href="https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11706">SR <b>{}</b></ref>'
+    HREF = '<ref href="{}">SR <b>{}</b></ref>'
+
+    def act(self, form, linked, sr='974.1'):
+        source = ('<article eId="art_1"><num>Art. 1</num><paragraph eId="art_1/para_1"><content><p>Das Bundesgesetz gilt.<authorialNote><p>'
+                  + form.format(self.ELI + linked, sr) + '</p></authorialNote></p></content></paragraph></article>')
+        res = decide(self.ROW, {'source': source}, {'172.1': [('citing', '2022-07-01', '')], '974.1': [
+            (self.ELI + '1977/first', '1977-01-01', '2026-01-01'), (self.ELI + '2017/linked', '2017-05-01', '2025-01-01'),
+            (self.ELI + '2024/later', '2024-01-01', '')]}, {'citing': [('2022-07-01', '', 'source')]})
+        return res['target_act'].removeprefix(self.ELI), res['target_act_from']
+
+    def test_both_forms_name_the_linked_act(self):
+        for form in (self.RS_URI, self.HREF, self.HREF.replace('<ref ', '<ref class="x" ')):
+            self.assertEqual(('2017/linked', 'footnote_link'), self.act(form, '2017/linked'), form)
+
+    def test_a_link_to_an_act_after_s_or_under_another_number_is_not_followed(self):
+        for form in (self.RS_URI, self.HREF):
+            self.assertEqual(('1977/first', 'sr_number'), self.act(form, '2024/later'), form)
+            self.assertEqual(('1977/first', 'sr_number'), self.act(form, '2017/linked', sr='974.10'), form)
 
 
 if __name__ == '__main__':

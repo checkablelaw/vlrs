@@ -371,8 +371,10 @@ def decide(row, calls):
     if not tacts:
         return {**out, 'result': 'dangling', 'case': 'no_act_under_sr', 'explanation': f'Fedlex files no act under SR {tgt["sr"]}.'}
     if tgt['level'] == 'act':
-        linked = re.findall(r'<ref href="([^"]+)"[^>]*>\s*SR\s*<b>%s</b>' % re.escape(tgt['sr']), words)
-        linked = [a for a in linked if any(x == a and en and en <= S for x, en, _ in tacts)]
+        # Where a link has fedlex:rs-uri, that names the act and href a taxonomy entry.
+        refs = re.findall(r'(<ref\b[^>]*>)\s*SR\s*<b>%s</b>' % re.escape(tgt['sr']), words)
+        links = [re.search(r'\sfedlex:rs-uri="([^"]+)"', r) or re.search(r'\shref="([^"]+)"', r) for r in refs]
+        linked = [a for a in (m.group(1) for m in links if m) if any(x == a and en and en <= S for x, en, _ in tacts)]
         t_act = linked[0] if linked else next((a for a, en, e in tacts if en and en <= S and (not e or e > S)), tacts[-1][0])
         out['target_act_from'] = 'footnote_link' if linked else 'sr_number'
         ends = [e for a, _, e in tacts if a == t_act and e]

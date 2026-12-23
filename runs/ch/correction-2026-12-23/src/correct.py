@@ -2,7 +2,7 @@
 
     RECHECK_WORK=$PWD/work python3 -I -B runs/ch/correction-2026-12-23/src/correct.py
 
-A row keeps its original values unless its outcome changes. Where Fedlex has replaced the file behind
+A row keeps its original values unless its outcome or its target_act_from changes. Where Fedlex has replaced the file behind
 source_fingerprint, the original fingerprint stays and refetched_fingerprint gives today's.
 evidence.json holds a model's readings; they fill columns of their own and never the result.
 ../../pilot/ is read, never written: pilot-refetched.csv gives the fingerprints that differ there today.
@@ -83,6 +83,9 @@ def main():
                 new.pop(k, None)
             new.update({k: v for k, v in now.items() if k != 'source_fingerprint'}, K=READ_ON, calls=sorted(set(calls)))
             new['caveats'] = '; '.join(['windows_as_stated_now', 'not_authentic', 'publisher_hash_absent'] + ([now['caveat']] if now.get('caveat') else []))
+        if row.get('target_act_from') != now.get('target_act_from'):
+            changes.append({'id': row['id'], 'field': 'target_act_from', 'published': row['target_act_from'], 'corrected': now['target_act_from']})
+            new['target_act_from'] = now['target_act_from']
         if row.get('source_fingerprint') != now.get('source_fingerprint'):
             new.update(refetched_fingerprint=now['source_fingerprint'], refetched_on=READ_ON)
         if row['id'] in readings:

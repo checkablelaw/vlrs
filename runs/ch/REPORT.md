@@ -89,7 +89,7 @@ These counts are corrected for seven faults in the program: 11 rows change their
 
 ## The pilot
 
-Before this run, a pilot read 60 of the same rows, drawn with `random.Random(20261211)`, at lean-ch-law's earlier commit and with D on 8 December 2026. Its files are in `pilot/`. All 60 have the same case, S and end in this run. On 23 December 2026 the corrected program gave all 60 the same outcome again. Fedlex has since replaced the file behind 6 of their fingerprints; the pilot keeps the original ones, and `correction-2026-12-23/pilot-refetched.csv` gives the new.
+Before this run, a pilot read 60 of the same rows, drawn with `random.Random(20261211)`, at lean-ch-law's earlier commit and with D on 8 December 2026. Its files are in `pilot/`. All 60 have the same case, S and end in this run. On 23 December 2026 the corrected program gave all 60 the same outcome again. Fedlex has since replaced the file behind 6 of their fingerprints; the pilot keeps the original ones, and `correction-2026-12-23/pilot-refetched.csv` gives the new. In 6 pilot rows `target_act_from` says `sr_number` where the program now follows the footnote's link to the same act.
 
 ## Does the method hold
 
