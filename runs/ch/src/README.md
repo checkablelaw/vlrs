@@ -1,6 +1,6 @@
 # The program that made the run
 
-This program made every result in this folder. It's here so anyone can check the run against Fedlex itself. It's under the Apache License 2.0, in `LICENSE`.
+This program computed every result in this folder. `../correction-2026-12-23/src/correct.py` runs it again and writes `results/`, with the original fingerprints and a model's readings in columns of their own. It's here so anyone can check the run against Fedlex itself. It's under the Apache License 2.0, in `LICENSE`.
 
 ## What it needs
 
@@ -12,11 +12,20 @@ This program made every result in this folder. It's here so anyone can check the
 ## Check the run
 
 ```
+python3 -I -B runs/ch/src/test_run.py
+RECHECK_WORK=$PWD/work python3 -I -B runs/ch/correction-2026-12-23/src/correct.py
+```
+
+The tests make no request. `correct.py` needs none of the sources above. It writes `results/` from the original rows, and `git diff` shows what changed.
+
+To run the program from lean-ch-law's list instead:
+
+```
 RECHECK_WORK=$PWD/work python3 -I -B runs/ch/src/run.py
 RECHECK_WORK=$PWD/work python3 -I -B runs/ch/src/run.py --pilot
 ```
 
-`RECHECK_WORK` names the work folder; without it, the program uses `work/` three folders above `src/`. It keeps every answer of Fedlex under `cache/ch/register/` there, with the SHA-256 of its bytes, and fetches only what the cache lacks. The first command writes `input.csv` and `results/` beside `src/`; the second writes `pilot/`. Both write over the published files, so `git diff` shows what changed. `FEDLEX_OFFLINE=1` forbids every request; an answer missing from the cache then reads as empty, and the row's result can change. Use it only with a full cache.
+`RECHECK_WORK` names the work folder; without it, the program uses `work/` three folders above `src/`. It keeps every answer of Fedlex under `cache/ch/register/` there, with the SHA-256 of its bytes, and fetches only what the cache lacks. The first command writes `input.csv` and `results/` beside `src/`; the second writes `pilot/`. Both write over the published files, so `git diff` shows what changed. On Fedlex's answers of 23 December 2026 every outcome is the same, and these differ: `results/` lacks the columns the correction added, 27 fingerprints there and 6 in `pilot/` are of newer files, and so are some addresses in `calls`. Row 028's `target_act_from` reads `sr_number`, because Fedlex's newer file writes the footnote's link in another form; its act and its end are the same. Run `correct.py` afterwards to write `results/` again, and restore `pilot/` first, because `correct.py` reads it. `FEDLEX_OFFLINE=1` forbids every request; the program stops on an answer the cache lacks.
 
 `fedlex.py` is the paced, cached client for Fedlex's SPARQL endpoint and its file store; `run.py` holds the rule.
 

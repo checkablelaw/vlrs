@@ -245,6 +245,33 @@
    }
   },
   {
+   "row": "ch-lcl-031",
+   "question": "dating",
+   "finding": "S is 2026-11-01 only because a space came before the semicolon. The version of 2025-05-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-de-xml-1.xml",
+     "sha256": "sha256:35b1e85e1d965d0ded51db0befd2e5585010c3d31347d5f0f443934d600d7f9e",
+     "applies": [
+      "2025-05-01",
+      "2026-10-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20261101-de-xml-1.xml",
+     "sha256": "sha256:e71b3080c357c068ddabaa06aba267e31a514f9fed94cc60677b6557376ed67a",
+     "applies": [
+      "2026-11-01",
+      ""
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
+  },
+  {
    "row": "ch-lcl-038",
    "question": "missing_xml",
    "strength": "a PDF applies on S",
@@ -290,6 +317,33 @@
    }
   },
   {
+   "row": "ch-lcl-054",
+   "question": "dating",
+   "finding": "S is 2024-01-01 only because a space came before the semicolon. The version of 2023-01-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-3-20230101-de-xml-2.xml",
+     "sha256": "sha256:3ec048fc09bce6d241dc82505370af33e89dbaee830dbedae7d0e25c0d41515a",
+     "applies": [
+      "2023-01-01",
+      "2023-12-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-3-20240101-de-xml-9.xml",
+     "sha256": "sha256:ff3dc0a303871ca4fe3d12101ce969ddf9564ea2b6913aaa998f0695eb100235",
+     "applies": [
+      "2024-01-01",
+      ""
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
+  },
+  {
    "row": "ch-lcl-058",
    "question": "missing_xml",
    "strength": "a PDF applies on S",
@@ -313,6 +367,33 @@
     "pdf_case": "not_printed",
     "pdf_ended_on": ""
    }
+  },
+  {
+   "row": "ch-lcl-070",
+   "question": "dating",
+   "finding": "S is 2022-01-01 only because a space went. The version of 2019-01-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20190101-de-xml-4.xml",
+     "sha256": "sha256:294b7ac6d70ef18093ea55a23fb4b0d7342fc5b94c7c58add9e03d1e0b8656e8",
+     "applies": [
+      "2019-01-01",
+      "2021-12-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20220101-de-xml-6.xml",
+     "sha256": "sha256:1782b80f7777fd5b8a3cc2da1327e38a48412fd8862b59e7bf460f8babac5918",
+     "applies": [
+      "2022-01-01",
+      "2025-06-30"
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
   },
   {
    "row": "ch-lcl-094",
@@ -510,6 +591,60 @@
    }
   },
   {
+   "row": "ch-lcl-114",
+   "question": "dating",
+   "finding": "S is 2023-09-01 only because a space came before the semicolon. The version of 2023-08-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230801-de-xml-3.xml",
+     "sha256": "sha256:d6dc0f5e20e571e26484ae25fee79c214014599967ca68e024bf7be9eb70d34c",
+     "applies": [
+      "2023-08-01",
+      "2023-08-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230901-de-xml-20.xml",
+     "sha256": "sha256:d4397981804282ea0c7b5ef1a3c8ec17225d2d436143cae63b3364a65f86cf12",
+     "applies": [
+      "2023-09-01",
+      "2026-12-31"
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-115",
+   "question": "dating",
+   "finding": "S is 2023-09-01 only because a space came before the semicolon. The version of 2023-08-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230801-de-xml-3.xml",
+     "sha256": "sha256:d6dc0f5e20e571e26484ae25fee79c214014599967ca68e024bf7be9eb70d34c",
+     "applies": [
+      "2023-08-01",
+      "2023-08-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230901-de-xml-20.xml",
+     "sha256": "sha256:d4397981804282ea0c7b5ef1a3c8ec17225d2d436143cae63b3364a65f86cf12",
+     "applies": [
+      "2023-09-01",
+      "2026-12-31"
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
+  },
+  {
    "row": "ch-lcl-122",
    "question": "dating",
    "finding": "The Kommissionenverordnung of 3 June 1996 ended in two steps. Arts. 1 to 16 and 18 to 23 were repealed from 2009-01-01, which is S; Art. 17, on per diems, and Art. 24 stood until 2009-12-31. Fedlex ends the act on 2010-01-01, so the act-level case stays ended_after_source. lean-ch-law's \"repealed since 2009\" is right for the articles repealed first and wrong for the act. Rows 123, 124, 126, 127 and 129 also cite this act with S in 2009.",
@@ -533,6 +668,33 @@
       "2012-12-31"
      ],
      "shows": "the citing act, first version"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-128",
+   "question": "dating",
+   "finding": "S is 2026-01-01 only because a full stop and a space went. The version of 2024-04-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-65-20240401-de-xml-4.xml",
+     "sha256": "sha256:ef3f459078943f973f2f12f514c645873439b96bb63222b5aeb2a7f739fc4072",
+     "applies": [
+      "2024-04-01",
+      "2025-12-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-65-20260101-de-xml.xml",
+     "sha256": "sha256:0d85c1872b81c7f02c3651f5137cb8f35c6bdb407d14111fd837c416a7778684",
+     "applies": [
+      "2026-01-01",
+      ""
+     ],
+     "shows": "the citing unit after it"
     }
    ]
   },
@@ -708,10 +870,64 @@
    }
   },
   {
+   "row": "ch-lcl-168",
+   "question": "target_choice",
+   "finding": "The annex table in Art. 1 cites \"Artikel 24c StHG\", with no space before \"StHG\" in the XML. The row names Art. 24 of the citing ordinance. Art. 24c of the StHG, SR 642.14, is printed on S and D. lean-ch-law's false_positive is right.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/700/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-700-20200101-de-xml-5.xml",
+     "sha256": "sha256:50e949caef8711a911e7d34a7dadde460f3b0dadf50f2bca2fba6c5fd3e9d76a",
+     "applies": [
+      "2020-01-01",
+      ""
+     ],
+     "shows": "the annex table with the citation"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20250101-de-xml-12.xml",
+     "sha256": "sha256:52b054e2bfd1aba92629091f430addc25dc71271a1062d78e4feaee6f4ab1106",
+     "applies": [
+      "2025-01-01",
+      "2027-12-31"
+     ],
+     "shows": "Art. 24c printed"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-169",
+   "question": "target_choice",
+   "finding": "Art. 36 para. 2 cites Art. 274 and Art. 80 \"des Schuldbetreibungs- und Konkursgesetzes\". The row names Art. 274 of the citing act. Art. 274 of the SchKG, SR 281.1, is printed on S and D. lean-ch-law's false_positive is right.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20240101-de-xml-6.xml",
+     "sha256": "sha256:198d3c8cbcabadfa966487f46ea9f3fd1c8daee50640b1149bbb287197c59e8d",
+     "applies": [
+      "2024-01-01",
+      ""
+     ],
+     "shows": "Art. 36 para. 2 with the citation"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-de-xml-3.xml",
+     "sha256": "sha256:cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2",
+     "applies": [
+      "2026-01-01",
+      "2028-12-31"
+     ],
+     "shows": "Art. 274 printed"
+    }
+   ]
+  },
+  {
    "row": "ch-lcl-172",
    "question": "missing_xml",
    "strength": "a PDF applies on S",
-   "finding": "The words mean Art. 8 para. 4 of the act, SR 702; see the target question.",
+   "finding": "On S, Art. 8 of the ordinance, SR 702.1, has no para. 4, so against the target the row names it dangles. The words mean Art. 8 para. 4 of the act, SR 702: Art. 8 of the ordinance has two paragraphs, and what Art. 5 para. 3 asks of the report are the conditions of the act's Art. 8 para. 4. That paragraph is printed on S and D, so the dangling outcome of the PDF rests on a wrong target. lean-ch-law's false_positive is right.",
    "documents": [
     {
      "format": "pdf-a",
@@ -722,6 +938,26 @@
       "2017-06-30"
      ],
      "shows": "Art. 8, two paragraphs"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-887-20180101-de-xml-8.xml",
+     "sha256": "sha256:3b3396441c888200c2b51db38674c5822cd70f59cd764ffd83a61ea4b9404741",
+     "applies": [
+      "2018-01-01",
+      ""
+     ],
+     "shows": "Art. 5 para. 3 with the citation"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/886/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2015-886-20241001-de-xml-7.xml",
+     "sha256": "sha256:b871262b15fbd2ea37e60a331824c8204dd8374077e1f998dff4d9c68d7ba84a",
+     "applies": [
+      "2024-10-01",
+      ""
+     ],
+     "shows": "Art. 8 para. 4 printed"
     }
    ],
    "columns": {
@@ -803,6 +1039,33 @@
    }
   },
   {
+   "row": "ch-lcl-194",
+   "question": "dating",
+   "finding": "S is 2025-01-01 only because a space went. The version of 2021-01-01 holds the same words. W, the first day the citing unit holds them, was not traced, so it and the case on W are unknown.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20210101-de-xml-2.xml",
+     "sha256": "sha256:cc39b87894d77e51aca4b6fe1d681f13361acfdbed3690b1822a6d580e1147f7",
+     "applies": [
+      "2021-01-01",
+      "2024-12-31"
+     ],
+     "shows": "the citing unit before the change"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-de-xml-1.xml",
+     "sha256": "sha256:a0327274903a86c3b877daba6b135f5fdb9abf74dca384ded0a94347ad8db991",
+     "applies": [
+      "2025-01-01",
+      "2025-10-31"
+     ],
+     "shows": "the citing unit after it"
+    }
+   ]
+  },
+  {
    "row": "ch-lcl-207",
    "question": "missing_xml",
    "strength": "a PDF applies on S",
@@ -826,6 +1089,33 @@
     "pdf_case": "not_printed",
     "pdf_ended_on": ""
    }
+  },
+  {
+   "row": "ch-lcl-209",
+   "question": "target_choice",
+   "finding": "Art. 2 para. 2 cites \"Art. 24 Abs. 2\" of the Abkommen its first sentence names, SR 0.747.224.022. The row names Art. 24 of the citing decree. Art. 24 para. 2 of the Abkommen is printed on S and D. lean-ch-law's false_positive is right.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/972_1005_997/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1959-972_1005_997-20130101-de-xml-5.xml",
+     "sha256": "sha256:7a0e53a751ce1167d22472b4a752fb0fd1b46c3e1a515da657824c6b5b766a8b",
+     "applies": [
+      "2013-01-01",
+      ""
+     ],
+     "shows": "Art. 2 para. 2 with the citation"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/961_994_986/19720901/de/xml/fedlex-data-admin-ch-eli-cc-1959-961_994_986-19720901-de-xml-2.xml",
+     "sha256": "sha256:d90b539ea20ba03376a32c0b9ab20d28cd8b6ab9ea1dbca4190b66691980b120",
+     "applies": [
+      "1972-09-01",
+      ""
+     ],
+     "shows": "Art. 24 para. 2 printed"
+    }
+   ]
   },
   {
    "row": "ch-lcl-215",

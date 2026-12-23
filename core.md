@@ -215,7 +215,7 @@ The **window the reference held** is the part of the source text's in-force wind
 
 Whether a stated `target_text_in_force_from` should count towards P is open for reviewers.
 
-Whether a reference is dangling or undetermined, where no held rendition prints the target or marks it as ended and S is before C, is open for comment. Item 3 makes it dangling, with `source_before_coverage`: on every day held, the target was neither printed nor marked. Against that, the target may have been printed on S and ended before C. Then whether the target was printed on S is unknown, which is the reason item 2 gives for `source_before_coverage`. Until this is settled, the Swiss trial run leaves 43 such rows undetermined and lean-swiss-law 73. `open/` holds a draft vector for each reading. Neither is a rule yet, and no checker reads them.
+Whether a reference is dangling or undetermined, where no held rendition prints the target or marks it as ended and S is before C, is open for comment. Item 3 makes it dangling, with `source_before_coverage`: on every day held, the target was neither printed nor marked. Against that, the target may have been printed on S and ended before C. Then whether the target was printed on S is unknown, which is the reason item 2 gives for `source_before_coverage`. Until this is settled, the Swiss trial run leaves 42 such rows undetermined and lean-swiss-law 73. `open/` holds a draft vector for each reading. Neither is a rule yet, and no checker reads them.
 
 ### 6.6 The act that ended a target
 
