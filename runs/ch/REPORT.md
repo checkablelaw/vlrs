@@ -10,7 +10,7 @@ lean-ch-law reports 304 reference faults in Swiss federal law, on a Fedlex snaps
 
 For 21 of the 47 a model read a PDF that Fedlex serves for that day. Those readings are counted apart, under 'With PDFs' below, and change no result.
 
-The counts were corrected on 23 December 2026. `correction-2026-12-23/` holds the original results, unchanged, and what the correction rests on.
+The counts were corrected on 23 December 2026. [`correction-2026-12-23/`](https://github.com/checkablelaw/vlrs/tree/b85684067c87938af439d017baf997c3617fc45a/runs/ch/correction-2026-12-23) holds the original results, unchanged, in `published/`, and what the correction rests on.
 
 ## What was checked
 
