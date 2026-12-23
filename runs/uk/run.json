@@ -1,0 +1,46 @@
+{
+ "id": "uk-2026-12-09",
+ "folder": "runs/uk",
+ "as_of": "2026-12-09",
+ "as_known_on": [
+  "2026-12-11"
+ ],
+ "dates_stated_in": "results/rows.jsonl",
+ "standard": null,
+ "upstream": [
+  {
+   "repository": "https://github.com/PrinceOfWales-1/welsh-law-lean",
+   "commit": "37dbf1cb9eef07849a4e692e1f21f7f45490f320",
+   "stated_in": "SOURCE.md"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": null,
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "74 answers from legislation.gov.uk, read for src/run.py",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": []
+ },
+ "files": {
+  "ANNEX-QUESTIONS.md": "sha256:661468a0fc6fe125074ce9a508424896d8cd87454b30cce34814d8f9de9431eb",
+  "LICENSE.md": "sha256:20447c1959ca3d5023f66e86cc540bba0249ee9b9971b86cca38bee122eac33f",
+  "REPORT.md": "sha256:9e50cd1a184265c342c5cc37beea6a60534611512f3af4c15bb0b57de0a69c0f",
+  "SOURCE.md": "sha256:efb5780845385fdc8f19c78ce5e05fc775433a6dad4145983881852d9b57406f",
+  "input.csv": "sha256:67d5e6fe89b48f9016234fa847f1565765dc658ba0f5effc34619074a73441ed",
+  "pilot.csv": "sha256:b2aef4c2c2da70065e9c74f79579190b07121cb66bef9c4c7a5a23b79f247c0c",
+  "results/rows.jsonl": "sha256:762b6284c55c39b7f277112245f858c4d263af33137d0173b66571689d485560",
+  "results/summary.json": "sha256:1a51621f37b0f9b61b211376febb5cb018035915b1b561d350ba11d30fb34db0",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:cb39d856de23aa6d5d957516388749530d96ce47c2d8df0880afb21f51a97b2d",
+  "src/legislation.py": "sha256:61a896c4644763652e7a5dcbacdd6d317e48e78e51751037707cb88f55b0679e",
+  "src/run.py": "sha256:577fca859955d62da1a51ddf0d9e5707da4572ee36278945d1754d5c974e22b7"
+ }
+}

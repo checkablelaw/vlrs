@@ -6,6 +6,10 @@ A green check says that the vectors, the schemas, the checked folders, the tests
 
 `checker/run` refuses `runs/ch`, `runs/eu`, `runs/it` and `runs/uk` with exit 2, because they hold no `formalisation.json`. The check confirms the refusal and counts none of their rows as checked. `runs/nl` and `runs/ca` name 0.1.0-beta.1, so the checker reads them by schema only. It tests `runs/ca-on`, which names 0.1.0-beta.2, against the rules of 10.5 too.
 
+## What a run's manifest shows
+
+Each run's `run.json` lists every file of its folder by its sha256, and the check fails when a file changes, appears or goes missing. It shows that the bytes are the ones published, not that they're right. An input the repository doesn't hold is listed under `replay.full.missing` with its sha256 null, because nothing here can compute it. Only `runs/it` has a summary replay, and it repeats the step from its rows to its summaries, not the reading of Normattiva.
+
 ## Programs that can't run here
 
 Each needs answers or sources that this repository doesn't hold. Fetching the answers again would test today's register instead of the published run.

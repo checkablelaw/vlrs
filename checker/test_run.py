@@ -1,6 +1,6 @@
 """Tests for `checker/run <run-folder>`. Run them with `checker/test`.
 
-Each test copies runs/nl, changes one thing and runs the checker on the copy, with every request blocked.
+Each test copies checker/fixtures/nl-2026-12-09, changes one thing and runs the checker on the copy, with every request blocked.
 When CHECK names Checkable CLI's `check` binary, or `check` is on the PATH, the last test compares both outputs.
 """
 import json
@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RUN = os.path.join(HERE, '..', 'runs', 'nl')
+RUN = os.path.join(HERE, 'fixtures', 'nl-2026-12-09')
 OFFLINE = {**os.environ, 'http_proxy': 'http://127.0.0.1:9', 'https_proxy': 'http://127.0.0.1:9', 'no_proxy': ''}
 
 

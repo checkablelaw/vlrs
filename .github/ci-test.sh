@@ -67,6 +67,11 @@ try 1 'FAIL checker/run runs/nl: exit 2' runs 'rm runs/nl/formalisation.json'
 try 1 'FAIL NOT CHECKED runs/uk' runs 'cp runs/nl/formalisation.json runs/uk/'
 try 1 'FAIL run folders' runs 'mkdir runs/xx'
 try 1 'FAIL runs/it gives the published files again' runs "sed -i '2s/,/;/' runs/it/results/rows.csv"
+try 1 'FAIL runs/uk: REPORT.md has sha256' runs "sed -i '1s/\$/ /' runs/uk/REPORT.md"
+try 1 'FAIL runs/uk: notes.md is in the folder and not in run.json' runs 'echo x > runs/uk/notes.md'
+try 1 'FAIL runs/eu/run.json names every file by its sha256: exit 1' runs 'rm runs/eu/run.json'
+try 1 'FAIL runs/ch: full.missing lists nothing' runs 'python3 -c "import json;p=\"runs/ch/run.json\";m=json.load(open(p));m[\"replay\"][\"full\"][\"missing\"]=[];json.dump(m,open(p,\"w\"))"'
+try 1 'FAIL runs/it: missing' runs 'python3 -c "import json;p=\"runs/it/run.json\";m=json.load(open(p));m[\"replay\"][\"full\"][\"missing\"][0][\"sha256\"]=\"sha256:made-up\";json.dump(m,open(p,\"w\"))"'
 
 echo 'must fail, the tests:'
 try 1 'FAIL runs/ch/src/test_run.py: exit 1' run-tests "sed -i 's/^def repair(/def unrepaired(/' runs/ch/src/run.py"

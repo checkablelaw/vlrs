@@ -98,6 +98,10 @@ runs() {
   for d in $REFUSED; do
     want "NOT CHECKED $d, refused with exit 2 as expected" 2 "neither a standard's folder nor a run's folder" checker/run "$d"
   done
+  for d in $CHECKED $REFUSED; do
+    [[ "$d" == runs/* ]] || continue
+    want "$d/run.json names every file by its sha256" 0 '^[1-9][0-9]* files, 0 failure\(s\)$' python3 -I -B .github/run_manifest.py "$d"
+  done
   mkdir -p "$tmp/replay/runs"
   cp -r runs/it "$tmp/replay/runs/it"
   want 'runs/it/src/summarise.py' 0 '"rows": [1-9]' python3 -I -B "$tmp/replay/runs/it/src/summarise.py"

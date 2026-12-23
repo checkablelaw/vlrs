@@ -1,0 +1,64 @@
+{
+ "id": "nl-2026-12-09",
+ "folder": "runs/nl",
+ "as_of": "2026-12-09",
+ "as_known_on": [
+  "2026-12-09"
+ ],
+ "dates_stated_in": "results/faults.jsonl",
+ "standard": "0.1.0-beta.1",
+ "upstream": [
+  {
+   "repository": "https://github.com/degrootruben/lean-dutch-law",
+   "commit": "dd815581d799ddf934276f546d05bf74c836448b",
+   "stated_in": "formalisation.json"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": null,
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "884 MB of answers from the Bron API, read for src/run.py",
+     "sha256": null
+    },
+    {
+     "what": "275 MB of pages from wetten.overheid.nl, read for src/run.py",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": [
+   "results/readings.csv",
+   "results/review.csv"
+  ]
+ },
+ "files": {
+  "LICENSE.md": "sha256:660030f4d2772d0e42bd3795a7468e4b105906cdcd74dfacab00ed787acf3caf",
+  "REPORT.md": "sha256:a9f86e14908bf2edc941261087aeb53d6ce5cf3dfb67bafe6e2a9c0fe8e3c262",
+  "controls/controls.json": "sha256:0442dc43b16944c4fd128307bfa0e530eaac75655e0b50289fcc2438222379da",
+  "controls/seeded.csv": "sha256:056812e6d4c04a227d26c71e181bbe85e9859e4e7e1b948d7c8416d52fd476bf",
+  "controls/seeded.jsonl": "sha256:c5262b6a25b25c7f087707d10d97892c1ba331646852f3f39d6c7178d756c4e1",
+  "controls/sound.csv": "sha256:5193572592cada2b6d19ab966d753b8af07ce5fa497a8d3485b16c2f2056d6b3",
+  "formalisation.json": "sha256:d8a318f626ea3fabf441136ccd2bd8fe22ad40c03c1cf1a1ac65ba135e2a3622",
+  "results/faults.csv": "sha256:9691a8c04399c5057bb28828c625a011b0f3fa91f21a10f88b5748a39368a0a6",
+  "results/faults.jsonl": "sha256:883e1d9866158a0c56c7bfd1c19f25f751dcc94667e2c63ea43f872e5d33b64b",
+  "results/not-faults.csv": "sha256:2e86e93ae98ec94644fd26544a7f573f56a8e9c5e20549c7148eead6526db875",
+  "results/readings.csv": "sha256:4db5d16404a19412ef5ff0a4f28058bf3b8f2483e3627a1ca59752dfb6fc6d9b",
+  "results/references.jsonl": "sha256:3c742d20f08d274a1de243b78bd14b207f716897c54197a2b3ec71a552c20f87",
+  "results/review.csv": "sha256:b48ffb463feda3167c5c2b0e35bb013972ee8880d21ebed21bb3264b32aba578",
+  "results/rule-differences.csv": "sha256:d9bbb528fb3618e52b69b506ad2349b0be2fde10dd26b96ed0fa0bc0845ab42b",
+  "results/summary.json": "sha256:4eef5aad46f2cb1876e2b6038528eb1634ea8ff7585e5ca4248d971647025985",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:ced621cbb0778c8cbe1402b76f651d7b0c4f7de079e1e0894ccb9bfcbf2fdb11",
+  "src/bron.py": "sha256:65aca267919b625e83966cd4ee60fcf3ee59d4a0d82c819b35688078ca2a881a",
+  "src/future.py": "sha256:784954cafb4a77d63d55f263d4a12e402721b84873034d22d0b7e9506fa5615c",
+  "src/publisher.py": "sha256:7d88bd20e2cf2e9ac055e31bcf2e665bd0c5e4561539b7efc099c74a2a4ad16f",
+  "src/recheck.py": "sha256:1878467f59e45fc3a68d8685b9b7c817743c0b876c40046e0319b96d0a56f2c9",
+  "src/run.py": "sha256:101626f3a5b1f34791cb85a05eb0e964cd0985076f5b1d160243e72ae334ab16",
+  "src/standard.py": "sha256:3e9d5e33411c88dfbe43e98b9917709ee924dd0ef973ec767864b7b2ac9b6846"
+ }
+}

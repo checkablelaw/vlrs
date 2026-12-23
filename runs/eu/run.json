@@ -1,0 +1,67 @@
+{
+ "id": "eu-2026-12-11",
+ "folder": "runs/eu",
+ "as_of": "2026-12-11",
+ "as_known_on": [
+  "2026-12-11"
+ ],
+ "dates_stated_in": "results/rows.jsonl",
+ "standard": null,
+ "upstream": [
+  {
+   "repository": "https://github.com/ValentinStrach/eu-law-lean",
+   "commit": "f99c48de1ce23cc2c2c1ec71357907fbacccd4d1",
+   "stated_in": "SOURCE.md"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": null,
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "742 MB of answers from Cellar, read on 11 December 2026 for src/register_run.py and src/register_pilot.py; that cache is lost",
+     "sha256": null
+    },
+    {
+     "what": "the answers of the Bron API, read for src/pilot.py",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": [
+   "src/readings.json"
+  ]
+ },
+ "files": {
+  "ANNEX-QUESTIONS.md": "sha256:4b5fd7d6a37460c3a6943ba22bc810ad68148eda9ff4cd5cc52d1a062d4694ff",
+  "BRON-GAPS.md": "sha256:41345f6e53cfce3b5fbb7a612606b129de8fd479d69516a874d458e658ff126a",
+  "COMPARE-HANDCHECK.md": "sha256:d36af67578e97494ac7524c856906e79f9a5c1410ce0f1ac7ead50d61e2c2674",
+  "LICENSE.md": "sha256:df181c24c8024ac28c5e1b0ddad42d055a95433521c4386aa99129bd6126f193",
+  "REPORT.md": "sha256:6ef10d7bf5b6693faa42ca5171b4111e4b4d4339e936fbc135097872e506a86e",
+  "SOURCE.md": "sha256:cbab21664589021e96cfd105646bd32edc0cb573d6ac2edb58e12bdedb03d996",
+  "input.csv": "sha256:c5d7e4a1010d66f563900a66568f1d1874c10b3d98c5e55ea22432ab4ec8516e",
+  "pilot/register-results.csv": "sha256:d0389b13cec92b8af3e4cce309d91d1c1c9df30a1d524eb54ec42224d2cb8b0e",
+  "pilot/register-rows.jsonl": "sha256:72522b8829ddf6c0c9b9feba518d715bc7ce6ce668be81d8f794f1b5d901cb85",
+  "pilot/results.csv": "sha256:ee158c05b61ea31ecd29fd243c2e4cd4b1ccd33bcbb46f4614a49da31191092d",
+  "pilot/rows.jsonl": "sha256:eff2a2a86401bfb0b9988a594c7dd5835bcd402604437f7f1f3b321a3786b4af",
+  "pilot/sample.csv": "sha256:b148398028647759e245fc0ccf10d6bcda9f49ef1ce22c89bc8c44d2ecb9d7d6",
+  "results/results.csv": "sha256:3ef6b78ae11fa9ccd3505448e3392c1e91742ec31a5318ffd41cec00249d858f",
+  "results/rows.jsonl": "sha256:8bd20ab9f2cebc3257c9bc6f37ad27940a4f4dcd8e9668ccede0aae3c97cc1c9",
+  "results/summary.json": "sha256:e9289fd10a6ea8f8453738ab7bdcdfd0dae8feccb37467555b738e01677df01c",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:622c83cefa74cf4a7c88443003138e71dfaa9a362bd8fcc9f2addab103f0a807",
+  "src/bron.py": "sha256:dd00701f7dda2ae44424d041304e2d4f2717dd96dcd27cb655c05420dbd7e551",
+  "src/date_rows.py": "sha256:5a4705c9553396944ba3a0d9364f15bf0870bc496d30e534f6394c4321e640f2",
+  "src/extract.py": "sha256:d9a7f4ec7b3396f3e4cfa38d43bb2df625c73af650b17f561e0dd56bc7b21768",
+  "src/pilot.py": "sha256:1a2bf5b9522a7ce068c0c9bace7c93d6754f601c1dae24773be39758152b373e",
+  "src/readings.json": "sha256:c9d5647910711821a8051c1c2974f535d2cb28d3646a3098f2c16b9340b3da4a",
+  "src/register.py": "sha256:24fdd5ad0d61bd09a2bb1767fd2c916bebcb3bd63bd1d14c9d7aa47c479f3c4b",
+  "src/register_pilot.py": "sha256:29073e3fa40b54fcab1bbede78dee7472da9721cc08d9cd8b2fbcf0a37388202",
+  "src/register_run.py": "sha256:210a869c6a0fd07e4bbecd8feacc2014957e2b284f62d9443af776a368430b09",
+  "src/test_register.py": "sha256:6729f5eff617fc1581879d4ed0962ce319e582e3109df7595da180778f437f56",
+  "src/to_vlrs.py": "sha256:068d5f11ddaef690448231b5d3a3fc2d6ffd772d3ef706d4cda576acc7e46ea6"
+ }
+}

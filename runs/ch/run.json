@@ -1,0 +1,77 @@
+{
+ "id": "ch-2026-12-11",
+ "folder": "runs/ch",
+ "as_of": "2026-12-11",
+ "as_known_on": [
+  "2026-12-11",
+  "2026-12-23"
+ ],
+ "dates_stated_in": "results/rows.jsonl",
+ "standard": null,
+ "upstream": [
+  {
+   "repository": "https://github.com/swissspidy/lean-ch-law",
+   "commit": "1891a1c3f0ce0a71ee5aaf1029f02d84462d35bf",
+   "stated_in": "SOURCE.md"
+  },
+  {
+   "repository": "https://github.com/swissspidy/lean-ch-law",
+   "commit": "e852623d667b84da550221ce950f7663da3ec2a5",
+   "stated_in": "SOURCE.md"
+  },
+  {
+   "repository": "https://github.com/swissspidy/lean-ch-law",
+   "commit": "dd69f8a0a01aa869ec7308782bd686bb6fdb2f80",
+   "stated_in": "SOURCE.md"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": null,
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "232 MB of answers from Fedlex, read for src/run.py and correction-2026-12-23/src/correct.py",
+     "sha256": null
+    },
+    {
+     "what": "the 21 PDFs from Fedlex a model read",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": [
+   "correction-2026-12-23/evidence.json"
+  ]
+ },
+ "files": {
+  "ANNEX-QUESTIONS.md": "sha256:e6ff0f405789513318b3e21d6b0aef241e7107b3887538f1416bdb0c39047593",
+  "LICENSE.md": "sha256:0ca3f209257ccf38589bed6f4dd718fe19a0d1946877194b93dba7fcc6df8bcd",
+  "REPORT.md": "sha256:9332807284f4aab5ed41da9a06e727f76dd8ddb60b68aba48df02db6ab31ed57",
+  "SOURCE.md": "sha256:09bc56843c813528b1bb7acf5cb2e8b333b7bec1aa022ba3177aa4f1382fc705",
+  "correction-2026-12-23/README.md": "sha256:4a4800da645b2b80baf7d75fb0f76c69edc01fc87cc25c313de9d1b2403f987b",
+  "correction-2026-12-23/changes.csv": "sha256:f1894dd334f9accfc0ecc9cb0edcc6ebfa80621ca978c54ce4246181c9aa2c86",
+  "correction-2026-12-23/evidence.json": "sha256:0c3415f7285bfb07c08a09d17036af2f8ecdcd8563ccec6354e01cf8d8dd4c1d",
+  "correction-2026-12-23/pilot-refetched.csv": "sha256:e3851e85aafedf1aa9e8ac8627091028901dfd50e02c09487481e8f2b2dd841d",
+  "correction-2026-12-23/published/results.csv": "sha256:cf9a2944506f3df6298a0cd55dc63ed596e663596e8f8412fe63417d2e5e0c0f",
+  "correction-2026-12-23/published/rows.jsonl": "sha256:59fefd0f31b1ccb45d06dc3ba934cce1a9be6b1cc1691d9cf854998781f25062",
+  "correction-2026-12-23/published/summary.json": "sha256:3a84b0f7a77faff986b5d398266956a2207dcf88eff6f222214f5fbfa031d78f",
+  "correction-2026-12-23/src/correct.py": "sha256:cdf5701b150c1cf099c97c2f8d84223fc3d9a0f431c6d3b0d5f25f95908abce8",
+  "input.csv": "sha256:88bfa3e07d157e322f82a7e9c2e18dec06ea83e1b5be72a55df46bf23e4060d5",
+  "pilot/results.csv": "sha256:35343fdc9bec9b9d71e344d5b85e2fbbd4faf19e0b8d26996874b442bb10d501",
+  "pilot/rows.jsonl": "sha256:b6f6840cc27756cb95509f9ef081b111cdcc0fabe5000c6a0b01855c9e65c2f9",
+  "pilot/sample.csv": "sha256:d13719f27e84c17627b00f9a40379b3a55ac17c8d91fab9a1dc07d296073715d",
+  "pilot/summary.json": "sha256:7c5a81af7559e723f22c3d567031ecfa0582b5230afe443eb7bbb4a349bf2569",
+  "results/results.csv": "sha256:a00fc2a9657a8eac2b1cebeb1be04e80af6e793b02c9196c67ad5cea8a61b86b",
+  "results/rows.jsonl": "sha256:244af3f19f8ad485a31b38553e380195338e98aee2007ff7a96ba90a2e1e26a2",
+  "results/summary.json": "sha256:e19ece6c874a3810505a927169b1d81d33f89ea82a43a5914097d95bcadaf3df",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:572bb84340f11cf0834f3d605efb06aa6712656d324f2a8c83c595751bc9c517",
+  "src/fedlex.py": "sha256:a647217278c154a86c827406316f9328a4a31065ec8b8a9235b1f4b8fbdbd181",
+  "src/fixtures.json": "sha256:06eca6571cb3be142c3f56818f94555248509a6c32d5cd7c929012c0a1286a37",
+  "src/run.py": "sha256:0aa6a01a34bd89c11c13a93c608239aa1d8748542a237998468d5f1c019e153b",
+  "src/test_run.py": "sha256:0b7a3ba75a77330c8e884b1d09979c9f965af01044457ad6de31a9bed6a92851"
+ }
+}

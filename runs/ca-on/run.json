@@ -1,0 +1,65 @@
+{
+ "id": "ca-on-2026-12-19",
+ "folder": "runs/ca-on",
+ "as_of": "2026-12-19",
+ "as_known_on": [
+  "2026-12-19"
+ ],
+ "dates_stated_in": "results/faults.jsonl",
+ "standard": "0.1.0-beta.2",
+ "upstream": [
+  {
+   "repository": "https://github.com/richardsondx/lean-ontario-law",
+   "commit": "691a99f98085aec315f9a587b594d2715f24e9e5",
+   "stated_in": "formalisation.json"
+  },
+  {
+   "repository": "https://github.com/richardsondx/lean-toronto-law",
+   "commit": "118081a92e67fabbe987c52ebf4422f54d8a1535",
+   "stated_in": "formalisation.json"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": null,
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "209 answers from e-Laws, 195 MB, read for src/run.py",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": []
+ },
+ "files": {
+  "LICENSE.md": "sha256:c56b9fa88bafad1828cef352c1d40f749242e0b5ebdda0369764cd9b0e32c216",
+  "REPORT.md": "sha256:6ad46ba89bc8b408c4d7a427fe54a2b79372d9a87c5bbe61e81058872f86d1d0",
+  "SOURCE.md": "sha256:b2427127267323375536e850be0c2327df4c1e7cde9f93b0b649df841bd0b59b",
+  "controls/controls.json": "sha256:b17513c0ca67589abe285a2ac207d44faa54ba18d6544a95aa48dcf3f6fbded3",
+  "controls/parser.csv": "sha256:e0021290faa9d4c31aac933da533da3970bd3303836502cde53c49c77c57023b",
+  "controls/seeded.csv": "sha256:9fe702594242f9c5118b10717f4328918ac7174b7cbfcd0957d89accf5c91cca",
+  "controls/seeded.jsonl": "sha256:e69c4917287a82923bf5e61fb0266fee49fa8e43ab48e98d05ac993360876d42",
+  "controls/sound.csv": "sha256:1e9bf0406adbf00ccef8650bc74cabdb2adfc6c35a437ee4970945a57679fe6e",
+  "formalisation.json": "sha256:372a630413d45bcf463a2077975bb106ccb197b7727be4b3a3d8f52e723d6da5",
+  "results/faults.csv": "sha256:256b9f621e15e11670c49c5a5f3e23cde97d6591f30c7be62875158e8fd9c443",
+  "results/faults.jsonl": "sha256:59e972c41a4e51188b68b3c149511e2d865fa8d30c186a0832ca3db42eb92abc",
+  "results/not-faults.csv": "sha256:7b83e6922bbdbfd3ef19fe53bb6a7df98457e6dc87832b14b64b223ae38ced3e",
+  "results/o-reg-163-24-versions.csv": "sha256:00fa1cc18bb7777c7fdb22775ab0ee3b9352cd1f951bbf2d909a6090334afbbe",
+  "results/references.csv": "sha256:a97a190dbd3cbfafa5cbbb92394fb8573c253a18d86217a84e2c01f2c0caff14",
+  "results/references.jsonl": "sha256:86d021a53d0cf95f6a3795cd6d549c4d8b777dd63b030186af8c339cc6247525",
+  "results/sources.csv": "sha256:c41347e4f180ad2c86d45700888f5b452461276d9f0161aa19ecd1c2fa2676e9",
+  "results/summary.json": "sha256:0180153f4aa5bc28f2be99b2aae055d05b85cfe1fd39298e390440a512b05c66",
+  "results/vlrs-check.md": "sha256:fbe6490950e086260ef3336b9791177514cc6a5d449e57b6a8ebab167e5d3c30",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:3f8607ec0226cbcdb9b183807dd640186f98d429a0977355a94bb924905b04ef",
+  "src/adapt.py": "sha256:07981607298ff0584905dbc142fa8b9ac7087cd947d90e994b3797a8e4de8168",
+  "src/fetch.py": "sha256:15617e702c8c0e07455cd383907641b4adf7c86c4788b7a89e4e983a223e9835",
+  "src/maps/richardsondx-faults.json": "sha256:378b06ec6ecde2d25a568831012bb24a66b3aaf6a8751a0538eec87c6f6da07b",
+  "src/maps/richardsondx-source-record.json": "sha256:27a2054c0a384096795f1bb06cbd2ec0f83e719169223821c21d0d300cc57cd0",
+  "src/reads.csv": "sha256:26d8d6d341d102d03529b0c6b36367f75aa41ac4635843fd34c4ad13fd3f60e0",
+  "src/run.py": "sha256:4b0e581a6c6fc86fbdc5806be6c8931f829eea66b1c3131abd1314a61182d90f"
+ }
+}

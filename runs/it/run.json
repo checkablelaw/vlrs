@@ -1,0 +1,63 @@
+{
+ "id": "it-2026-12-08",
+ "folder": "runs/it",
+ "as_of": "2026-12-08",
+ "as_known_on": [],
+ "dates_stated_in": "results/rows.jsonl",
+ "standard": null,
+ "upstream": [
+  {
+   "repository": "https://github.com/dg996/dvns-law",
+   "commit": "9b8405d0da6652b0a49989480425d9c7cbe65e55",
+   "stated_in": "SOURCE.md"
+  }
+ ],
+ "licence": "LICENSE.md",
+ "report": "REPORT.md",
+ "replay": {
+  "summary": {
+   "command": "python3 -I -B runs/it/src/summarise.py",
+   "reads": [
+    "results/rows.jsonl",
+    "input.csv"
+   ],
+   "writes": [
+    "results/rows.csv",
+    "results/reads.csv",
+    "results/pilot-compare.csv",
+    "results/summary.json"
+   ],
+   "checked_by": ".github/ci.sh runs"
+  },
+  "full": {
+   "possible": false,
+   "missing": [
+    {
+     "what": "2 427 pages of Normattiva, read for src/resolve.py",
+     "sha256": null
+    }
+   ]
+  },
+  "readings": []
+ },
+ "files": {
+  "ANNEX-QUESTIONS.md": "sha256:6ecdb1853b8bf70f30731e2272d51a58bd93c29752e6a07d28c1f7dcff2454df",
+  "LICENSE.md": "sha256:784cfda2df3441bc8202e95a788106cfeff296b5a7d13e1832d5de7973690e73",
+  "REPORT.md": "sha256:792b4016bfb8e417ac7b2037249196c5dce225553afb6bcac2a1705b03fed7df",
+  "SOURCE.md": "sha256:667e97c3e797bc9c5cdae818e41bc24bb6348cd2f97d6ce209e6436948620fd3",
+  "input-changes.csv": "sha256:e63cf757c2701f927f8adc9aa9154ff5fead8a4efd3e04c8606fe0c4f9718799",
+  "input.csv": "sha256:a66a124c6ef5363412ca507b36b59c2465906a41031d94b110bc04e28e84c428",
+  "results/pilot-5fec1e8.jsonl": "sha256:19d931475261a259484a0cc0890c2875f968e68418c1329a32106ca0810fb56a",
+  "results/pilot-compare.csv": "sha256:68bcbb5fd0559ba9dc62a686816e95b15a013d1ec0c92799dff36fbca216836a",
+  "results/reads.csv": "sha256:e4bb5cda5dab16a3f781962aca5f57a8d4157b0f2f5b21881d1878825993d386",
+  "results/rows.csv": "sha256:bd85d82aa05621b1ba95ceccfe8b1cc877c9f68305cb63ff622492ed89c358a2",
+  "results/rows.jsonl": "sha256:3470440bb7ce618f04259a49c6653dd71e92bcb933b6f2fe4ff434c13064f860",
+  "results/summary.json": "sha256:396a8544806327de11b974bfb38b6bda1ff553c821e9c2ca1547cb17a86ac52b",
+  "src/LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "src/README.md": "sha256:071cbaf94a7a04e97d9f7beeec26003bb67cb359fe353764a50c44dd36b46c72",
+  "src/build_input.py": "sha256:60031e10b2a6db2058323fbd10e20a0d64576700b412f2ea7d2f8536eb69eb6f",
+  "src/fetch.py": "sha256:873b3c1bdba5d503a260565ddf4c77828483a054f1e1ee38b9e6cd895b4ef3d6",
+  "src/resolve.py": "sha256:9f047030cf2da89f221784f7272e3cb8b8e7e2485abf43b8d79c3f01f968c441",
+  "src/summarise.py": "sha256:cb491454119ae6b0218b1fc6a3f33ee36c7e06f9caef31ef6ca6262d0fbfb944"
+ }
+}
