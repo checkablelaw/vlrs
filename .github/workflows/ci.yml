@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CI_TOOLS: /tmp/ci-tools
+
+jobs:
+  check:
+    name: Checker and tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Say what this check doesn't show
+        run: cat .github/ci-limits.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Fetch the pinned tools
+        run: .github/ci.sh install
+      - name: Check, without a network
+        run: .github/ci.sh standard runs run-tests checker-tests
+      - name: Break copies and see each one fail
+        run: .github/ci-test.sh
+      - name: See that nothing changed in the checkout
+        run: test -z "$(git status --porcelain | tee /dev/stderr)"
+
+  lean:
+    name: Lean package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fetch the pinned tools
+        run: .github/ci.sh install lean
+      - name: Build and check the rows, without a network
+        run: .github/ci.sh lean
+      - name: Break copies and see each one fail
+        run: .github/ci-test.sh lean
