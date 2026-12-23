@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 
 # The counts are fixed, so a vector, row, test or theorem that disappears fails. Whoever adds or removes one changes its count here.
 # THEOREMS counts the Lean package's 18 theorems and 5 examples.
-VECTORS=52 VECTOR_ROWS=6 STANDARD_CHECKS=264 THEOREMS=23
+VECTORS=52 VECTOR_ROWS=6 STANDARD_CHECKS=269 THEOREMS=23
 declare -A ROWS=([examples/level-1]=3 [examples/level-2]=3 [examples/level-3]=5 [runs/ca]=275 [runs/ca-on]=25 [runs/nl]=1104)
 declare -A ROW_CHECKS=([examples/level-1]=13 [examples/level-2]=13 [examples/level-3]=17 [runs/ca]=497 [runs/ca-on]=69 [runs/nl]=2063)
 declare -A TESTS=([runs/ch/src/test_run.py]=15 [runs/eu/src/test_register.py]=53 [checker/test_run.py]=12)

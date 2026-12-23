@@ -4,7 +4,7 @@ from referencing import Registry, Resource
 
 ROOT = sys.argv[1]
 CACHE = sys.argv[2]
-AGENT = os.environ.get('VLRS_USER_AGENT', 'vlrs-checker (+https://github.com/checkablelaw/vlrs)')
+AGENT = os.environ.get('VLRS_USER_AGENT', 'vlrs-checker (+https://checkablelaw.org/standards/vlrs)')
 PAUSE = 0.6
 if os.path.isdir(CACHE) and not os.path.isfile(f'{CACHE}/formalisation.json') and any(not n.startswith(('blob-', 'pub-', '.')) for n in os.listdir(CACHE)):
     print(f"{CACHE}: neither a standard's folder nor a run's folder: a run's folder holds formalisation.json, and a cache holds only the checker's own blob- and pub- files", file=sys.stderr)
@@ -424,6 +424,10 @@ if os.path.isfile(f'{CACHE}/formalisation.json'):
             sys.exit(2)
         raise
 
+
+for name in sorted(V):
+    address = f'https://checkablelaw.org/standards/vlrs/schema/{VERSION}/{name}'
+    report(f'schema/{name} is identified by {address}', [] if V[name].schema['$id'] == address else [f'its $id is {V[name].schema["$id"]}'])
 
 vectors = sorted(glob.glob(f'{ROOT}/vectors/*/*.json'))
 DOCUMENTS = {s['fingerprint']: s['url'] for f in vectors for s in json.load(open(f)).get('sources', []) if s['role'] == 'document'}
