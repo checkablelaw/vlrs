@@ -163,12 +163,15 @@ UNRECORDED = set(re.findall(r'\d{5}[A-Z]\d{4}', _WHO[3]))
 
 def read_by(target):
     """Who read the repealing act, as the 0.1.0-beta.2 draft's read_by: from readings.json's basis sentence, which names the
-    model and the day once for all readings and lists the targets whose model is not recorded."""
-    if target not in READINGS['ends'] and target not in READINGS['notes']:
+    model and the day once for all readings, lists the targets whose model is not recorded, and lets a reading's read_on give
+    another day."""
+    reading = READINGS['ends'].get(target) or READINGS['notes'].get(target)
+    if not reading:
         sys.exit(f'{target}: a reading row with no reading in readings.json')
     if target in UNRECORDED:
         return {'kind': 'model'}
-    return {'kind': 'model', 'name': _WHO[1], 'on': datetime.datetime.strptime(_WHO[2], '%d %B %Y').date().isoformat()}
+    on = reading.get('read_on') or datetime.datetime.strptime(_WHO[2], '%d %B %Y').date().isoformat()
+    return {'kind': 'model', 'name': _WHO[1], 'on': on}
 
 
 def cite(reading):

@@ -6,8 +6,8 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import date_rows as F  # noqa: E402
-from register_pilot import (READINGS, apply_clause, apply_note, apply_reading, clause_note, decide, read_by, source_day,  # noqa: E402
-                            title_day)
+from register_pilot import (READINGS, apply_clause, apply_note, apply_reading, clause_note, decide, read_by, reading_for,  # noqa: E402
+                            source_day, title_day)
 from register_run import clause_entry  # noqa: E402
 
 TARGET = {'known': True, 'in_force': ['0'], 'end_of_validity': ['2005-06-30'], 'document': ['1999-03-01']}
@@ -210,7 +210,10 @@ class ReadBy(unittest.TestCase):
 
     def test_an_unrecorded_reading_says_only_that_a_model_read(self):
         self.assertEqual(read_by('32008L0048'), {'kind': 'model'})
-        self.assertEqual(read_by('32013R1271'), {'kind': 'model'})
+
+    def test_a_reading_with_read_on_names_that_day(self):
+        for target in ('31985L0374', '32002R2343', '32013R1271'):
+            self.assertEqual(read_by(target), {'kind': 'model', 'name': 'Claude Opus 5.5', 'on': '2026-12-23'}, target)
 
     def test_a_note_is_a_reading_too(self):
         self.assertEqual(read_by('31970L0524')['kind'], 'model')
@@ -218,6 +221,30 @@ class ReadBy(unittest.TestCase):
     def test_no_reader_for_an_act_no_one_read(self):
         with self.assertRaises(SystemExit):
             read_by('31997L0007')
+
+
+class RepealReadOn23December(unittest.TestCase):
+    """The register dates rows eu-ell-0049, eu-ell-0548, eu-ell-0424 and eu-ell-0060 state, read with readings.json."""
+    def row(self, target, eov, flag, eif, document):
+        t = {'known': True, 'in_force': flag, 'end_of_validity': eov, 'document': [document], 'title': []}
+        s = {'entry_into_force': eif, 'document': [eif[0]], 'title': []}
+        return reading_for(target, *decide({}, t, s, True), source_day(s), lambda q: True)
+
+    def test_articles_that_outlive_the_repeal_of_1271_2013_settle_no_end(self):
+        for eif in (['2019-06-27', '2021-06-28'], ['2016-06-13', '2017-05-01']):
+            res, case, ended, basis, why = self.row('32013R1271', ['2018-12-31', '2019-12-31'], ['0'], eif, '2013-09-30')
+            self.assertEqual((res, case, ended, basis), ('undetermined', 'several_ends_stated', '', 'mechanical'), eif)
+            self.assertIn('Articles 32 and 47 of that Regulation shall continue to apply until 31 December 2019', why)
+
+    def test_articles_that_outlive_the_repeal_of_2343_2002_take_away_its_one_stated_end(self):
+        res, case, ended, basis, why = self.row('32002R2343', ['2013-12-31'], ['0'], ['2009-06-10'], '2002-12-23')
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+        self.assertIn('paragraphs 4 and 7 of Article 27 shall continue to apply until 31 December 2015', why)
+
+    def test_the_repeal_of_85_374_ends_it_on_9_december_2026(self):
+        res, case, ended, basis, _ = self.row('31985L0374', ['2026-12-08', '9999-12-31'], ['1'], ['2024-08-01', '2025-02-02'],
+                                              '1985-07-25')
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_after_source', '2026-12-09', 'reading'))
 
 
 def text_of(words):

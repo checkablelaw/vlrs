@@ -1,5 +1,5 @@
 {
- "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048 and 32013R1271, read by an AI model in an earlier session whose model is not recorded. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
+ "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048, read by an AI model in an earlier session whose model is not recorded. An entry with 'read_on' was read by the same model on that day: 31985L0374, 32002R2343, and 32013R1271, whose earlier reading by a model not recorded quoted only the first sentence of Article 113. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
  "ends": {
   "31972R0574": {
    "act": "32009R0987",
@@ -78,6 +78,17 @@
     {
      "article": "Article 19",
      "words": "This Regulation shall enter into force on 1 July 1996."
+    }
+   ]
+  },
+  "31985L0374": {
+   "act": "32024L2853",
+   "end": "2026-12-09",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 21",
+     "words": "Directive 85/374/EEC is repealed with effect from 9 December 2026. However, it shall continue to apply with regard to products placed on the market or put into service before that date."
     }
    ]
   },
@@ -783,16 +794,6 @@
     }
    ]
   },
-  "32013R1271": {
-   "act": "32019R0715",
-   "end": "2019-01-01",
-   "parts": [
-    {
-     "article": "Article 113",
-     "words": "Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019"
-    }
-   ]
-  },
   "32014R0680": {
    "act": "32021R0451",
    "end": "2021-06-28",
@@ -996,6 +997,17 @@
     }
    ]
   },
+  "32002R2343": {
+   "act": "32013R1271",
+   "note": "Article 40 continues to apply until 31 December 2014 and Article 27(4) and (7) until 31 December 2015, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 115",
+     "words": "Regulation (EC, Euratom) No 2343/2002 is repealed with effect from 1 January 2014. However, Article 40 shall continue to apply until 31 December 2014 and paragraphs 4 and 7 of Article 27 shall continue to apply until 31 December 2015."
+    }
+   ]
+  },
   "32007R1234": {
    "act": "32013R1308",
    "note": "listed provisions keep applying to different days, so no one day ends the whole act",
@@ -1014,6 +1026,17 @@
     {
      "article": "Article 37(1)",
      "words": "Regulation (EU) No 995/2010 is repealed with effect from 30 December 2024."
+    }
+   ]
+  },
+  "32013R1271": {
+   "act": "32019R0715",
+   "note": "Articles 32 and 47 continue to apply until 31 December 2019, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 113",
+     "words": "Delegated Regulation (EU) No 1271/2013 is repealed with effect from 1 January 2019. However, Articles 32 and 47 of that Regulation shall continue to apply until 31 December 2019."
     }
    ]
   },
