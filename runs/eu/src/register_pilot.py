@@ -178,9 +178,10 @@ def cite(reading):
     """The repealing act's words a reading rests on, as a clause of an explanation."""
     act, parts = reading['act'], reading['parts']
     if all(p['article'].startswith('Article ') for p in parts):
-        if len(parts) == 1:
-            return f"{parts[0]['article']} of {act} reads '{parts[0]['words']}'"
-        arts = ' and '.join(p['article'].removeprefix('Article ') for p in parts)
+        names = list(dict.fromkeys(p['article'] for p in parts))
+        if len(names) == 1:
+            return f"{names[0]} of {act} reads " + ' and '.join(f"'{p['words']}'" for p in parts)
+        arts = ' and '.join(n.removeprefix('Article ') for n in names)
         return f"Articles {arts} of {act} read " + ' and '.join(f"'{p['words']}'" for p in parts)
     return f'In {act}, ' + '; '.join(f"{p['article']} reads '{p['words']}'" for p in parts)
 

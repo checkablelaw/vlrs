@@ -250,6 +250,11 @@ class RepealReadOn23December(unittest.TestCase):
         self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
         self.assertIn('point (d) of Article 123(3)', why)
 
+    def test_two_quoted_parts_of_one_article_name_it_once(self):
+        *_, why = self.row('31990L0385', ['2021-05-25'], ['0'], ['2023-03-20'], '1990-06-20')
+        self.assertIn('Article 122 of 32017R0745 reads ', why)
+        self.assertNotIn('122 and 122', why)
+
     def test_articles_of_1605_2002_kept_for_older_commitments_take_away_its_one_end(self):
         res, case, ended, basis, _ = self.row('32002R1605', ['2013-12-31'], ['0'], ['2007-11-30'], '2002-06-25')
         self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))

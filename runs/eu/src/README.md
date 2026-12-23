@@ -38,7 +38,7 @@ Three more rules apply. The first and the third are mechanical; a row the second
 - A note in `readings.json` is a reading that gives no end. Most say that no one day ends the whole act. Where the register states one end, such a note takes it away and the row is undetermined (`end_disowned_by_reading`). A note with `register_end_stands` says only that the text gives no day, and the register's end stands.
 - An end before the cited act's own date is no end: the row is undetermined (`end_before_target`).
 
-Of the 60 acts read for which Cellar states one end, the day after it was right for 28, one day late for 26 and wrong by more than a day for 6. The 26 were late because the repeal took effect on the day Cellar gives as the end. So where no repealing act was read and its clause names no day, the end may be one day late, or further off.
+Of the 63 acts read for which Cellar states one end, the day after it was right for 31, one day late for 26 and wrong by more than a day for 6. The 26 were late because the repeal took effect on the day Cellar gives as the end. So where no repealing act was read and its clause names no day, the end may be one day late, or further off.
 
 ## What a check from an empty cache costs
 
