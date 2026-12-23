@@ -4,54 +4,54 @@
  "K": "2026-12-11",
  "annex": null,
  "results": {
-  "resolved_at_other_date": 811,
-  "undetermined": 68
+  "resolved_at_other_date": 799,
+  "undetermined": 80
  },
  "cases": {
   "end_before_target": 2,
-  "end_disowned_by_reading": 9,
+  "end_disowned_by_reading": 21,
   "end_not_stated": 3,
-  "ended_after_source": 691,
-  "ended_before_source": 116,
+  "ended_after_source": 683,
+  "ended_before_source": 112,
   "ended_on_source_date": 4,
   "several_ends_stated": 41,
   "source_date_unknown": 13
  },
  "ended": {
   "chain_carries_to_act_in_force": {
-   "no": 370,
+   "no": 366,
    "unread": 165,
-   "yes": 276
+   "yes": 268
   },
-  "no_clause_with_spent_amendments": 370,
-  "no_clause_without_spent_amendments": 355,
+  "no_clause_with_spent_amendments": 366,
+  "no_clause_without_spent_amendments": 351,
   "unit_kind": {
    "after_done_at": 21,
    "annex": 49,
-   "article": 589,
-   "recital_only": 126,
+   "article": 582,
+   "recital_only": 121,
    "title_or_citations": 4,
    "unread": 22
   },
   "unit_kind_no_clause": {
    "after_done_at": 2,
    "annex": 33,
-   "article": 311,
-   "recital_only": 20,
+   "article": 308,
+   "recital_only": 19,
    "title_or_citations": 2,
    "unread": 2
   }
  },
  "by_list": {
   "agriculture": {
-   "no": 19,
+   "no": 17,
    "unread": 3,
    "yes": 68
   },
   "all": {
-   "no": 326,
+   "no": 324,
    "unread": 149,
-   "yes": 120
+   "yes": 115
   },
   "class_a": {
    "no": 16
@@ -59,7 +59,7 @@
   "consumer": {
    "no": 4,
    "unread": 4,
-   "yes": 22
+   "yes": 19
   },
   "digital": {
    "no": 2,

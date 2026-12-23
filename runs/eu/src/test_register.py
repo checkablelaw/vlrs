@@ -224,7 +224,7 @@ class ReadBy(unittest.TestCase):
 
 
 class RepealReadOn23December(unittest.TestCase):
-    """The register dates rows eu-ell-0049, eu-ell-0548, eu-ell-0424 and eu-ell-0060 state, read with readings.json."""
+    """The register dates of rows whose repealing act a model read on 23 December 2026, read with readings.json."""
     def row(self, target, eov, flag, eif, document):
         t = {'known': True, 'in_force': flag, 'end_of_validity': eov, 'document': [document], 'title': []}
         s = {'entry_into_force': eif, 'document': [eif[0]], 'title': []}
@@ -244,6 +244,20 @@ class RepealReadOn23December(unittest.TestCase):
     def test_an_article_excepted_from_the_repeal_of_3975_87_takes_away_its_one_stated_end(self):
         res, case, ended, basis, _ = self.row('31987R3975', ['2004-04-30'], ['0'], ['2004-02-18'], '1987-12-14')
         self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+
+    def test_articles_of_90_385_repealed_later_take_away_an_end_before_the_source(self):
+        res, case, ended, basis, why = self.row('31990L0385', ['2021-05-25'], ['0'], ['2023-03-20'], '1990-06-20')
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+        self.assertIn('point (d) of Article 123(3)', why)
+
+    def test_articles_of_1605_2002_kept_for_older_commitments_take_away_its_one_end(self):
+        res, case, ended, basis, _ = self.row('32002R1605', ['2013-12-31'], ['0'], ['2007-11-30'], '2002-06-25')
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+
+    def test_applying_3508_92_to_earlier_calendar_years_leaves_its_one_end(self):
+        res, case, ended, basis, why = self.row('31992R3508', ['2003-10-27'], ['0'], ['2000-08-14'], '1992-11-27')
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_after_source', '2003-10-28', 'mechanical'))
+        self.assertIn("A model's reading agrees", why)
 
     def test_applying_390_2013_to_the_second_reference_period_leaves_its_one_end(self):
         res, case, ended, basis, why = self.row('32013R0390', ['2019-12-31'], ['0'], ['2019-02-20'], '2013-05-03')

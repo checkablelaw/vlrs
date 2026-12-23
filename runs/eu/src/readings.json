@@ -1,5 +1,5 @@
 {
- "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048, read by an AI model in an earlier session whose model is not recorded. An entry with 'read_on' was read by the same model on that day: 31985L0374, 31987R3975, 32001R0449, 32002R2343, 32013R0390, 32013R0391, and 32013R1271, whose earlier reading by a model not recorded quoted only the first sentence of Article 113. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
+ "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048, read by an AI model in an earlier session whose model is not recorded. An entry with 'read_on' was read by the same model on that day: 31983R0171, 31985L0374, 31987R3975, 31990L0385, 31992R3508, 31993L0042, 31998L0079, 31999R1257, 32001R0449, 32002R1605, 32002R2343, 32013R0390, 32013R0391, and 32013R1271, whose earlier reading by a model not recorded quoted only the first sentence of Article 113. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
  "ends": {
   "31972R0574": {
    "act": "32009R0987",
@@ -199,6 +199,21 @@
     {
      "article": "Article 17",
      "words": "Directive 92/75/EEC, as amended by the Regulation indicated in Annex I, Part A, is repealed with effect from 21 July 2011"
+    }
+   ]
+  },
+  "31992R3508": {
+   "act": "32003R1782",
+   "end": "2003-10-28",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 153",
+     "words": "Regulation (EEC) No 3508/92 is hereby repealed. However, it shall continue to apply to applications for direct payments in respect of the calendar years preceding 2005."
+    },
+    {
+     "article": "Article 156",
+     "words": "This Regulation shall enter into force on the seventh day following that of its publication in the Official Journal of the European Union."
     }
    ]
   },
@@ -925,6 +940,17 @@
     }
    ]
   },
+  "31983R0171": {
+   "act": "31986R3094",
+   "note": "Articles 2 to 17 and 21 are repealed on 1 January 1987 and the rest on the day Regulation 3094/86 entered into force, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 16",
+     "words": "Regulation (EEC) No 171/83 is hereby repealed on the date of entry into force of this Regulation, with the exception of Articles 2 to 17 and Article 21, which shall be repealed on 1 January 1987."
+    }
+   ]
+  },
   "31987R3975": {
    "act": "32004R0411",
    "note": "the repeal excepts Article 6(3), which keeps applying to decisions adopted before 1 May 2004 until they expire, so no one day ends the whole act",
@@ -954,6 +980,66 @@
     {
      "article": "Article 286(2)",
      "words": "Regulation (EEC) No 3925/91, Regulation (EEC) No 2913/92 and Regulation (EC) No 1207/2001 are repealed from the date referred to in Article 288(2)."
+    }
+   ]
+  },
+  "31990L0385": {
+   "act": "32017R0745",
+   "note": "listed articles are repealed on a later day than the rest, set by point (d) of Article 123(3), so no one day ends the whole act; Regulation 2020/561 moved the first day to 26 May 2021 and kept the exceptions",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 122",
+     "words": "those Directives are repealed with effect from 26 May 2020, with the exception of:"
+    },
+    {
+     "article": "Article 122",
+     "words": "Articles 8 and 10, points (b) and (c) of Article 10b(1), Article 10b(2) and Article 10b(3) of Directive 90/385/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation"
+    }
+   ]
+  },
+  "31993L0042": {
+   "act": "32017R0745",
+   "note": "listed articles are repealed on a later day than the rest, set by point (d) of Article 123(3), so no one day ends the whole act; Regulation 2020/561 moved the first day to 26 May 2021 and kept the exceptions",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 122",
+     "words": "those Directives are repealed with effect from 26 May 2020, with the exception of:"
+    },
+    {
+     "article": "Article 122",
+     "words": "Article 10, points (c) and (d) of Article 14a(1), Article 14a(2), Article 14a(3) and Article 15 of Directive 93/42/EEC, and the obligations relating to vigilance and clinical investigations provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in point (d) of Article 123(3) of this Regulation"
+    }
+   ]
+  },
+  "31998L0079": {
+   "act": "32017R0746",
+   "note": "listed articles are repealed on a later day than the rest, set by Article 113(2) and point (f) of Article 113(3), so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 112",
+     "words": "that Directive is repealed with effect from 26 May 2022 with the exception of:"
+    },
+    {
+     "article": "Article 112",
+     "words": "Article 11, point (c) of Article 12(1) and Article 12(2) and (3) of Directive 98/79/EC, and the obligations relating to vigilance and performance studies provided for in the corresponding Annexes, which are repealed with effect from the later of the dates referred to in Article 113(2) and point (f) of Article 113(3) of this Regulation"
+    }
+   ]
+  },
+  "31999R1257": {
+   "act": "32005R1698",
+   "note": "listed provisions are repealed from 1 January 2010 and the rest from 1 January 2007, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 93",
+     "words": "Regulation (EC) No 1257/1999 shall be repealed with effect from 1 January 2007 with the exception of Articles 13(a), 14(1) and the first two indents of Article 14(2), 15, 17 to 20, 51(3) and 55(4) and the part of Annex I which specifies the amounts under Article 15(3). These provisions shall be repealed with effect from 1 January 2010, subject to an act of the Council adopted in accordance with the procedure laid down in Article 37 of the Treaty."
+    },
+    {
+     "article": "Article 93",
+     "words": "Regulation (EC) No 1257/1999 shall continue to apply to actions approved by the Commission under that Regulation before 1 January 2007."
     }
    ]
   },
@@ -1009,6 +1095,17 @@
     {
      "article": "Annex II",
      "words": "Directive 2002/65/EC of the European Parliament and of the Council ( OJ L 271, 9.10.2002, p. 16 ). Article 19 only"
+    }
+   ]
+  },
+  "32002R1605": {
+   "act": "32012R0966",
+   "note": "Articles 53 to 57 continue to apply to commitments made up to 31 December 2013, and parts of Article 166(3) to other commitments, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 212",
+     "words": "Regulation (EC,Euratom) No 1605/2002 is repealed with effect from 1 January 2013, with the exception of: (a) Articles 53 to 57, which shall continue to apply to all commitments made up to 31 December 2013;"
     }
    ]
   },
