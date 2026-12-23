@@ -84,10 +84,36 @@ def on(vs, day):
     return None
 
 
+LETTER = re.compile(r'(<item\b[^>]*>\s*)<num\b[^>]*/>(\s*<p\b[^>]*>)\s*([a-z](?:bis|ter|quater|quinquies|sexies)?\.)'
+                    r'((?:\s|<authorialNote\b.*?</authorialNote>)*</p>)', re.S)
+ARTICLE = re.compile(r'<p\b[^>]*>\s*<b>Art\.\s*(\d+[a-z]?)</b>(\s[^<]*)</p>\s*</content>\s*</paragraph>(?=\s*<paragraph\b)')
+
+
+def repair(text):
+    """Fedlex's XML with each number that stands in the text moved to where the program reads numbers.
+
+    A letter: <num/><p>a.</p>. Fedlex also leaves <num/> empty for dashes and table cells, so a letter counts only as
+    the whole paragraph. An article: <p><b>Art. 2</b> Dauer</p> at the end of the paragraph before it, inside Art. 1.
+    """
+    text = LETTER.sub(r'\1<num>\3</num>\2\4', text)
+    # A pattern such as <num[^>]*>(.*?)</num> reads on from <num/> to the next </num>.
+    text = re.sub(r'<num\b[^>]*/>', '<num></num>', text)
+
+    def split(m):
+        eid = 'art_' + re.sub(r'(\d)([a-z])', r'\1_\2', m.group(1))
+        before = text[:m.start()]
+        if f'eId="{eid}"' in text or before.rfind('<article') < before.rfind('</article>'):
+            return m.group(0)
+        return (f'</content></paragraph></article><article eId="{eid}"><num><b>Art. {m.group(1)}</b></num>'
+                f'<heading>{m.group(2).strip()}</heading>')
+    return ARTICLE.sub(split, text)
+
+
 def doc(url, calls):
     calls.append(url)
     if url not in _xml:
-        _xml[url] = F.get(url)
+        r = F.get(url)
+        _xml[url] = {**r, 'text': repair(r['text'])}
     return _xml[url]
 
 

@@ -1,4 +1,5 @@
-"""python3 -I -B runs/ch/src/test_run.py makes no request."""
+"""python3 -I -B runs/ch/src/test_run.py makes no request: fixtures.json holds articles cut unchanged from Fedlex's XML."""
+import json
 import os
 import sys
 import unittest
@@ -6,6 +7,84 @@ import unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import run as R  # noqa: E402
+
+FIXTURES = {(x['row'], x['article']): x['xml'] for x in json.load(open(os.path.join(HERE, 'fixtures.json'), encoding='utf-8'))}
+
+
+def printed(xml, article, path=''):
+    return R.printed(R.unit(xml, {'articles': [article], 'path': path}))
+
+
+def item(inner):
+    return ('<article eId="art_1"><num><b>Art. 1</b></num><paragraph eId="art_1/para_1"><num>1</num><content><blockList>'
+            f'<item eId="art_1/para_1/bull_u1">{inner}</item><item eId="art_1/para_1/lbl_b"><num>b.</num><p>Zweites Wort.</p></item>'
+            '</blockList></content></paragraph></article>')
+
+
+class LetterInText(unittest.TestCase):
+    def test_148_is_printed_only_after_the_repair(self):
+        xml = FIXTURES['ch-lcl-148', '6']
+        self.assertFalse(printed(xml, '6', '2/a'))
+        self.assertTrue(printed(R.repair(xml), '6', '2/a'))
+        self.assertTrue(printed(R.repair(xml), '6', '2/d'))
+
+    def test_148_keeps_its_neighbours(self):
+        xml = FIXTURES['ch-lcl-148', '6']
+        for path, there in (('2/b', True), ('2/c', True), ('2/e', False), ('1/a', False), ('3/a', False), ('2/2', False)):
+            self.assertEqual(there, printed(R.repair(xml), '6', path), path)
+
+    def test_148_letter_a_holds_its_own_words_only(self):
+        words = R.plain(R.unit(R.repair(FIXTURES['ch-lcl-148', '6']), {'articles': ['6'], 'path': '2/a'}))
+        self.assertIn('Milizmilitärpiloten, die in ihrer beruflichen Funktion', words)
+        self.assertNotIn('Milizbordoperateure', words)
+
+    def test_absent_letters_stay_absent(self):
+        for row, article, path, neighbour in (('ch-lcl-005', '45', '1/g', '4/g'), ('ch-lcl-021', '14', 'd', '3'),
+                                              ('ch-lcl-135', '14', '1/e', '2/e'), ('ch-lcl-177', '87w', 'd', '2/d')):
+            xml = R.repair(FIXTURES[row, article])
+            self.assertFalse(printed(xml, article, path), row)
+            self.assertTrue(printed(xml, article, neighbour), row)
+
+    def test_other_text_after_an_empty_number_is_no_letter(self):
+        for text in ('<p>z. B. ein Fahrzeug</p>', '<p>a. ein Fahrzeug</p>', '<p>– ein Fahrzeug</p>', '<p>2.</p><p>ein Fahrzeug</p>'):
+            xml = R.repair(item('<num/>' + text))
+            for path in ('1/z', '1/a', '1/2'):
+                self.assertFalse(printed(xml, '1', path), (text, path))
+            self.assertTrue(printed(xml, '1', '1/b'), text)
+
+    def test_an_empty_number_does_not_swallow_the_words_after_it(self):
+        part = '<paragraph eId="x"><num/><p>Erstes Wort.</p><item><num>1.</num></item></paragraph>'
+        self.assertFalse(R.printed(part))
+        self.assertTrue(R.printed(R.repair(part)))
+
+
+class ArticleInText(unittest.TestCase):
+    def test_133_is_printed_only_after_the_repair(self):
+        xml = FIXTURES['ch-lcl-133', '1']
+        self.assertFalse(printed(xml, '2'))
+        self.assertTrue(printed(R.repair(xml), '2'))
+        self.assertTrue(printed(R.repair(xml), '2', '2'))
+        self.assertFalse(printed(R.repair(xml), '2', '3'))
+        self.assertFalse(printed(R.repair(xml), '3'))
+
+    def test_133_leaves_article_1_its_own_words(self):
+        words = R.plain(R.article_by_eid(R.repair(FIXTURES['ch-lcl-133', '1']), 'art_1'))
+        self.assertIn('Lernbereitschaft', words)
+        self.assertNotIn('dauert 3 Jahre', words)
+
+    def test_an_article_with_its_own_element_is_not_split_off_again(self):
+        xml = FIXTURES['ch-lcl-133', '1'] + '<article eId="art_2"><num>Art. 2</num></article>'
+        self.assertEqual(1, R.repair(xml).count('eId="art_2"'))
+
+    def test_a_citation_in_running_text_is_no_article(self):
+        xml = item('<num>a.</num><p>nach <b>Art. 2</b> Dauer</p>')
+        self.assertFalse(printed(R.repair(xml), '2'))
+
+
+class NoOtherChange(unittest.TestCase):
+    def test_sound_articles_come_back_byte_for_byte(self):
+        for key in (('ch-lcl-005', '45'), ('ch-lcl-021', '14'), ('ch-lcl-135', '14'), ('ch-lcl-177', '87w')):
+            self.assertEqual(FIXTURES[key], R.repair(FIXTURES[key]), key)
 
 
 class EndOfAnAct(unittest.TestCase):
