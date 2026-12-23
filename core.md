@@ -405,4 +405,4 @@ An annex maps one register to the core: the register and its publisher; its iden
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.2, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.2>'. A section is cited by its number after the address: https://vlrs.org/v/0.1.0-beta.2#6.5. A released version stays unchanged at its own address.
+Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.2, core and Annex NL', followed by that address. A section is cited by its number after the address, as in '#6.5'. A released version stays unchanged at its own address.
