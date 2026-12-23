@@ -241,6 +241,15 @@ class RepealReadOn23December(unittest.TestCase):
         self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
         self.assertIn('paragraphs 4 and 7 of Article 27 shall continue to apply until 31 December 2015', why)
 
+    def test_an_article_excepted_from_the_repeal_of_3975_87_takes_away_its_one_stated_end(self):
+        res, case, ended, basis, _ = self.row('31987R3975', ['2004-04-30'], ['0'], ['2004-02-18'], '1987-12-14')
+        self.assertEqual((res, case, ended, basis), ('undetermined', 'end_disowned_by_reading', '', 'reading'))
+
+    def test_applying_390_2013_to_the_second_reference_period_leaves_its_one_end(self):
+        res, case, ended, basis, why = self.row('32013R0390', ['2019-12-31'], ['0'], ['2019-02-20'], '2013-05-03')
+        self.assertEqual((res, case, ended, basis), ('resolved_at_other_date', 'ended_after_source', '2020-01-01', 'mechanical'))
+        self.assertIn("A model's reading agrees", why)
+
     def test_the_repeal_of_85_374_ends_it_on_9_december_2026(self):
         res, case, ended, basis, _ = self.row('31985L0374', ['2026-12-08', '9999-12-31'], ['1'], ['2024-08-01', '2025-02-02'],
                                               '1985-07-25')

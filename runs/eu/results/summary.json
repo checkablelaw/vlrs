@@ -4,14 +4,14 @@
  "K": "2026-12-11",
  "annex": null,
  "results": {
-  "resolved_at_other_date": 813,
-  "undetermined": 66
+  "resolved_at_other_date": 811,
+  "undetermined": 68
  },
  "cases": {
   "end_before_target": 2,
-  "end_disowned_by_reading": 7,
+  "end_disowned_by_reading": 9,
   "end_not_stated": 3,
-  "ended_after_source": 693,
+  "ended_after_source": 691,
   "ended_before_source": 116,
   "ended_on_source_date": 4,
   "several_ends_stated": 41,
@@ -19,16 +19,16 @@
  },
  "ended": {
   "chain_carries_to_act_in_force": {
-   "no": 371,
-   "unread": 166,
+   "no": 370,
+   "unread": 165,
    "yes": 276
   },
-  "no_clause_with_spent_amendments": 371,
-  "no_clause_without_spent_amendments": 356,
+  "no_clause_with_spent_amendments": 370,
+  "no_clause_without_spent_amendments": 355,
   "unit_kind": {
    "after_done_at": 21,
    "annex": 49,
-   "article": 591,
+   "article": 589,
    "recital_only": 126,
    "title_or_citations": 4,
    "unread": 22
@@ -36,7 +36,7 @@
   "unit_kind_no_clause": {
    "after_done_at": 2,
    "annex": 33,
-   "article": 312,
+   "article": 311,
    "recital_only": 20,
    "title_or_citations": 2,
    "unread": 2
@@ -49,8 +49,8 @@
    "yes": 68
   },
   "all": {
-   "no": 327,
-   "unread": 150,
+   "no": 326,
+   "unread": 149,
    "yes": 120
   },
   "class_a": {

@@ -1,5 +1,5 @@
 {
- "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048, read by an AI model in an earlier session whose model is not recorded. An entry with 'read_on' was read by the same model on that day: 31985L0374, 32002R2343, and 32013R1271, whose earlier reading by a model not recorded quoted only the first sentence of Article 113. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
+ "basis": "reading, by AI models working as agents for Steddle, not checked by a person: Claude Opus 5.5 on 13 December 2026, except 32008L0048, read by an AI model in an earlier session whose model is not recorded. An entry with 'read_on' was read by the same model on that day: 31985L0374, 31987R3975, 32001R0449, 32002R2343, 32013R0390, 32013R0391, and 32013R1271, whose earlier reading by a model not recorded quoted only the first sentence of Article 113. 'end' is the first day the target is no longer in force; a reading applies only where every quoted part is in the repealing act's English text. A note gives no end; it takes away the register's single end unless 'register_end_stands' is true. 'clauses' is not reading: register_run.py writes it from the repeal clause a program found in the repealing act's text, where the register states one end and the clause names a day of repeal; no model read these, and their basis is mechanical. An entry with 'end' names the register's end or a later day, and that day is the end. An entry with 'days' and 'register_end_stands' names an earlier day or several days; the register's end stands, and the row says which days the clause names",
  "ends": {
   "31972R0574": {
    "act": "32009R0987",
@@ -780,6 +780,28 @@
     }
    ]
   },
+  "32013R0390": {
+   "act": "32019R0317",
+   "end": "2020-01-01",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 40",
+     "words": "Implementing Regulations (EU) No 390/2013 and (EU) No 391/2013 are repealed with effect from 1 January 2020. However, those Regulations shall continue to apply for the purposes of the implementation of the performance and charging schemes pertaining to the second reference period."
+    }
+   ]
+  },
+  "32013R0391": {
+   "act": "32019R0317",
+   "end": "2020-01-01",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 40",
+     "words": "Implementing Regulations (EU) No 390/2013 and (EU) No 391/2013 are repealed with effect from 1 January 2020. However, those Regulations shall continue to apply for the purposes of the implementation of the performance and charging schemes pertaining to the second reference period."
+    }
+   ]
+  },
   "32013R0952": {
    "act": "32026R2108",
    "end": "2027-09-21",
@@ -903,6 +925,17 @@
     }
    ]
   },
+  "31987R3975": {
+   "act": "32004R0411",
+   "note": "the repeal excepts Article 6(3), which keeps applying to decisions adopted before 1 May 2004 until they expire, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 1",
+     "words": "Regulation (EEC) No 3975/87 shall be repealed, with the exception of Article 6(3), which shall continue to apply to decisions adopted pursuant to Article 81(3) of the Treaty prior to the date of application of Regulation (EC) No 1/2003 until the date of expiry of those decisions."
+    }
+   ]
+  },
   "31988D0566": {
    "act": "32010D0791",
    "note": "the repealing decision states no day from which it applies, so its text gives no end",
@@ -955,6 +988,17 @@
     {
      "article": "Article 21(1)",
      "words": "Directive 2001/81/EC is repealed with effect from 1 July 2018. By way of derogation from the first subparagraph: (a) Articles 1 and 4 of and Annex I to Directive 2001/81/EC shall continue to apply until 31 December 2019"
+    }
+   ]
+  },
+  "32001R0449": {
+   "act": "32003R1535",
+   "note": "Article 12(2) continues to apply for the 2003/2004 marketing year, so no one day ends the whole act",
+   "read_on": "2026-12-23",
+   "parts": [
+    {
+     "article": "Article 41",
+     "words": "Regulation (EC) No 449/2001 is hereby repealed. Nevertheless, Article 12(2) thereof shall continue to apply for the 2003/2004 marketing year."
     }
    ]
   },
