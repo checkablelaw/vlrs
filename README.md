@@ -8,7 +8,7 @@ Drafted by [Steddle](https://steddle.com). VLRS is a draft for consultation and 
 
 The latest release is 0.1.0-beta.1. This folder holds 0.1.0-beta.2, which is open for comment and changes until it is released. [The versions page](https://vlrs.org/versions) lists every release at its own address. Cite a released version, in the form [Citing](#citing) shows.
 
-VLRS covers the source of a text, its provenance and the references between provisions. It says nothing about what a provision means, which text governs a case, or anything a court decides. A verified citation shows that the cited text is the publisher's, and nothing more. It never means that the law or its meaning is proved, as [core section 3](core.md#3-terms) says.
+VLRS covers the source of a text, its provenance and the references between provisions. It says nothing about what a provision means, which text governs a case, or anything a court decides. When a program checks a citation, a pass shows that the cited bytes match the citation's fingerprints, and nothing more. 'Verified' never means that the law or its meaning is proved, as [core section 3](core.md#3-terms) says.
 
 ## What it asks
 
@@ -50,7 +50,7 @@ For a run's folder like this one, the check reads the format of each row and the
 
 ## Citing
 
-'VLRS 0.1.0-beta.2, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.2>'. A released version stays unchanged at its own address, as core section 13 sets out.
+'VLRS 0.1.0-beta.1, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out.
 
 ## Contents
 
