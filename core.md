@@ -405,4 +405,6 @@ An annex maps one register to the core: the register and its publisher; its iden
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.2, core and Annex NL, <https://vlrs.org/v/0.1.0-beta.2>'. A section is cited by its number after the address: https://vlrs.org/v/0.1.0-beta.2#6.5. A released version stays unchanged at its own address.
+Cite the version, the core and the annex, with the version's own address: 'VLRS 0.1.0-beta.2, core and Annex NL, <https://checkablelaw.org/standards/vlrs/v/0.1.0-beta.2>'. A section is cited by its number after the address: https://checkablelaw.org/standards/vlrs/v/0.1.0-beta.2#6.5. A released version stays unchanged at its own address.
+
+VLRS 0.1.0-beta.1 was released with addresses on vlrs.org, and its files name them, its schemas' `$id` among them. Those files stay as released. Their vlrs.org addresses record where the version was first published. From the switch to checkablelaw.org, vlrs.org serves no VLRS page and redirects nothing, so a citation or a program that names a vlrs.org address can stop working. From then on, cite 0.1.0-beta.1 at <https://checkablelaw.org/standards/vlrs/v/0.1.0-beta.1>, and read its schemas from that version's own files.
