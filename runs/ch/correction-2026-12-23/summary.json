@@ -1,0 +1,65 @@
+{
+ "status": "Correction candidate, not published and not reviewed. A trial run under no annex.",
+ "D": "2026-12-11",
+ "read_on": "2026-12-23",
+ "published": {
+  "rows": 304,
+  "results": {
+   "dangling": 31,
+   "resolved_at_other_date": 225,
+   "undetermined": 48
+  },
+  "results_by_case": {
+   "dangling / no_act_under_sr": 6,
+   "dangling / not_printed": 25,
+   "resolved_at_other_date / ended_after_source": 177,
+   "resolved_at_other_date / ended_before_source": 37,
+   "resolved_at_other_date / ended_on_source_date": 11,
+   "undetermined / source_before_coverage": 3,
+   "undetermined / target_act_unread": 2,
+   "undetermined / target_before_coverage": 43
+  }
+ },
+ "candidate": {
+  "rows": 304,
+  "results": {
+   "dangling": 30,
+   "resolved": 1,
+   "resolved_at_other_date": 226,
+   "undetermined": 47
+  },
+  "results_by_case": {
+   "dangling / no_act_under_sr": 6,
+   "dangling / not_printed": 24,
+   "resolved / printed_on_d": 1,
+   "resolved_at_other_date / ended_after_source": 178,
+   "resolved_at_other_date / ended_before_source": 37,
+   "resolved_at_other_date / ended_on_source_date": 11,
+   "undetermined / source_before_coverage": 3,
+   "undetermined / target_act_unread": 2,
+   "undetermined / target_before_coverage": 42
+  }
+ },
+ "candidate_with_pdfs": {
+  "rows": 304,
+  "results": {
+   "dangling": 37,
+   "resolved": 1,
+   "resolved_at_other_date": 240,
+   "undetermined": 26
+  },
+  "results_by_case": {
+   "dangling / no_act_under_sr": 6,
+   "dangling / not_printed": 31,
+   "resolved / printed_on_d": 1,
+   "resolved_at_other_date / ended_after_source": 190,
+   "resolved_at_other_date / ended_before_source": 38,
+   "resolved_at_other_date / ended_on_source_date": 12,
+   "undetermined / source_before_coverage": 3,
+   "undetermined / target_act_unread": 2,
+   "undetermined / target_before_coverage": 21
+  }
+ },
+ "refetched_fingerprints": 27,
+ "read_from_pdf": 21
+}

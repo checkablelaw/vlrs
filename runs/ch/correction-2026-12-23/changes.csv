@@ -1,0 +1,7 @@
+id,field,published,candidate
+ch-lcl-133,result,undetermined,resolved
+ch-lcl-133,case,target_before_coverage,printed_on_d
+ch-lcl-148,result,dangling,resolved_at_other_date
+ch-lcl-148,case,not_printed,ended_after_source
+ch-lcl-148,target_last_printed,,2011-05-01
+ch-lcl-148,target_ended_on,,2022-07-01

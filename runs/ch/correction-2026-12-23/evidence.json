@@ -1,0 +1,1059 @@
+{
+ "read_by": {
+  "kind": "model",
+  "name": "Claude Opus 5.6",
+  "on": "2026-12-23"
+ },
+ "basis": "reading",
+ "rows": [
+  {
+   "row": "ch-lcl-008",
+   "question": "dating",
+   "finding": "S is 2025-06-15 only because the full stop after let. h became a semicolon when let. i was added. Art. 109c was inserted from 2014-01-20 with the citation of Art. 6 para. 2 PartG, and every version since holds it: W is 2014-01-20. The target was printed until 2022-06-30, so the case on S is ended_before_source and on W ended_after_source.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20140120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20140120-de-pdf-a.pdf",
+     "sha256": "sha256:68d3fe3518d9cb0107df2390b5d8961158b08813d460ed201f213ff636a5bcec",
+     "applies": [
+      "2014-01-20",
+      "2014-01-31"
+     ],
+     "shows": "let. h with the citation, in the first version that has Art. 109c"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20200401-de-xml-1.xml",
+     "sha256": "sha256:ad61feff02ed3104b12674487161bffa1e57c7b5edf01489bf1a6d1e26f47fea",
+     "applies": [
+      "2020-04-01",
+      "2021-06-30"
+     ],
+     "shows": "let. h, ending in a full stop"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250528/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250528-de-xml-4.xml",
+     "sha256": "sha256:263d2f778f0e55dac3b01d4f6266e1ba6dd163d7e2739139553462cd97e7de8a",
+     "applies": [
+      "2025-05-28",
+      "2025-06-14"
+     ],
+     "shows": "let. h, unchanged"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250615/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250615-de-xml-3.xml",
+     "sha256": "sha256:f6f0c25ee008e11aa5a093681f34bc62f447aec8bf93565b7912d887bbcda3a0",
+     "applies": [
+      "2025-06-15",
+      "2025-07-31"
+     ],
+     "shows": "let. h, ending in a semicolon"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-de-xml-1.xml",
+     "sha256": "sha256:0e173884019d1d088672702a11a5ef2be04257e6f9281edd31fff63600b86e7e",
+     "applies": [
+      "2018-01-01",
+      "2022-06-30"
+     ],
+     "shows": "Art. 6 para. 2, applies until 2022-06-30"
+    }
+   ],
+   "columns": {
+    "words_in_source_from": "2014-01-20",
+    "case_at_words": "ended_after_source"
+   }
+  },
+  {
+   "row": "ch-lcl-016",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "None of the 28 PDFs from 1999-10-01 prints an Art. 3b.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-de-pdf-a.pdf",
+     "sha256": "sha256:31b020eaa9353ef2dee602aa957854c96547920853727e2154a8c031027676c1",
+     "applies": [
+      "2019-03-01",
+      "2019-09-30"
+     ],
+     "shows": "Arts. 2a and 2b, no Art. 3b"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:31b020eaa9353ef2dee602aa957854c96547920853727e2154a8c031027676c1",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-017",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "None of the 28 PDFs from 1999-10-01 prints an Art. 3b.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-de-pdf-a.pdf",
+     "sha256": "sha256:31b020eaa9353ef2dee602aa957854c96547920853727e2154a8c031027676c1",
+     "applies": [
+      "2019-03-01",
+      "2019-09-30"
+     ],
+     "shows": "Arts. 2a and 2b, no Art. 3b"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:31b020eaa9353ef2dee602aa957854c96547920853727e2154a8c031027676c1",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-021",
+   "question": "target_choice",
+   "finding": "The act in force under SR 141.0 on S, the BüG of 2014, never had an Art. 14 let. d, so the row stays dangling under the run's rule. The citing words name checks on a threat to internal or external security, which is Art. 14 let. d of the BüG of 1952, and they stood in the BGIAA on 2017-09-01, before that act ended on 2018-01-01. Read against the act of 1952 the target ended before S and after the words. Whether an SR number names the act in force on S or the act the words came from is question 6 of ANNEX-QUESTIONS.md.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20130101-de-pdf-a.pdf",
+     "sha256": "sha256:c0edcd0e710eecd554e21d22bc1c3b4e85ed634be042a879a13e0a2907756a70",
+     "applies": [
+      "2013-01-01",
+      "2017-12-31"
+     ],
+     "shows": "Art. 14 let. d, applies until 2017-12-31"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20170901-de-pdf-a.pdf",
+     "sha256": "sha256:e027bedf89d8d376faa3daa6b203184fa21183cebc274051eb5348697160f106",
+     "applies": [
+      "2017-09-01",
+      "2017-12-31"
+     ],
+     "shows": "\"nach Artikel 14 Buchstabe d BüG\""
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/de/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-de-xml-2.xml",
+     "sha256": "sha256:dadf5f178506a0b449a1160a4e0d66d458c256acf5e09140f0569f96b3b6dd41",
+     "applies": [
+      "2019-07-09",
+      "2023-08-31"
+     ],
+     "shows": "Art. 14, three paragraphs, no letters"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-025",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "Para. 2 had letters until Art. 5 was reworded.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110401-de-pdf-a.pdf",
+     "sha256": "sha256:e1231fbb714a6cadb212a2fbc1e31d47c609c5ed7c848699999ef6b6e6289705",
+     "applies": [
+      "2011-04-01",
+      "2011-10-10"
+     ],
+     "shows": "Art. 5 para. 2 let. a"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190506-de-pdf-a.pdf",
+     "sha256": "sha256:f1ce66936ac38df5bc22f8cc136ebd8b3b93cd2c77eb85ab9446e358a236db10",
+     "applies": [
+      "2019-05-06",
+      "2019-05-31"
+     ],
+     "shows": "Art. 5, last version before the rewording"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190601-de-pdf-a.pdf",
+     "sha256": "sha256:633fbf81c1fc7f7be97ba8dac07f236cd2133dbe4d03723f666db6b51eec10a7",
+     "applies": [
+      "2019-06-01",
+      "2020-03-31"
+     ],
+     "shows": "Art. 5 as reworded, para. 2 without letters"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110401-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:e1231fbb714a6cadb212a2fbc1e31d47c609c5ed7c848699999ef6b6e6289705",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2019-06-01"
+   }
+  },
+  {
+   "row": "ch-lcl-029",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The note repeals Art. 18 \"ab dem ersten Tag der Wintersession 2007\". Fedlex serves no file of the version of 2007-12-01, so the end lies between that day and 2008-01-01.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20031201-de-pdf-a.pdf",
+     "sha256": "sha256:4896f99f991b09242fca9ed934ef94a099ca5840deafe3fdea4ea96045b79a95",
+     "applies": [
+      "2003-12-01",
+      "2004-12-31"
+     ],
+     "shows": "Art. 18"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20070101-de-pdf-a.pdf",
+     "sha256": "sha256:668908d812993d6b019e84b704056ac8cdf12459c9d75cd402d78b3ed871c0f2",
+     "applies": [
+      "2007-01-01",
+      "2007-11-30"
+     ],
+     "shows": "Art. 18, last file that prints it"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20080101-de-pdf-a.pdf",
+     "sha256": "sha256:b53c27a6d23f9ec0a74a22396f9fed3cdbbeea111bbfea73f9e4447b4b5f2b04",
+     "applies": [
+      "2008-01-01",
+      "2008-07-31"
+     ],
+     "shows": "Art. 18 repealed"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20031201-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:4896f99f991b09242fca9ed934ef94a099ca5840deafe3fdea4ea96045b79a95",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2008-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-038",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "Para. 1 had letters until Art. 7 was reworded.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20090101-de-pdf-a.pdf",
+     "sha256": "sha256:21e9f63cc4777f6ba8ac34ec2b58f7f73ad762fe526870b161cdabc17e2ef5c4",
+     "applies": [
+      "2009-01-01",
+      "2009-11-07"
+     ],
+     "shows": "Art. 7 para. 1 let. a"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20110101-de-pdf-a.pdf",
+     "sha256": "sha256:1732a9353ca130616393d946b3e2b25809b3751a79b1c620fe9e7a99eddd2203",
+     "applies": [
+      "2011-01-01",
+      "2011-12-31"
+     ],
+     "shows": "Art. 7 para. 1 let. a, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20120101-de-pdf-a.pdf",
+     "sha256": "sha256:51539458ce1e8b7d08113d104ae3a0e602716f6f95f50bb5bbae3001d6bf17eb",
+     "applies": [
+      "2012-01-01",
+      "2012-12-31"
+     ],
+     "shows": "Art. 7 as reworded, para. 1 without letters"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20090101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:21e9f63cc4777f6ba8ac34ec2b58f7f73ad762fe526870b161cdabc17e2ef5c4",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2012-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-058",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "None of the 55 PDFs from 2000-01-01 prints an Art. 323ter. Fedlex notes that it corresponds to today's Art. 357b, so it stood before the first file.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20040501-de-pdf-a.pdf",
+     "sha256": "sha256:fe484c14565c1bda4703ea5b435d5e5ca84a77a4298989c9a3f3a8d6f97483fb",
+     "applies": [
+      "2004-05-01",
+      "2004-06-30"
+     ],
+     "shows": "Arts. 323, 323a and 323b, no Art. 323ter"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20040501-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:fe484c14565c1bda4703ea5b435d5e5ca84a77a4298989c9a3f3a8d6f97483fb",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-094",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-de-pdf-a.pdf",
+     "sha256": "sha256:c82d3354d3eb48f83deadc6c14d901a6e3268c5325bf6568d6bc9a94b300558e",
+     "applies": [
+      "2008-01-01",
+      "2011-12-31"
+     ],
+     "shows": "Art. 1 para. 2 let. i"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-de-pdf-a.pdf",
+     "sha256": "sha256:3c53edc95cd5be9a052ffc9aefea95b951a7e945b6386890f1c81d3cef1b75ab",
+     "applies": [
+      "2012-01-01",
+      "2015-12-31"
+     ],
+     "shows": "Art. 1 as reworded, para. 2 without let. i"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:c82d3354d3eb48f83deadc6c14d901a6e3268c5325bf6568d6bc9a94b300558e",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2012-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-095",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-de-pdf-a.pdf",
+     "sha256": "sha256:c82d3354d3eb48f83deadc6c14d901a6e3268c5325bf6568d6bc9a94b300558e",
+     "applies": [
+      "2008-01-01",
+      "2011-12-31"
+     ],
+     "shows": "Art. 1 para. 2 let. i"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-de-pdf-a.pdf",
+     "sha256": "sha256:3c53edc95cd5be9a052ffc9aefea95b951a7e945b6386890f1c81d3cef1b75ab",
+     "applies": [
+      "2012-01-01",
+      "2015-12-31"
+     ],
+     "shows": "Art. 1 as reworded, para. 2 without let. i"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:c82d3354d3eb48f83deadc6c14d901a6e3268c5325bf6568d6bc9a94b300558e",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2012-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-106",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20020101-de-pdf-a.pdf",
+     "sha256": "sha256:4ac2281fb568d75a044501320a5d0276c2dc74a3a36e4db9dfb790c64a57f1b7",
+     "applies": [
+      "2002-01-01",
+      "2002-03-31"
+     ],
+     "shows": "Art. 340bis"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20061201-de-pdf-a.pdf",
+     "sha256": "sha256:81c8bcc09ebe1df5d0ca6f950406622601aea51ee1b6a5bb777eb03672d6cf55",
+     "applies": [
+      "2006-12-01",
+      "2006-12-31"
+     ],
+     "shows": "Art. 340bis, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20070101-de-pdf-a.pdf",
+     "sha256": "sha256:887d2b1f1dd893df078412ec71cb1c1d8367e21f1163875a0b09081f4681026f",
+     "applies": [
+      "2007-01-01",
+      "2007-12-31"
+     ],
+     "shows": "no Art. 340bis"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20020101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:4ac2281fb568d75a044501320a5d0276c2dc74a3a36e4db9dfb790c64a57f1b7",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2007-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-108",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "S is 2011-01-01, four years after the target ended.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20110101-de-pdf-a.pdf",
+     "sha256": "sha256:3b1a1db2c2fffa47c93cf6ef61c92a8da06dd903e347cb2c8b0fae718c5ade40",
+     "applies": [
+      "2011-01-01",
+      "2011-06-30"
+     ],
+     "shows": "no Art. 340bis"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20061201-de-pdf-a.pdf",
+     "sha256": "sha256:81c8bcc09ebe1df5d0ca6f950406622601aea51ee1b6a5bb777eb03672d6cf55",
+     "applies": [
+      "2006-12-01",
+      "2006-12-31"
+     ],
+     "shows": "Art. 340bis, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20070101-de-pdf-a.pdf",
+     "sha256": "sha256:887d2b1f1dd893df078412ec71cb1c1d8367e21f1163875a0b09081f4681026f",
+     "applies": [
+      "2007-01-01",
+      "2007-12-31"
+     ],
+     "shows": "no Art. 340bis"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20110101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:3b1a1db2c2fffa47c93cf6ef61c92a8da06dd903e347cb2c8b0fae718c5ade40",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_before_source",
+    "pdf_ended_on": "2007-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-109",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The text layer of the PDF of 2012-07-16 is unusable; its page 2 was read as an image.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120716/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20120716-de-pdf-a.pdf",
+     "sha256": "sha256:950d0183fe8850478dbaaafa507dbededf2776f99d3d38c19791ad15112ec794",
+     "applies": [
+      "2012-07-16",
+      "2017-08-31"
+     ],
+     "shows": "Art. 2 para. 4 let. c"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20170901-de-pdf-a.pdf",
+     "sha256": "sha256:7e258b4a848b831e105272ed837f70b2e7b258d9a54815da3c3a47c55ee84dff",
+     "applies": [
+      "2017-09-01",
+      "2017-12-31"
+     ],
+     "shows": "Art. 2 as reworded, two paragraphs"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120716/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20120716-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:950d0183fe8850478dbaaafa507dbededf2776f99d3d38c19791ad15112ec794",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2017-09-01"
+   }
+  },
+  {
+   "row": "ch-lcl-122",
+   "question": "dating",
+   "finding": "The Kommissionenverordnung of 3 June 1996 ended in two steps. Arts. 1 to 16 and 18 to 23 were repealed from 2009-01-01, which is S; Art. 17, on per diems, and Art. 24 stood until 2009-12-31. Fedlex ends the act on 2010-01-01, so the act-level case stays ended_after_source. lean-ch-law's \"repealed since 2009\" is right for the articles repealed first and wrong for the act. Rows 123, 124, 126, 127 and 129 also cite this act with S in 2009.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1651_1651_1651/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1651_1651_1651-20090101-de-pdf-a.pdf",
+     "sha256": "sha256:94fa857ceb91cbcc143ced3b1dbbc3465d061a13620a65735e6d041a757699c1",
+     "applies": [
+      "2009-01-01",
+      "2009-12-31"
+     ],
+     "shows": "only Arts. 17 and 24 printed; notes 3 and 5 date the rest 2009-01-01"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/548/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-548-20090101-de-pdf-a.pdf",
+     "sha256": "sha256:ad772c9d608e58a3fdc70f36cdd0bea72b4869219a2fe946abc663ef8bd600c7",
+     "applies": [
+      "2009-01-01",
+      "2012-12-31"
+     ],
+     "shows": "the citing act, first version"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-133",
+   "question": "target_choice",
+   "finding": "\"Art. 2 Dauer und Beginn\" is the heading of Art. 2, which Fedlex sets inside the element of Art. 1. It cites nothing. The repaired reader finds Art. 2 printed on D, and lean-ch-law's false_positive is right.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/755/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-755-20260101-de-xml.xml",
+     "sha256": "sha256:abf44d6a8800c6f28c1a7563cdb708eff48672d37f5171f2765e94b74d96f44e",
+     "applies": [
+      "2026-01-01",
+      ""
+     ],
+     "shows": "Art. 2 as bold text inside art_1"
+    }
+   ],
+   "columns": {
+    "words_check": "cites_target: false"
+   }
+  },
+  {
+   "row": "ch-lcl-151",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The conditions moved from para. 4 to para. 3, and para. 5 kept the old number.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20100728-de-pdf-a.pdf",
+     "sha256": "sha256:45f44584de9d29c43ce10e75e97cbacb8d012e3af690978cfdde452237e33b86",
+     "applies": [
+      "2010-07-28",
+      "2012-12-31"
+     ],
+     "shows": "Art. 44 para. 4 let. b"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20160101-de-pdf-a.pdf",
+     "sha256": "sha256:06027a1ba772aa53030eed8d16b560bb5b6c81be19e4049199db7b7b5e645fcd",
+     "applies": [
+      "2016-01-01",
+      "2016-06-30"
+     ],
+     "shows": "Art. 44 para. 4 let. b, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20160701-de-pdf-a.pdf",
+     "sha256": "sha256:ce3e5396d9cbbac2bb1b4c1828a93831c6edb76eeb7a57664d7206c130cb213b",
+     "applies": [
+      "2016-07-01",
+      "2019-08-14"
+     ],
+     "shows": "the same conditions as para. 3"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20100728-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:45f44584de9d29c43ce10e75e97cbacb8d012e3af690978cfdde452237e33b86",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2016-07-01"
+   }
+  },
+  {
+   "row": "ch-lcl-158",
+   "question": "missing_xml",
+   "strength": "printed in a version that applies on S",
+   "finding": "S is 2009-06-01. The PDF that applies from that day prints Art. 34 para. 2bis, inserted from 2009-06-01. The version of 2012-08-01 no longer has it: Art. 34 was reworded and its content is para. 3.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20090601-de-pdf-a.pdf",
+     "sha256": "sha256:b9767b83645cd94f5c677033d86270a85060188e6574453663a4a242c4e29d1c",
+     "applies": [
+      "2009-06-01",
+      "2009-12-31"
+     ],
+     "shows": "Art. 34 para. 2bis and the citation in Art. 195 para. 1"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20120701-de-pdf-a.pdf",
+     "sha256": "sha256:881788829da27703edd6de8f24539455814e554d54fc3f55dabaa98ec4b17799",
+     "applies": [
+      "2012-07-01",
+      "2012-07-31"
+     ],
+     "shows": "Art. 34 para. 2bis, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20120801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20120801-de-pdf-a.pdf",
+     "sha256": "sha256:f75c5c3f5e36c8dbfd4435acb26647f6c4acdb6f23176e0ec7c6405d4a58bf11",
+     "applies": [
+      "2012-08-01",
+      "2012-12-31"
+     ],
+     "shows": "Art. 34 as reworded, paras. 1 to 5, no 2bis"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20090601-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:b9767b83645cd94f5c677033d86270a85060188e6574453663a4a242c4e29d1c",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2012-08-01"
+   }
+  },
+  {
+   "row": "ch-lcl-163",
+   "question": "dating",
+   "finding": "S is 2023-09-01 only because \"20. Dez. 1968\" became \"20. Dezember 1968\". The first file Fedlex serves, of 2002-01-01, holds \"Art. 51 ff.\" of the VwVG with no note that amends Art. 34, and so does every version since. W is therefore read from the notes, as the run reads S: the act entered into force on 1997-01-01. Art. 51 VwVG was printed until 2006-12-31, so the case on S is ended_before_source and on W ended_after_source, for any W from 1997 to 2002. \"Art. 51 ff.\" also covers later articles still in force.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20020101-de-pdf-a.pdf",
+     "sha256": "sha256:c5737e521aa394dfdf8ab1c81d640ee626df493cdcf348b6e2a6d54526bbb731",
+     "applies": [
+      "2002-01-01",
+      "2006-12-31"
+     ],
+     "shows": "Art. 34 para. 2 with \"Art. 51 ff.\""
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230701-de-xml-2.xml",
+     "sha256": "sha256:d2b2df78dd928688013bd50483d7ac503070c38760c8716f4fa4cac1f1d2dab8",
+     "applies": [
+      "2023-07-01",
+      "2023-08-31"
+     ],
+     "shows": "\"20. Dez. 1968\""
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230901-de-xml-6.xml",
+     "sha256": "sha256:3c69ee99cb6846ca47efa4dfb2a864d3a586a9830cd0f8a44bd201019bee8f42",
+     "applies": [
+      "2023-09-01",
+      "2023-12-31"
+     ],
+     "shows": "\"20. Dezember 1968\""
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20020101-de-pdf-a.pdf",
+     "sha256": "sha256:2506fcfede1d333dc80c0866ee01f86423df9b5def49e05b0eee1797ebfe8c56",
+     "applies": [
+      "2002-01-01",
+      "2002-12-31"
+     ],
+     "shows": "Art. 51 printed"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070101-de-pdf-a.pdf",
+     "sha256": "sha256:8badc16ea7ba22f47bc45870efd2330c9c1d712670cce9934744d66af4b10a2f",
+     "applies": [
+      "2007-01-01",
+      "2007-03-31"
+     ],
+     "shows": "Art. 51 repealed from 2007-01-01"
+    }
+   ],
+   "columns": {
+    "words_in_source_from": "1997-01-01",
+    "case_at_words": "ended_after_source"
+   }
+  },
+  {
+   "row": "ch-lcl-172",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The words mean Art. 8 para. 4 of the act, SR 702; see the target question.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-de-pdf-a.pdf",
+     "sha256": "sha256:c73e80c424fc30aeb796afc6a2e3b582b8389437ffab90339e8a6098187f9efe",
+     "applies": [
+      "2016-01-01",
+      "2017-06-30"
+     ],
+     "shows": "Art. 8, two paragraphs"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:c73e80c424fc30aeb796afc6a2e3b582b8389437ffab90339e8a6098187f9efe",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-187",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "None of the 25 PDFs from 2000-01-01 prints Art. 52 para. 3bis.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20030201-de-pdf-a.pdf",
+     "sha256": "sha256:cc910871e00c3ab4618922766effb316bff8928e25493cbf44897b7ed108b3e0",
+     "applies": [
+      "2003-02-01",
+      "2003-03-31"
+     ],
+     "shows": "Art. 52 without para. 3bis"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20030201-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:cc910871e00c3ab4618922766effb316bff8928e25493cbf44897b7ed108b3e0",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-191",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20130701-de-pdf-a.pdf",
+     "sha256": "sha256:b661dfe0201f9241561c7d31800b7e0adc6f098dc260cee5ba1af9dae003d796",
+     "applies": [
+      "2013-07-01",
+      "2014-01-13"
+     ],
+     "shows": "Art. 40abis para. 4, the duty to inform"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20180101-de-pdf-a.pdf",
+     "sha256": "sha256:67821d3da0c8af5f797b46e3bb4aa89eb709771dd563bfc8851b56729ad77ce8",
+     "applies": [
+      "2018-01-01",
+      "2020-06-30"
+     ],
+     "shows": "Art. 40abis para. 4, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20200701-de-pdf-a.pdf",
+     "sha256": "sha256:85f53f485153b023f2a6b855ac1bd66dff70f2b599a2a707e7065fd43b21fe5b",
+     "applies": [
+      "2020-07-01",
+      "2020-12-31"
+     ],
+     "shows": "no such paragraph in Art. 40abis"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20130701-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:b661dfe0201f9241561c7d31800b7e0adc6f098dc260cee5ba1af9dae003d796",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2020-07-01"
+   }
+  },
+  {
+   "row": "ch-lcl-207",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The words leave out \"Abs. 1\"; Art. 2 para. 1 let. a no. 11 is printed. It dangles as row 177 does.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20200101-de-pdf-a.pdf",
+     "sha256": "sha256:a188e0235d74686f938b39b0e150a9b99c329d166a7ac5af989200519d8fd359",
+     "applies": [
+      "2020-01-01",
+      "2020-02-17"
+     ],
+     "shows": "Art. 2 with its letters in para. 1"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20200101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:a188e0235d74686f938b39b0e150a9b99c329d166a7ac5af989200519d8fd359",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-215",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20070701-de-pdf-a.pdf",
+     "sha256": "sha256:fba77cc3c0b52ed6d6f8f874fae6226e7fa9cfc5ec3d060f8a15a11346459970",
+     "applies": [
+      "2007-07-01",
+      "2008-10-14"
+     ],
+     "shows": "Arts. 27 to 33"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20140101-de-pdf-a.pdf",
+     "sha256": "sha256:51db737ead8271c30c7343136005cc6c5916f11c2eb610763533e45eef2590f1",
+     "applies": [
+      "2014-01-01",
+      "2016-04-30"
+     ],
+     "shows": "Arts. 27 to 33 repealed"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20070701-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:fba77cc3c0b52ed6d6f8f874fae6226e7fa9cfc5ec3d060f8a15a11346459970",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2014-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-258",
+   "question": "missing_xml",
+   "strength": "weaker: no file of any kind applies on S, a later version and its note carry it",
+   "finding": "S is 1997-07-01. Fedlex lists a version of the BVG for that day and serves no file of it. The PDF of 2000-01-01 prints Art. 2 para. 1bis with the note that it was inserted from 1997-07-01, the same day as S. The version of 2005-01-01 no longer has it: its content is para. 3. A note in a PDF of 2000 does not date a version of 1997, so the row stays undetermined in both counts.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20000101-de-pdf-a.pdf",
+     "sha256": "sha256:458ee6fa2970936041d7fe43a5c490b784c31b533de878839f48d118f03ad0d5",
+     "applies": [
+      "2000-01-01",
+      "2000-12-31"
+     ],
+     "shows": "Art. 2 para. 1bis and its note, in force from 1997-07-01"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20040701-de-pdf-a.pdf",
+     "sha256": "sha256:7c51511f3140bbaf229ba319ed67f6004d73c8bc9eeaa84cc62e8b6ba87763de",
+     "applies": [
+      "2004-07-01",
+      "2004-12-31"
+     ],
+     "shows": "Art. 2 para. 1bis, last version"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20050101-de-pdf-a.pdf",
+     "sha256": "sha256:38b96ee1e10cb7533cee2b76c35eb5f84d02b5e703a84227e497ce506e4decb1",
+     "applies": [
+      "2005-01-01",
+      "2005-06-30"
+     ],
+     "shows": "Art. 2 as reworded, no 1bis"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20000101-de-pdf-a.pdf",
+     "sha256": "sha256:effcf54e25759036f72aaed5bf234d223d2280dc4ae047c7788e6e7ba2dd08df",
+     "applies": [
+      "2000-01-01",
+      "2000-12-31"
+     ],
+     "shows": "the citation in Art. 7"
+    }
+   ]
+  },
+  {
+   "row": "ch-lcl-269",
+   "question": "target_choice",
+   "finding": "The words cite Art. 8 and chapter 4 of the Futtermittel-Verordnung of 26 October 2011. The citing act's preamble gives its number, SR 916.307. The run read Art. 8 of the citing act, which its words don't cite. Art. 8 of SR 916.307 is printed on S and on D, so this is no fault. lean-ch-law's false_positive is right; the number in its note, SR 817.022.16, is that of the LIV, cited in para. 1bis.",
+   "documents": [
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2005-821-20250101-de-xml-2.xml",
+     "sha256": "sha256:4074fa166206e3e043355f7ff5a65c057a78258c03eaa87123e19b80f631f7c7",
+     "applies": [
+      "2025-01-01",
+      ""
+     ],
+     "shows": "Art. 2 para. 8 and the preamble"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2011-772-20250101-de-xml-3.xml",
+     "sha256": "sha256:afe1525de3be752de894a0ac79cd044992bb3b02956e436d32d59b40b3129fcc",
+     "applies": [
+      "2025-01-01",
+      "2026-12-31"
+     ],
+     "shows": "Art. 8 printed"
+    }
+   ],
+   "columns": {
+    "words_check": "cites_target: false"
+   }
+  },
+  {
+   "row": "ch-lcl-291",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The documents show it.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/746/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-746-20090101-de-pdf-a.pdf",
+     "sha256": "sha256:b114bb1cd32175c2283c26af80b872b5163c09c62a8fb8eccb245a76e5138c7f",
+     "applies": [
+      "2009-01-01",
+      "2015-12-31"
+     ],
+     "shows": "Art. 8, three paragraphs"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/746/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-746-20090101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:b114bb1cd32175c2283c26af80b872b5163c09c62a8fb8eccb245a76e5138c7f",
+    "pdf_result": "dangling",
+    "pdf_case": "not_printed",
+    "pdf_ended_on": ""
+   }
+  },
+  {
+   "row": "ch-lcl-297",
+   "question": "missing_xml",
+   "strength": "printed in a version that applies on S",
+   "finding": "S is 2011-01-01. The PDF that applies on that day prints Art. 15 para. 2 let. a FINMAG, and so does the last version before 2020. The XML of 2020-01-01 prints it as \"...\" with the note \"Gegenstandslos\".",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20090101-de-pdf-a.pdf",
+     "sha256": "sha256:d18fe85c337a48c61ec843bb2e4be0ce2edca430d225b7a7d08ee3514c19aebb",
+     "applies": [
+      "2009-01-01",
+      "2012-12-19"
+     ],
+     "shows": "Art. 15 para. 2 let. a"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20190101-de-pdf-a.pdf",
+     "sha256": "sha256:3efb95795ab600310439d78be527d01f72b01228ee9551f146f2e7b54c9198df",
+     "applies": [
+      "2019-01-01",
+      "2019-12-31"
+     ],
+     "shows": "Art. 15 para. 2 let. a, last version"
+    },
+    {
+     "format": "xml",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2008-736-20200101-de-xml-1.xml",
+     "sha256": "sha256:343741c1c601e5571a0b96dd10844d862324ffbb0ad336ceaab4e95decdbc2f4",
+     "applies": [
+      "2020-01-01",
+      "2021-12-31"
+     ],
+     "shows": "let. a as \"...\", Gegenstandslos"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20110101-de-pdf-a.pdf",
+     "sha256": "sha256:40c9a89080c31a8f0ec0141112d0bcc134c2c05495d3db8ced69113d0654996d",
+     "applies": [
+      "2011-01-01",
+      "2012-12-31"
+     ],
+     "shows": "the citation in Art. 3 para. 1 let. a"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20090101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:d18fe85c337a48c61ec843bb2e4be0ce2edca430d225b7a7d08ee3514c19aebb",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_after_source",
+    "pdf_ended_on": "2020-01-01"
+   }
+  },
+  {
+   "row": "ch-lcl-299",
+   "question": "missing_xml",
+   "strength": "a PDF applies on S",
+   "finding": "The act that made the citing words also reworded the target, from the same day.",
+   "documents": [
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20160101-de-pdf-a.pdf",
+     "sha256": "sha256:f9efda87181e8dac876187efd2047485331caea9bd7f75307686f80cfaf81df3",
+     "applies": [
+      "2016-01-01",
+      "2019-12-31"
+     ],
+     "shows": "Art. 21 as reworded, one paragraph"
+    },
+    {
+     "format": "pdf-a",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20120301-de-pdf-a.pdf",
+     "sha256": "sha256:eb51e21d25e0cdcca3eb838b8b8d47c20f86224e1e38a6b65ebddb6c4f34c929",
+     "applies": [
+      "2012-03-01",
+      "2015-12-31"
+     ],
+     "shows": "Art. 21 para. 2, last version"
+    }
+   ],
+   "columns": {
+    "read_from_pdf": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20160101-de-pdf-a.pdf",
+    "read_from_pdf_sha256": "sha256:f9efda87181e8dac876187efd2047485331caea9bd7f75307686f80cfaf81df3",
+    "pdf_result": "resolved_at_other_date",
+    "pdf_case": "ended_on_source_date",
+    "pdf_ended_on": "2016-01-01"
+   }
+  }
+ ]
+}
