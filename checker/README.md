@@ -29,6 +29,6 @@ To rebuild them, delete `checker/cache/` and run `checker/run`. For each file it
 
 - fetches the file once, from the address the vector names;
 - waits 0.6 seconds before each request;
-- sends the User-Agent `vlrs-checker (+https://vlrs.org)`, or the value of `VLRS_USER_AGENT`.
+- sends the User-Agent `vlrs-checker (+https://checkablelaw.org/standards/vlrs)`, or the value of `VLRS_USER_AGENT`.
 
 A document whose bytes don't match its fingerprint fails the check. A manifest the publisher has since changed is reported as not checkable: the publisher serves only its current manifest (core 4.4). Pass another folder as the first argument to use a cache you already hold.
