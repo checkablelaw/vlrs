@@ -2,7 +2,7 @@
 
 ## Who writes VLRS
 
-[Steddle Group B.V.](https://steddle.com/), Amsterdam, drafts and maintains the Verified Legal Reference Standard (VLRS). Mischa Sigtermans drafted the core and the Dutch annex. Steddle runs [Bron](https://bron.steddle.com/), a service that implements VLRS, so it has an interest in VLRS. That interest is stated here and on every published version.
+[Steddle Group B.V.](https://steddle.com/), Amsterdam, drafts and maintains the Verified Legal Reference Standard (VLRS). Mischa Sigtermans drafted the core and the Dutch annex. Steddle runs [Bron](https://bron.steddle.com/), a service that looks up Dutch and EU law by date, so it has an interest in VLRS. That interest is stated here and on every published version. [BRON.md](BRON.md) lists two ways in which Bron's answers differ from VLRS, each with the day it was seen.
 
 ## What Steddle never does under VLRS
 
