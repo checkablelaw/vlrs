@@ -71,7 +71,7 @@ Report a vulnerability privately, as [the security policy](SECURITY.md) says.
 
 ## Licence
 
-The text, the schemas and the test vectors are under CC BY 4.0. See [the licence](LICENSE.txt). The checker is under [the Apache License 2.0](checker/LICENSE.md), and the publisher's files in `checker/cache/` are CC0 1.0. Each run carries its own licence, in the `LICENSE.md` of its folder under [`runs/`](runs). [The notice](NOTICE) lists what comes from elsewhere. [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
+The text, the schemas and the test vectors are under CC BY 4.0. See [the licence](LICENSE.txt). The checker is under [the Apache License 2.0](checker/LICENSE.md), and the publisher's files in `checker/cache/` are CC0 1.0. Our commands in the code blocks of this README and of the reports and READMEs under `runs/` are also available under the Apache License 2.0. Each run carries its own licence, in the `LICENSE.md` of its folder under [`runs/`](runs). [The notice](NOTICE) lists what comes from elsewhere. [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
 
 ## Part of Checkable Law
 
