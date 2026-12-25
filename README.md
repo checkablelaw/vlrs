@@ -4,9 +4,9 @@
 
 The Verified Legal Reference Standard: how a text of law is cited so that anyone can check the citation, and how a reference between provisions is resolved against a date.
 
-Drafted by [Steddle](https://steddle.com). VLRS is a draft for consultation and not legal advice. Its rules are in [the core](core.md) and one annex for each register.
+Drafted by [Steddle](https://steddle.com). VLRS is a draft for consultation and not legal advice. Read it at [checkablelaw.org/standards/vlrs](https://checkablelaw.org/standards/vlrs).
 
-The latest release is 0.1.0-beta.1. This folder holds 0.1.0-beta.2, which is open for comment and changes until it is released. [The releases folder](releases) holds the files of every release. Cite a released version, in the form [Citing](#citing) shows.
+The latest release is 0.1.0-beta.1. This folder holds 0.1.0-beta.2, which is open for comment and changes until it is released. [The versions page](https://checkablelaw.org/standards/vlrs/versions) lists every release at its own address. Cite a released version, in the form [Citing](#citing) shows.
 
 VLRS covers the source of a text, its provenance and the references between provisions. It says nothing about what a provision means, which text governs a case, or anything a court decides. When a program checks a citation, a pass shows that the cited bytes match the citation's fingerprints, and nothing more. 'Verified' never means that the law or its meaning is proved, as [core section 3](core.md#3-terms) says.
 
@@ -40,7 +40,7 @@ The last line of the output is the total:
 
 For a run's folder like this one, the check reads the format of each row and the rules between them. It doesn't compare the rows with the publisher's files. [What a check proves](https://checkablelaw.org/docs/what-a-check-proves) sets out the limits.
 
-[The documentation](https://checkablelaw.org/docs) has a guide that shows how to check a citation against the publisher's bytes with Checkable CLI, a second checker written apart from this one. Release 0.1.0 of Checkable CLI supports VLRS 0.1.0-beta.1, not the draft in this folder. [The checker's own README](checker/README.md) holds the details of `checker/run`.
+[Checking a citation](https://checkablelaw.org/docs/checking-a-citation) shows how to check one against the publisher's bytes with Checkable CLI, a second checker written apart from this one. Release 0.1.0 of Checkable CLI supports VLRS 0.1.0-beta.1, not the draft in this folder. [The checker's own README](checker/README.md) holds the details of `checker/run`.
 
 ## Annexes
 
@@ -50,7 +50,7 @@ For a run's folder like this one, the check reads the format of each row and the
 
 ## Citing
 
-Name the version, the core and the annex: 'VLRS 0.1.0-beta.1, core and Annex NL'. The files of that version are in [releases/0.1.0-beta.1](releases/0.1.0-beta.1) and stay as released.
+'VLRS 0.1.0-beta.1, core and Annex NL, <https://checkablelaw.org/standards/vlrs/v/0.1.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out.
 
 ## Contents
 

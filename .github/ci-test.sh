@@ -58,7 +58,7 @@ try 1 '1 manifest(s) not checkable' standard 'echo >> checker/cache/pub-BWBR0001
 try 1 'breaks [2]' standard "sed -i 's/^            2$/            3/' vectors/rows/ended-after-the-moment.json"
 try 1 "FAIL checker/run, the standard's folder: exit 0" standard "sed -i '1i raise SystemExit(0)' checker/check.py"
 try 1 "FAIL checker/run, the standard's folder: exit 0" standard 'rm vectors/rows/ended-after-the-moment.json'
-try 1 'FAIL it makes 264 checks' standard "sed -i '/refused: tag_check with basis reading/d' checker/check.py"
+try 1 'FAIL it makes 269 checks' standard "sed -i '/refused: tag_check with basis reading/d' checker/check.py"
 
 echo 'must fail, the runs:'
 try 1 'FAIL checker/run runs/nl: exit 0' runs "sed -i '1d' runs/nl/results/faults.jsonl"
