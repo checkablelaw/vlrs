@@ -13,7 +13,7 @@ VLRS covers the source of a text, its provenance and the references between prov
 ## What it asks
 
 - **Two dates.** Every answer names two days: the day whose text in force is asked for (`as_of`), most often the day of the conduct, and the day whose view of the register counts (`as_known_on`). A text with retroactive effect applies on days when the register showed another text.
-- **A citation to the byte.** A citation names the regulation, the rendition, the unit, the SHA-256 of the document as the publisher served it, and the byte span of the unit. The hash is written as [SEAL](https://github.com/checkablelaw/seal) writes a fingerprint. Anyone fetches the document, hashes it and cuts the span, without trusting whoever made the citation.
+- **A citation to the byte.** A citation names the regulation, the rendition, the unit, the SHA-256 of the document as the publisher served it, and the byte span of the unit. The hash is written as [SEAL](https://github.com/checkablelaw/seal), the Standard for Evidence Anchoring and Linking, writes a fingerprint. Anyone fetches the document, hashes it and cuts the span, without trusting whoever made the citation.
 - **A reference with a window.** A reference at a moment has one of four results: resolved, undetermined, dangling or resolved at another date. Dangling means neither printed nor marked as ended on any day the implementation holds, with that coverage stated. A result at another date is one of five cases, kept apart:
   - ended after the source took its text;
   - ended on the very day it took it;
